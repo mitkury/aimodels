@@ -144,3 +144,13 @@ checkpoint, not the separate Base or VoiceDesign variants. Together AI's
 independent serving documentation confirms the same model behavior and exact
 checkpoint family. This resolves the previous ambiguity, so map
 `qwen/qwen3-tts-1.7b` to the CustomVoice checkpoint.
+
+## November 29, 2026 reconciliation
+
+The [all-modality model list](https://openrouter.ai/api/v1/models?output_modalities=all)
+and [paid Ling 3.2 Flash endpoints](https://openrouter.ai/api/v1/models/inclusionai/ling-3.2-flash/endpoints)
+verify `inclusionai/ling-3.2-flash` through Ant Digital. Its
+[free route](https://openrouter.ai/api/v1/models/inclusionai/ling-3.2-flash%3Afree/endpoints)
+has no endpoints. [North Mini Code free](https://openrouter.ai/api/v1/models/cohere/north-mini-code%3Afree/endpoints)
+also has no endpoints and neither its free nor bare ID appears in the model
+list.

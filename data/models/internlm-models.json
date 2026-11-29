@@ -2,6 +2,12 @@
   "creator": "internlm",
   "models": [
     {
+      "id": "internlm/Sage-Med-Preview",
+      "name": "Sage Med Preview",
+      "capabilities": ["chat", "txt-in", "img-in", "txt-out"],
+      "context": {"type": "token", "total": 262144, "maxOutput": null}
+    },
+    {
       "id": "internlm/Sage-S2.1-Flash",
       "name": "Sage S2.1 Flash",
       "license": "mit",

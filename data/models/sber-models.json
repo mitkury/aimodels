@@ -2,6 +2,27 @@
   "creator": "sber",
   "models": [
     {
+      "id": "ai-sage/GigaChat3.5-Omni-432B-A28B",
+      "name": "GigaChat 3.5 Omni 432B A28B",
+      "license": "mit",
+      "capabilities": ["chat", "txt-in", "img-in", "audio-in", "video-in", "txt-out", "fn-out"],
+      "context": {"type": "token", "total": 131072, "maxOutput": null}
+    },
+    {
+      "id": "ai-sage/GigaAM-v4",
+      "name": "GigaAM v4",
+      "license": "mit",
+      "capabilities": ["audio-in", "txt-out"],
+      "context": {"type": "audio-in", "total": null, "maxOutput": null}
+    },
+    {
+      "id": "ai-sage/GigaAM-Multilingual-v2",
+      "name": "GigaAM Multilingual v2",
+      "license": "mit",
+      "capabilities": ["audio-in", "txt-out"],
+      "context": {"type": "audio-in", "total": null, "maxOutput": null}
+    },
+    {
       "id": "ai-sage/GigaChat4-708B-A41B",
       "name": "GigaChat 4 708B A41B",
       "license": "mit",

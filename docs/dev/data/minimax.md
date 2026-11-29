@@ -64,3 +64,24 @@ custom sizes. The catalog lists the square sizes of the three output area
 presets. The [H3 Image checkpoint](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image)
 identifies its community license. A separate Highspeed weight license and
 exact API launch date remain unverified.
+
+## November 29, 2026 audit
+
+The [November 26 H3 family announcement](https://www.minimax.io/blog/minimax-h3-family)
+and [Video Generation V2 API reference](https://platform.minimax.io/docs/api-reference/video-generation-v2-create)
+establish `MiniMax-H3-Highspeed`, `MiniMax-H3-Lite`, `MiniMax-H3-Max-Turbo`,
+`MiniMax-H3-MG` and `MiniMax-H3-NC` as selectable IDs. The API documents
+text, image, video and audio inputs for these variants and for the existing
+`MiniMax-H3-Max`. Its current request ceilings take precedence over longer
+clips discussed in the announcement. The [pricing table](https://platform.minimax.io/docs/pricing/overview#h3-series-extended-models)
+uses the base `MiniMax-H3` ID with `480P` for H3 RH.
+
+Cloudflare documents [Highspeed](https://developers.cloudflare.com/ai/models/minimax/h3-highspeed/)
+as `minimax/h3-highspeed` and [Lite](https://developers.cloudflare.com/ai/models/minimax/h3-lite/)
+as `minimax/h3-lite` through the Workers AI binding and AI Gateway.
+The same catalog verifies [H3](https://developers.cloudflare.com/ai/models/minimax/h3/),
+[H3 Max](https://developers.cloudflare.com/ai/models/minimax/h3-max/),
+[H3 Image](https://developers.cloudflare.com/ai/models/minimax/h3-image/)
+and [H3 Image Highspeed](https://developers.cloudflare.com/ai/models/minimax/h3-image-highspeed/)
+as `minimax/h3`, `minimax/h3-max`, `minimax/h3-image` and
+`minimax/h3-image-highspeed`.

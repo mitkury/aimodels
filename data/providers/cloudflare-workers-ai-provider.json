@@ -11,6 +11,25 @@
       "idOverrides": {
         "thinkingmachines/Inkling-2-Small": "@cf/thinkingmachines/inkling-2-small"
       }
+    },
+    {
+      "creator": "minimax",
+      "include": [
+        "MiniMax-H3",
+        "MiniMax-H3-Max",
+        "MiniMax-H3-Image",
+        "MiniMax-H3-Image-Highspeed",
+        "MiniMax-H3-Highspeed",
+        "MiniMax-H3-Lite"
+      ],
+      "idOverrides": {
+        "MiniMax-H3": "minimax/h3",
+        "MiniMax-H3-Max": "minimax/h3-max",
+        "MiniMax-H3-Image": "minimax/h3-image",
+        "MiniMax-H3-Image-Highspeed": "minimax/h3-image-highspeed",
+        "MiniMax-H3-Highspeed": "minimax/h3-highspeed",
+        "MiniMax-H3-Lite": "minimax/h3-lite"
+      }
     }
   ]
 }

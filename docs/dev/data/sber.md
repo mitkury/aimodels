@@ -27,3 +27,19 @@ link to the [distilled Diffusers checkpoint](https://huggingface.co/kandinskylab
 for video-to-video upscaling. Sber's release describes Kandinsky 6.5 image and
 video generation in its products. The public API docs did not establish
 selectors for GigaChat 4 or Kandinsky 6.5.
+
+## November 29, 2026 audit
+
+The [November 27 GigaChat 3.5 Omni release commit](https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B/commit/7fa3fa61f97f72395d7eb1f43fa703b7f29cb7b4)
+publishes MIT-licensed FP8 weights. The [model card](https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B)
+documents text, image, audio and video input, text output, native tool
+calls through the SGLang parser, and a 131,072-token context.
+
+Sber's [speech recognition release](https://habr.com/ru/companies/sberbank/articles/1112846/)
+and [upstream implementation](https://github.com/salute-developers/GigaAM)
+document MIT-licensed offline and streaming transcription. The November 27
+weight commits are [GigaAM v4](https://huggingface.co/ai-sage/GigaAM-v4/commit/180301a192bb45bc2b2ca122e0d4aab24ffe7a96)
+for Russian and English and [GigaAM Multilingual v2](https://huggingface.co/ai-sage/GigaAM-Multilingual-v2/commit/c9d7aee4afe99fcc50064ac3ebab35d7db6fbc36)
+for 21 languages. Both main branches publish the default RNN-T checkpoint.
+The streaming chunk sizes describe processing latency, not a fixed maximum
+audio duration.

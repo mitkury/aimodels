@@ -210,7 +210,7 @@
         "Ling-3.1-flash": "inclusionai/ling-3.1-flash",
         "Ling-3.0-flash-VL": "inclusionai/ling-3.0-flash-vl",
         "Ling-3.0-tiny": "inclusionai/ling-3.0-tiny",
-        "Ling-3.2-flash": "inclusionai/ling-3.2-flash:free"
+        "Ling-3.2-flash": "inclusionai/ling-3.2-flash"
       }
     },
     {
@@ -375,7 +375,6 @@
       "creator": "cohere",
       "include": [
         "command-a-plus-05-2026",
-        "north-mini-code-1-0",
         "command-a-03-2025",
         "command-r7b-12-2024",
         "command-r-08-2024",
@@ -383,7 +382,6 @@
       ],
       "idOverrides": {
         "command-a-plus-05-2026": "cohere/command-a-plus",
-        "north-mini-code-1-0": "cohere/north-mini-code:free",
         "command-a-03-2025": "cohere/command-a",
         "command-r7b-12-2024": "cohere/command-r7b-12-2024",
         "command-r-08-2024": "cohere/command-r-08-2024",

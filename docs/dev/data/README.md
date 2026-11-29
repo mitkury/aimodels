@@ -305,3 +305,14 @@ Flash V2 and ERNIE 5.5 Flash Preview routes. AWS's
 [Transcribe Turbo announcement](https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/)
 describes a base-model rollout through the existing API with no new selector.
 Tencent's Apexio repository only contained its initial placeholder.
+
+## November 29, 2026 audit
+
+Rechecked the overlap from the November 28 audit. Added the GigaChat 3.5
+Omni, GigaAM and Sage-Med public weights. Added MiniMax's selectable H3
+video variants and their verified Cloudflare routes. Updated the Ling 3.2
+Flash and North Mini Code availability on OpenRouter using its endpoint API.
+
+Rechecked the OpenAI, Claude Platform, Gemini API, xAI, DeepSeek, Model
+Studio and Mistral changelogs, plus the Bedrock, Together, Groq and Ollama
+catalogs. No other material release or route change was verified.
