@@ -9,6 +9,8 @@
       "creator": "qwen",
       "include": "all",
       "exclude": [
+        "goodwin71/Qwen-Audio-Jev-Base",
+        "goodwin71/Qwen-Audio-Jev-Tiny",
         "qwen4-max-preview",
         "Qwen/Qwen3.8-2.4T-A95B",
         "Qwen/Qwen3.8-27B",

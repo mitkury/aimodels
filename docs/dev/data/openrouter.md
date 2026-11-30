@@ -154,3 +154,10 @@ verify `inclusionai/ling-3.2-flash` through Ant Digital. Its
 has no endpoints. [North Mini Code free](https://openrouter.ai/api/v1/models/cohere/north-mini-code%3Afree/endpoints)
 also has no endpoints and neither its free nor bare ID appears in the model
 list.
+
+## November 30, 2026 reconciliation
+
+The [all-modality model list](https://openrouter.ai/api/v1/models?output_modalities=all)
+omits `inclusionai/ling-3.0-tiny`, and its [endpoints response](https://openrouter.ai/api/v1/models/inclusionai/ling-3.0-tiny/endpoints)
+lists no active providers. Remove the OpenRouter mapping and preserve the
+canonical model and its Ant Ling route.

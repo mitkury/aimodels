@@ -60,3 +60,12 @@ The [Claude Platform release notes](https://platform.claude.com/docs/en/release-
 announce that `claude-opus-4-5-20251101` and its `claude-opus-4-5` alias will
 retire from the Claude API on January 22, 2027. The routes remain active during
 the deprecation window, so no provider exclusion is applied yet.
+
+## November 30, 2026 audit
+
+The [lifecycle table](https://platform.claude.com/docs/en/about-claude/model-deprecations)
+marks `claude-opus-4-1-20250805` retired on August 5. Exclude it from the
+native provider and retain its historical record and verified OpenRouter
+route. Claude Sonnet 4.5 is scheduled for retirement on November 30 and
+still appeared as Deprecated in the lifecycle table during this audit.
+OpenRouter continued to list its Sonnet 4.5 endpoints.

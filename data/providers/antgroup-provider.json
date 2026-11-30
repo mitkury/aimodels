@@ -9,6 +9,7 @@
       "creator": "antgroup",
       "include": "all",
       "exclude": [
+        "inclusionAI/ZwZ2-27B-Qwen3.8",
         "lingdt-decision-fast-1.0",
         "lingsante-medguard-4b",
         "inclusionAI/Ming-Image-0.2-Design",

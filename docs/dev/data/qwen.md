@@ -134,3 +134,15 @@ selector remains callable but now automatically routes to `qwen4-max`, with
 production pricing and usage accounting. Keep the preview's historical model
 record, but map current Token Plan availability to `qwen4-max` rather than
 claiming that the preview model is still served.
+
+## November 30, 2026 audit
+
+The [Qwen-Audio-Jev project](https://github.com/QwenAudio/Qwen-Audio-Jev)
+links the [Base](https://huggingface.co/goodwin71/Qwen-Audio-Jev-Base)
+and [Tiny](https://huggingface.co/goodwin71/Qwen-Audio-Jev-Tiny) checkpoints.
+The November 29 [Base upload](https://huggingface.co/goodwin71/Qwen-Audio-Jev-Base/commit/f045f85430c4e7b3b9127edb508a88df688ad5ef)
+and [Tiny upload](https://huggingface.co/goodwin71/Qwen-Audio-Jev-Tiny/commit/9096d6ddaf8f1bd6fa71500e0d5f54b96d5968a3)
+publish CC BY-NC-SA 4.0 weights. The inference repository uses MIT for code.
+Both models take text questions and audio and return decisions with no
+generated text tokens. Tiny supports streaming decisions. Model Studio's
+public catalog does not list either checkpoint as a callable selector.

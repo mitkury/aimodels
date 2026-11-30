@@ -316,3 +316,17 @@ Flash and North Mini Code availability on OpenRouter using its endpoint API.
 Rechecked the OpenAI, Claude Platform, Gemini API, xAI, DeepSeek, Model
 Studio and Mistral changelogs, plus the Bedrock, Together, Groq and Ollama
 catalogs. No other material release or route change was verified.
+
+## November 30, 2026 audit
+
+Rechecked the overlap from the November 29 audit. Added the Qwen Audio Jev
+Base and Tiny checkpoints and Ant Group's Qwen3.8-based ZwZ2 checkpoint.
+Updated two unavailable provider mappings using the OpenRouter endpoint API
+and Claude's lifecycle table. The official Sonnet 4.5 table still marked it as
+deprecated on its scheduled retirement date.
+
+Rechecked OpenAI, Claude Platform, Gemini API, xAI, DeepSeek, Model Studio,
+Mistral, Bedrock, Together, Groq and Ollama. The [BAAI Innata checkpoint](https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-OriginalCmd)
+is a robotics policy with action outputs the catalog schema cannot represent.
+StepFun teased Step 5 and the previously cataloged preview remains the
+verified public selector.

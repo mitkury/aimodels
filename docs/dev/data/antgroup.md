@@ -63,3 +63,13 @@ The [Ming Image 0.2 Design card](https://huggingface.co/inclusionAI/Ming-Image-0
 and [November 25 weight upload](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design/commit/675d9c3c3143ebece150b0b04b08f5edf0af80e4)
 establish an MIT-licensed text-to-image model with 1024- and 2048-level
 resolution presets.
+
+## November 30, 2026 audit
+
+The [ZwZ2 project](https://github.com/inclusionAI/Zooming-without-Zooming-v2)
+and [November 30 checkpoint upload](https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8/commit/b008d5599c486312e7a92be04536f0d5b9644dd1)
+establish `inclusionAI/ZwZ2-27B-Qwen3.8`, a Qwen3.8-based visual question
+answering checkpoint. Its [configuration](https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8/blob/main/config.json)
+sets 262,144 text positions. The main checkpoint does not declare a license.
+The separate [GGUF distribution](https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8-GGUF)
+lists Apache 2.0. No hosted route was verified.

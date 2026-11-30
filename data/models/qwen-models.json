@@ -2,6 +2,20 @@
   "creator": "qwen",
   "models": [
     {
+      "id": "goodwin71/Qwen-Audio-Jev-Base",
+      "name": "Qwen Audio Jev Base",
+      "license": "cc-by-nc-sa-4.0",
+      "capabilities": ["txt-in", "audio-in"],
+      "context": {"type": "token", "total": null, "maxOutput": 0}
+    },
+    {
+      "id": "goodwin71/Qwen-Audio-Jev-Tiny",
+      "name": "Qwen Audio Jev Tiny",
+      "license": "cc-by-nc-sa-4.0",
+      "capabilities": ["txt-in", "audio-in"],
+      "context": {"type": "token", "total": null, "maxOutput": 0}
+    },
+    {
       "id": "qwen4-max",
       "name": "Qwen 4 Max",
       "license": "proprietary",

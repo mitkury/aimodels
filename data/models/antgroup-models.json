@@ -2,6 +2,12 @@
   "creator": "antgroup",
   "models": [
     {
+      "id": "inclusionAI/ZwZ2-27B-Qwen3.8",
+      "name": "ZwZ2 27B Qwen3.8",
+      "capabilities": ["chat", "txt-in", "img-in", "txt-out"],
+      "context": {"type": "token", "total": 262144, "maxOutput": null}
+    },
+    {
       "id": "lingdt-decision-fast-1.0",
       "name": "LingDT Decision Fast 1.0",
       "capabilities": ["txt-in"],
