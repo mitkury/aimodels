@@ -150,72 +150,31 @@ class Model:
     def released_at(self) -> Optional[str]:
         return self.releasedAt
 
-    def _is_included_by(self, entry: Dict[str, Any]) -> bool:
-        if entry.get("creator") != self.creatorId:
-            return False
-
-        include = entry.get("include")
-        if include == "all":
-            return self.id not in (entry.get("exclude") or [])
-        return isinstance(include, list) and self.id in include
-
-    def _provider_mapping(self, provider_id: str) -> Optional[Dict[str, Any]]:
-        provider = AIModels.providers_data.get(provider_id) or {}
-        return next(
-            (
-                entry
-                for entry in (provider.get("models") or [])
-                if self._is_included_by(entry)
-            ),
-            None,
-        )
-
     @property
     def providerIds(self) -> List[str]:
-        ids: Set[str] = set()
-        creator_id = self.creatorId
-        if not creator_id:
-            return []
-
-        for provider_id, provider in AIModels.providers_data.items():
-            is_native = provider_id == creator_id
-            entries = provider.get("models") or []
-
-            # Native provider: include by default, unless models array says otherwise
-            if is_native:
-                if not entries:
-                    ids.add(provider_id)
-                    continue
-                
-                creator_entry = next((e for e in entries if e.get("creator") == creator_id), None)
-                if not creator_entry:
-                    # No entry for creator, default to including all
-                    ids.add(provider_id)
-                elif self._is_included_by(creator_entry):
-                    # Entry exists and includes this model
-                    ids.add(provider_id)
-                continue
-
-            # Non-native provider: only include if explicitly listed
-            if not entries:
-                continue
-            
-            if any(self._is_included_by(entry) for entry in entries):
-                ids.add(provider_id)
-
-        return sorted(ids)
+        return sorted(pid for pid in AIModels.providers_data if self.idFor(pid) is not None)
 
     def idFor(self, provider_id: str) -> Optional[str]:
-        """Resolve the canonical model ID to the ID required by a provider."""
-        if provider_id not in self.providerIds:
+        """Resolve the canonical model ID at the provider boundary."""
+        creator = self.creatorId
+        provider = AIModels.providers_data.get(provider_id)
+        if not creator or provider is None:
             return None
 
-        entry = self._provider_mapping(provider_id)
-        overrides = (entry or {}).get("idOverrides") or {}
-        if self.id in overrides:
-            return overrides[self.id]
-
-        return f"{(entry or {}).get('idPrefix') or ''}{self.id}"
+        for entry in provider.get("models") or []:
+            if entry.get("creator") != creator:
+                continue
+            include = entry.get("include")
+            if include == "all":
+                included = self.id not in (entry.get("exclude") or [])
+            else:
+                included = isinstance(include, list) and self.id in include
+            if included:
+                overrides = entry.get("idOverrides") or {}
+                return overrides.get(self.id, f"{entry.get('idPrefix') or ''}{self.id}")
+            if provider_id == creator:
+                return None
+        return self.id if provider_id == creator else None
 
     def id_for(self, provider_id: str) -> Optional[str]:
         """Pythonic alias for idFor."""
@@ -370,7 +329,7 @@ class ModelCollection(List[Model]):
         return next(
             (
                 model
-                for model in self.fromProvider(provider_id)
+                for model in self
                 if model.idFor(provider_id) == provider_model_id
             ),
             None,
@@ -381,7 +340,7 @@ class ModelCollection(List[Model]):
         return self.fromProviderId(provider_id, provider_model_id)
 
     def fromProvider(self, provider: str) -> "ModelCollection":
-        return self.filter(lambda m: provider in m.providerIds)
+        return self.filter(lambda m: m.idFor(provider) is not None)
 
     # Pythonic aliases matching README in python package
     def from_provider(self, provider: str) -> List[Model]:

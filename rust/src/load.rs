@@ -234,39 +234,28 @@ fn resolve(
 /// A creator's own provider serves all of its models unless its `models` list
 /// has an entry for that creator; other providers serve only what they list.
 fn provider_model_id(provider: &Provider, creator: &str, id: &str) -> Option<String> {
-    let includes = |entry: &&ProviderModels| {
-        entry.creator == creator
-            && match &entry.include {
-                Include::All => !entry.exclude.iter().any(|e| e == id),
-                Include::Only(ids) => ids.iter().any(|i| i == id),
-            }
-    };
-
-    let serves = if provider.id == creator {
-        match provider
-            .models
-            .iter()
-            .find(|entry| entry.creator == creator)
-        {
-            None => true,
-            Some(entry) => includes(&entry),
+    for entry in &provider.models {
+        if entry.creator != creator {
+            continue;
         }
-    } else {
-        provider.models.iter().any(|entry| includes(&entry))
-    };
-    if !serves {
-        return None;
+        let included = match &entry.include {
+            Include::All => !entry.exclude.iter().any(|e| e == id),
+            Include::Only(ids) => ids.iter().any(|i| i == id),
+        };
+        if included {
+            return Some(
+                entry
+                    .id_overrides
+                    .get(id)
+                    .cloned()
+                    .unwrap_or_else(|| format!("{}{id}", entry.id_prefix.as_deref().unwrap_or(""))),
+            );
+        }
+        if provider.id == creator {
+            return None;
+        }
     }
-
-    let mapping = provider.models.iter().find(includes);
-    let id = match mapping {
-        Some(entry) => match entry.id_overrides.get(id) {
-            Some(provider_id) => provider_id.clone(),
-            None => format!("{}{id}", entry.id_prefix.as_deref().unwrap_or("")),
-        },
-        None => id.to_owned(),
-    };
-    Some(id)
+    (provider.id == creator).then(|| id.to_owned())
 }
 
 fn provider(raw: &RawProvider, organizations: &[Organization]) -> Result<Provider, String> {

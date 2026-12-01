@@ -2,7 +2,7 @@ import { Capability } from "./capabilities";
 import { ModelContext } from "./modelContext";
 import { ModelSource } from "./modelSource";
 import { ModelCollection } from "./modelCollection";
-import type { Provider, ProviderModelsEntry } from "./provider";
+import type { Provider } from "./provider";
 import { Organization } from "./organization";
 
 /**
@@ -86,68 +86,27 @@ export class Model {
     return this.source.releasedAt ?? this.source.overrides?.releasedAt;
   }
 
-  private isIncludedBy(entry: ProviderModelsEntry): boolean {
-    if (entry.creator !== this.creatorId) return false;
-    if (entry.include === 'all') return !entry.exclude?.includes(this.id);
-    return entry.include.includes(this.id);
-  }
-
-  private providerMapping(providerId: string): ProviderModelsEntry | undefined {
-    return ModelCollection.providersData[providerId]?.models?.find(entry => this.isIncludedBy(entry));
-  }
-  
-  // Getters for related objects
   get providerIds(): string[] {
-    const ids = new Set<string>();
-    const creatorId = this.creatorId;
-    if (!creatorId) return [];
-
-    for (const [providerId, provider] of Object.entries(ModelCollection.providersData)) {
-      const isNative = providerId === creatorId;
-      const entries = provider.models;
-
-      // Native provider: include by default, unless models array says otherwise
-      if (isNative) {
-        if (!entries || entries.length === 0) {
-          ids.add(providerId);
-          continue;
-        }
-        
-        const creatorEntry = entries.find(e => e.creator === creatorId);
-        if (!creatorEntry) {
-          // No entry for creator, default to including all
-          ids.add(providerId);
-        } else if (this.isIncludedBy(creatorEntry)) {
-          // Entry exists and includes this model
-          ids.add(providerId);
-        }
-        continue;
-      }
-
-      // Non-native provider: only include if explicitly listed
-      if (!entries) continue;
-      
-      if (entries.some(entry => this.isIncludedBy(entry))) {
-        ids.add(providerId);
-      }
-    }
-
-    return Array.from(ids);
+    return Object.keys(ModelCollection.providersData).filter(id => this.idFor(id) !== undefined);
   }
 
-  /**
-   * Resolve this catalog model's canonical ID to the ID required by a provider.
-   * Returns undefined when the provider does not expose this model.
-   */
+  /** Resolve the canonical model ID at the provider boundary. */
   idFor(providerId: string): string | undefined {
-    if (!this.providerIds.includes(providerId)) return undefined;
-
-    const entry = this.providerMapping(providerId);
-    const override = entry?.idOverrides?.[this.id];
-
-    return override ?? `${entry?.idPrefix ?? ''}${this.id}`;
+    const creator = this.creatorId;
+    if (!creator || !Object.prototype.hasOwnProperty.call(ModelCollection.providersData, providerId)) return undefined;
+    const provider = ModelCollection.providersData[providerId];
+    for (const entry of provider.models ?? []) {
+      if (entry.creator !== creator) continue;
+      const included = entry.include === 'all'
+        ? !entry.exclude?.includes(this.id)
+        : entry.include.includes(this.id);
+      if (included) return entry.idOverrides?.[this.id] ?? `${entry.idPrefix ?? ''}${this.id}`;
+      // The native provider's first entry for its creator defines its availability.
+      if (providerId === creator) return undefined;
+    }
+    return providerId === creator ? this.id : undefined;
   }
-  
+
   get providers(): Provider[] {
     const providers = [];
 

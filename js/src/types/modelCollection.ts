@@ -122,19 +122,17 @@ export class ModelCollection extends Array<Model> {
 
   /** Find a canonical model from an ID returned by a provider. */
   fromProviderId(providerId: string, providerModelId: string): Model | undefined {
-    return this.fromProvider(providerId).find(model => model.idFor(providerId) === providerModelId);
+    return this.find(model => model.idFor(providerId) === providerModelId);
   }
 
   /** Get models available from a specific provider */
   fromProvider(provider: string): ModelCollection {
-    return this.filter(model => model.providerIds.includes(provider));
+    return this.filter(model => model.idFor(provider) !== undefined);
   }
 
   /** Get models available from a specific creator */
   fromCreator(creator: string): ModelCollection {
-    return new ModelCollection(
-      this.filter(model => model.creatorId === creator)
-    );
+    return this.filter(model => model.creatorId === creator);
   }
 
   /** Filter models by minimum context window size */
