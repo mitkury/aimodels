@@ -93,6 +93,7 @@ def test_find_specific_model():
 def test_provider_specific_model_ids():
     model = models.id("gpt-5.1")
     assert model is not None
+    assert models.from_provider_id("openrouter", {}.get("model")) is None
     assert model.id_for("openai") == "gpt-5.1"
     assert model.id_for("openrouter") == "openai/gpt-5.1"
     assert models.resolve_model_id_for_provider("gpt-5.1", "openrouter") == "openai/gpt-5.1"

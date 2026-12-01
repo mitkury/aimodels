@@ -22,6 +22,8 @@ describe('aimodels package', () => {
     expect(models.resolveModelIdForProvider('gpt-5.1', 'openrouter')).toBe(
       'openai/gpt-5.1'
     );
+    const incompleteResponse = JSON.parse('{}');
+    expect(models.fromProviderId('openrouter', incompleteResponse.model)).toBeUndefined();
     expect(models.fromProviderId('openrouter', 'openai/gpt-5.1')?.id).toBe('gpt-5.1');
     expect(model?.idFor('anthropic')).toBeUndefined();
     expect(models.id('gpt-realtime-2.1')?.idFor('openrouter')).toBeUndefined();

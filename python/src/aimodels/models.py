@@ -326,6 +326,8 @@ class ModelCollection(List[Model]):
 
     def fromProviderId(self, provider_id: str, provider_model_id: str) -> Optional[Model]:
         """Find a canonical model from an ID returned by a provider."""
+        if not isinstance(provider_model_id, str):
+            return None
         return next(
             (
                 model

@@ -122,6 +122,7 @@ export class ModelCollection extends Array<Model> {
 
   /** Find a canonical model from an ID returned by a provider. */
   fromProviderId(providerId: string, providerModelId: string): Model | undefined {
+    if (typeof providerModelId !== 'string') return undefined;
     return this.find(model => model.idFor(providerId) === providerModelId);
   }
 
