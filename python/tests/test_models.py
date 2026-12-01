@@ -566,3 +566,45 @@ def test_november_aliases_licenses_and_modalities():
     assert not models.id("gemini-3.8-flash-tts").canChat()
     assert models.id("google/embeddinggemma-2").context.dimensions == 768
     assert models.id("embed-v5.0-fast").context.dimensions == 2048
+
+
+def test_pythonic_filters_chain_from_any_collection():
+    compatible = models.from_provider("openrouter").from_creator("openai").with_min_context(32768)
+    assert compatible.can_chat() == models.fromProvider("openrouter").fromCreator("openai").withMinContext(32768).canChat()
+    assert compatible.id("gpt-6.2-sol") is models.id("gpt-6.2-sol")
+
+
+def test_catalog_directories_include_entries_without_models():
+    assert {p.id for p in models.providers} == set(models.providers_data)
+    assert {o["id"] for o in models.organizations} == set(models.orgs_data)
+    assert models.orgs == models.organizations
+    assert {p.id for p in models.active_providers} == {pid for m in models for pid in m.providerIds}
+    assert {o["id"] for o in models.creators} == {m.creatorId for m in models}
+    subset = models.from_creator("google")
+    assert {o["id"] for o in subset.creators} == {"google"}
+    assert subset.active_providers == subset.providers
+
+
+def test_variants_inherit_metadata_without_inheriting_override_records(tmp_path, monkeypatch):
+    import json
+
+    for store in ("model_sources", "providers_data", "orgs_data"):
+        monkeypatch.setattr(aimodels.AIModels, store, {})
+    monkeypatch.setattr(aimodels.AIModels, "_data_root", lambda self: tmp_path)
+    (tmp_path / "models").mkdir()
+    (tmp_path / "providers").mkdir()
+    (tmp_path / "orgs.json").write_text("{}")
+    records = [
+        {"id": "base", "name": "Base", "capabilities": ["chat"], "context": {"type": "token"}},
+        {"id": "snapshot", "extends": "base", "overrides": {
+            "aliases": ["snapshot-latest"], "releasedAt": "2026-01-20", "name": "Snapshot"
+        }},
+        {"id": "variant", "extends": "snapshot"},
+    ]
+    (tmp_path / "models/sample-models.json").write_text(json.dumps({"creator": "sample", "models": records}))
+    catalog = aimodels.AIModels()
+    variant = catalog.id("variant")
+    assert variant.name == "Snapshot"
+    assert variant.aliases is None
+    assert variant.released_at is None
+    assert variant.overrides is None

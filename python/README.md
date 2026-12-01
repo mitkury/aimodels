@@ -31,6 +31,7 @@ full_stack_models = models.can("chat", "fn-out", "json-out")
 
 # Find models by provider
 openai_models = models.from_provider("openai")
+openrouter_chat = models.from_provider("openrouter").can_chat().with_min_context(32768)
 
 # Find models by creator
 meta_models = models.from_creator("meta")
@@ -46,6 +47,12 @@ print(model.providerIds)
 # Resolve canonical IDs at the provider boundary
 print(model.id_for("openrouter"))  # openai/gpt-6.2-sol
 canonical = models.from_provider_id("openrouter", "openai/gpt-6.2-sol")
+
+# Browse complete directories or entries represented by models
+all_providers = models.providers
+active_providers = models.active_providers
+organizations = models.organizations
+creators = models.creators
 
 # Get provider information
 provider = models.get_provider("openai")

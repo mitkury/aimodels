@@ -4,7 +4,7 @@ Core functionality for working with AI models.
 
 import json
 from pathlib import Path
-from typing import List, Optional, Dict, Any, Set, Union, Callable
+from typing import List, Optional, Dict, Any, Tuple, Union, Callable
 from dataclasses import dataclass, field
 from enum import Enum
 
@@ -344,15 +344,12 @@ class ModelCollection(List[Model]):
     def fromProvider(self, provider: str) -> "ModelCollection":
         return self.filter(lambda m: m.idFor(provider) is not None)
 
-    # Pythonic aliases matching README in python package
-    def from_provider(self, provider: str) -> List[Model]:
-        return list(self.fromProvider(provider))
+    from_provider = fromProvider
 
     def fromCreator(self, creator: str) -> "ModelCollection":
         return self.filter(lambda m: m.creatorId == creator)
 
-    def from_creator(self, creator: str) -> List[Model]:
-        return list(self.fromCreator(creator))
+    from_creator = fromCreator
 
     def withMinContext(self, tokens: int) -> "ModelCollection":
         def ok(m: Model) -> bool:
@@ -364,30 +361,27 @@ class ModelCollection(List[Model]):
             return ctx.total >= tokens
         return self.filter(ok)
 
-    def with_min_context(self, tokens: int) -> List[Model]:
-        return list(self.withMinContext(tokens))
+    with_min_context = withMinContext
 
-    # Providers and orgs data resolved via AIModels static stores
     @property
-    def providers(self) -> List[Provider]:
-        # unique providerIds across models
+    def active_providers(self) -> List[Provider]:
         provider_ids = sorted({pid for m in self for pid in m.providerIds})
-        providers: List[Provider] = []
-        for pid in provider_ids:
-            provider = AIModels.providers_data.get(pid)
-            org = AIModels.orgs_data.get(pid, {"id": pid, "name": pid})
-            if provider:
-                providers.append(Provider.from_sources({"id": pid, **org}, provider))
-        return providers
+        providers = (self.getProvider(pid) for pid in provider_ids)
+        return [p for p in providers if p is not None]
+
+    activeProviders = active_providers
+    providers = active_providers
 
     @property
-    def orgs(self) -> List[Dict[str, Any]]:
+    def creators(self) -> List[Dict[str, Any]]:
         creator_ids = sorted({m.creatorId for m in self if m.creatorId})
         return [
             {**AIModels.orgs_data[cid], "id": cid}
             for cid in creator_ids
             if cid in AIModels.orgs_data
         ]
+
+    orgs = creators
 
     def getProvider(self, provider_id: str) -> Optional[Provider]:
         provider = AIModels.providers_data.get(provider_id)
@@ -431,6 +425,19 @@ class AIModels(ModelCollection):
         # Load and build models list, then initialize base list
         models = self._load_and_build_models()
         super().__init__(models)
+
+    @property
+    def providers(self) -> List[Provider]:
+        return [
+            Provider.from_sources(self.orgs_data.get(pid, {}), self.providers_data[pid])
+            for pid in sorted(self.providers_data)
+        ]
+
+    @property
+    def organizations(self) -> List[Dict[str, Any]]:
+        return [{**self.orgs_data[oid], "id": oid} for oid in sorted(self.orgs_data)]
+
+    orgs = organizations
 
     def _data_root(self) -> Path:
         """Resolve data directory location.
@@ -479,46 +486,30 @@ class AIModels(ModelCollection):
                         src["creatorId"] = creator_id
                     AIModels.model_sources[src["id"]] = src
 
-        # Build initial Model objects and resolve inheritance similarly to JS Model.resolveProperty
-        models: Dict[str, Model] = {}
-        for model_id, source in AIModels.model_sources.items():
-            models[model_id] = Model(source)
+        resolved: Dict[str, Dict[str, Any]] = {}
 
-        # Resolve inheritance by producing final models list
-        def resolve_model(source_id: str, seen: Optional[Set[str]] = None) -> Dict[str, Any]:
-            if seen is None:
-                seen = set()
-            if source_id in seen:
-                raise ValueError(f"Circular inheritance detected: {' -> '.join(list(seen) + [source_id])}")
-            seen.add(source_id)
-            src = AIModels.model_sources[source_id]
+        def resolve_model(model_id: str, path: Tuple[str, ...] = ()) -> Dict[str, Any]:
+            if model_id in resolved:
+                return resolved[model_id]
+            if model_id in path:
+                raise ValueError(f"Circular inheritance detected: {' -> '.join((*path, model_id))}")
+            src = AIModels.model_sources[model_id]
             base_id = src.get("extends")
-            if not base_id:
-                return src
-            if base_id not in AIModels.model_sources:
-                raise ValueError(f"Base model '{base_id}' not found for '{source_id}'")
-            base = resolve_model(base_id, seen)
-            overrides = src.get("overrides") or {}
-            # Match JavaScript precedence: direct fields on the extending record
-            # win over overrides, which win over inherited base metadata.
-            merged = {**base, **overrides, **src}
+            inherited = {}
+            if base_id:
+                if base_id not in AIModels.model_sources:
+                    raise ValueError(f"Base model '{base_id}' not found for '{model_id}'")
+                base = resolve_model(base_id, (*path, model_id))
+                # Identity and the raw overrides belong to one record.
+                inherited = {
+                    key: base[key]
+                    for key in ("name", "capabilities", "context", "license", "languages")
+                    if key in base
+                }
+            resolved[model_id] = {**inherited, **(src.get("overrides") or {}), **src}
+            return resolved[model_id]
 
-            # Aliases and release dates identify a specific model record. They
-            # must be declared by the extending record rather than inherited
-            # from an older snapshot or related variant.
-            for identity_key in ("aliases", "releasedAt"):
-                if identity_key not in src and identity_key not in overrides:
-                    merged.pop(identity_key, None)
-            return merged
-
-        final_models: List[Model] = []
-        for model_id in AIModels.model_sources.keys():
-            resolved_source = resolve_model(model_id)
-            final_models.append(Model(resolved_source))
-
-        # Ensure deterministic order
-        final_models.sort(key=lambda m: m.id)
-        return final_models
+        return [Model(resolve_model(model_id)) for model_id in sorted(AIModels.model_sources)]
 
 # Create singleton instance
 models = AIModels()
