@@ -19,7 +19,7 @@ export const ModelSourceSchema = z.object({
     .object({
       name: z.string().optional(),
       capabilities: z.array(CapabilitySchema).optional(),
-      context: z.unknown().optional(),
+      context: ModelContextSchema.optional(),
       license: z.string().optional(),
       aliases: z.array(z.string()).optional(),
       releasedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
