@@ -69,3 +69,13 @@ native provider and retain its historical record and verified OpenRouter
 route. Claude Sonnet 4.5 is scheduled for retirement on November 30 and
 still appeared as Deprecated in the lifecycle table during this audit.
 OpenRouter continued to list its Sonnet 4.5 endpoints.
+
+## December 1, 2026 audit
+
+The [November 30 Claude API release notes](https://platform.claude.com/docs/en/release-notes/overview)
+confirm retirement of `claude-sonnet-4-5-20250929` and its alias
+`claude-sonnet-4-5`. [OpenRouter's live endpoint list](https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-4.5/endpoints)
+still lists Amazon Bedrock. The [Bedrock model card](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-4-5.html)
+documents `us.anthropic.claude-sonnet-4-5-20250929-v1:0` as the US
+inference profile and marks the model Legacy through April 8, 2027 in
+commercial regions.

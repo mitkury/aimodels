@@ -330,3 +330,15 @@ Mistral, Bedrock, Together, Groq and Ollama. The [BAAI Innata checkpoint](https:
 is a robotics policy with action outputs the catalog schema cannot represent.
 StepFun teased Step 5 and the previously cataloged preview remains the
 verified public selector.
+
+## December 1, 2026 audit
+
+Added production Step 5 with OpenRouter and Vercel routes, Liquid d1.3-ultra
+on OpenRouter, and the Clipstral and Sing VL S1 27B public checkpoints.
+Reconciled the Sonnet 4.5 and GPT Image retirements and Gemini 2.5
+redirects with current provider listings. OpenRouter's new Gemini and
+Kimi family redirects resolve dynamically, so the catalog retains exact
+model-specific mappings.
+
+Rechecked the OpenAI, Claude, Gemini, xAI, DeepSeek, Model Studio, and
+Mistral changelogs and the Bedrock, Together, Groq and Ollama catalogs.

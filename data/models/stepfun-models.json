@@ -2,6 +2,12 @@
   "creator": "stepfun",
   "models": [
     {
+      "id": "step-5",
+      "name": "Step 5",
+      "capabilities": ["chat", "txt-in", "img-in", "video-in", "txt-out", "reason", "fn-out", "json-out"],
+      "context": {"type": "token", "total": 1000000, "maxOutput": 64000}
+    },
+    {
       "id": "step-5-preview",
       "name": "Step 5 Preview",
       "license": "stepfun-model-1.0",

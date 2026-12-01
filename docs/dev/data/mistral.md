@@ -71,3 +71,13 @@ deprecated in the [2024 changelog](https://docs.mistral.ai/resources/changelogs)
 The [DeepSeek 1017 model card](https://docs.mistral.ai/models/deepseek-v4-flash-1017)
 documents Mistral's `deepseek-v4-1-flash-1017` route and a 128K output cap.
 The catalog keeps the native DeepSeek limit on the shared record.
+
+## December 1, 2026 audit
+
+Mistral's [November 30 announcement](https://mistral.ai/news/mistral-multimodal-embed)
+and [Apache 2.0 checkpoint](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B)
+establish Clipstral as a text, image and video encoder returning normalized
+1,024-dimensional vectors. The [weight commit](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B/commit/06ba5d8be128acf4e0d8b429d4e1f356e8e4460e)
+contains the checkpoint and inference code. The
+[model card](https://docs.mistral.ai/models/mistral-multimodal-embed)
+documents no fixed text context limit. No hosted selector was verified.

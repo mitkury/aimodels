@@ -27,3 +27,10 @@ and extraction from images and audio. The [native decisions API](https://docs.li
 uses `/decisions/v1/systemone`. The public model table still describes d1.2,
 so the new model's context limit and pricing are unset. Liquid lists
 OpenRouter and Vercel as forthcoming.
+
+## December 1, 2026 audit
+
+The [OpenRouter decisions list](https://openrouter.ai/api/v1/models?output_modalities=decisions)
+and [live provider endpoint](https://openrouter.ai/api/v1/models/liquid/d1.3-ultra/endpoints)
+verify `liquid/d1.3-ultra` with Liquid as the serving provider and a
+65,536-token route limit. Keep the intrinsic native limit unset.

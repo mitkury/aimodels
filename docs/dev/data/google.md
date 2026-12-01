@@ -201,3 +201,12 @@ documents `aiplatform.googleapis.com` GenerateContent requests.
 This restricted selector is not a Gemini Developer API route. Exclude it from
 the `generativelanguage.googleapis.com` provider and map it only to the Gemini
 Enterprise Agent Platform provider.
+
+## December 1, 2026 audit
+
+The [Gemini API deprecation schedule](https://ai.google.dev/gemini-api/docs/deprecations)
+routes `gemini-2.5-pro` to `gemini-3.8-flash` and `gemini-2.5-flash`
+to `gemini-3.5-flash-lite` from December 1. Retain the old model records
+and use the replacement selectors for current mappings. OpenRouter's
+[model list](https://openrouter.ai/api/v1/models?output_modalities=all)
+omits both old stable routes and their endpoints return no providers.

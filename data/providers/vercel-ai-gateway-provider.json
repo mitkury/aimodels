@@ -5,6 +5,11 @@
   "apiDocsUrl": "https://vercel.com/docs/ai-gateway/sdks-and-apis/openai-chat-completions",
   "models": [
     {
+      "creator": "stepfun",
+      "include": ["step-5"],
+      "idPrefix": "stepfun/"
+    },
+    {
       "creator": "thinkingmachines",
       "include": [
         "thinkingmachines/Inkling-2-Small"

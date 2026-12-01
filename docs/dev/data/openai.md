@@ -144,3 +144,12 @@ independently lists all four selectors. Treat these selectable configurations
 as variants of their corresponding base models; do not infer a new context,
 modality, or tool surface. The same changelog updates the moving `chat-latest`
 snapshot on November 24, which does not create a new catalog model.
+
+## December 1, 2026 audit
+
+OpenAI's [deprecation table](https://developers.openai.com/api/docs/deprecations)
+and [GPT Image 1 Mini card](https://developers.openai.com/api/docs/models/gpt-image-1-mini)
+confirm the December 1 shutdown of `gpt-image-1-mini` and
+`gpt-image-1.5`, including the latter's dated snapshot. The table also
+retires the unlisted `chatgpt-image-latest`. The replacements are
+`gpt-image-2.6-sunburst` and `gpt-image-2.6-flare`.

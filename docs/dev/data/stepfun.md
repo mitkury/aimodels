@@ -40,3 +40,12 @@ limit over the checkpoint card's 1M output claim or the request parameter's
 is StepFun Model License 1.0, recorded as `stepfun-model-1.0`. OpenRouter has
 `stepfun/step-5-preview`. No API launch day is inferred from the October 15
 weight release.
+
+## December 1, 2026 audit
+
+The [Step 5 API guide](https://platform.stepfun.ai/docs/en/guides/models/step-5)
+documents the production selector `step-5`, text/image/video input, a
+one-million-token context and a 64,000-token output limit. It supports
+adjustable thinking, tools and JSON schema. [OpenRouter](https://openrouter.ai/stepfun/step-5)
+and [Vercel AI Gateway](https://vercel.com/ai-gateway/models/stepfun/step-5)
+serve it as `stepfun/step-5`. The Preview remains independently listed.

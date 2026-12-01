@@ -73,3 +73,12 @@ answering checkpoint. Its [configuration](https://huggingface.co/inclusionAI/ZwZ
 sets 262,144 text positions. The main checkpoint does not declare a license.
 The separate [GGUF distribution](https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8-GGUF)
 lists Apache 2.0. No hosted route was verified.
+
+## December 1, 2026 audit
+
+The [Sing VL S1 27B card](https://huggingface.co/inclusionAI/SingVL_S1_27B)
+and [weight upload](https://huggingface.co/inclusionAI/SingVL_S1_27B/commit/d8282123fdb9a345767477a676bd1e53faded594)
+publish Apache 2.0 weights for text and image decisions. The model scores
+candidate answers directly without generating output tokens. Its
+[configuration](https://huggingface.co/inclusionAI/SingVL_S1_27B/blob/main/config.json)
+sets 262,144 text positions. No hosted selector was verified.

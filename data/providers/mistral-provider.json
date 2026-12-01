@@ -8,7 +8,7 @@
     {
       "creator": "mistral",
       "include": "all",
-      "exclude": ["mistral-ocr-4-0"]
+      "exclude": ["mistral-ocr-4-0", "mistralai/Mistral-Multimodal-Embed-1B"]
     },
     {
       "creator": "deepseek",

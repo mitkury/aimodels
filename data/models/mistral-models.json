@@ -2,6 +2,13 @@
   "creator": "mistral",
   "models": [
     {
+      "id": "mistralai/Mistral-Multimodal-Embed-1B",
+      "name": "Mistral Multimodal Embed 1B (Clipstral)",
+      "license": "apache-2.0",
+      "capabilities": ["txt-in", "img-in", "video-in", "vec-out"],
+      "context": {"type": "embedding", "total": null, "dimensions": 1024, "normalized": true}
+    },
+    {
       "id": "voxtral-mini-transcribe-3-0",
       "name": "Voxtral Mini Transcribe 3",
       "license": "proprietary",
