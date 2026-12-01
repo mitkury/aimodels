@@ -1,126 +1,47 @@
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { join, resolve, extname } from 'node:path';
+import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ModelCollectionSchema } from './model';
-import { ProviderSourceSchema } from './provider';
+import type { z } from 'zod';
+import { ModelCollectionSchema, type Model, type ModelCollection } from './model';
+import { ProviderSourceSchema, type ProviderSource } from './provider';
 import { OrganizationsMapSchema } from './organization';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = resolve(__filename, '..');
-const rootDir = resolve(__dirname, '../../..');
-const dataDir = resolve(rootDir, 'data');
+const dataDir = fileURLToPath(new URL('../../../data/', import.meta.url));
 
-function readJson(path: string) {
-  const raw = readFileSync(path, 'utf-8');
-  return JSON.parse(raw);
-}
-
-function logIssues(error: unknown) {
+function readCatalogFile<T>(file: string, schema: z.ZodType<T, z.ZodTypeDef, unknown>): T | undefined {
   try {
-    // ZodError shape has `issues`, but avoid `any` here.
-    const maybeIssues = (error as { issues?: unknown }).issues;
-    console.error(JSON.stringify(maybeIssues ?? error, null, 2));
-  } catch {
-    console.error(error);
+    const source = JSON.parse(readFileSync(join(dataDir, file), 'utf8'));
+    return schema.parse(source);
+  } catch (error) {
+    console.error(`Invalid catalog file ${file}:`, error instanceof Error ? error.message : error);
+    return undefined;
   }
 }
 
-function validateModelsDir() {
-  const modelsDir = join(dataDir, 'models');
-  const files = readdirSync(modelsDir).filter(f => extname(f) === '.json');
-  let ok = true;
-  for (const f of files) {
-    const full = join(modelsDir, f);
-    const data = readJson(full);
-    const res = ModelCollectionSchema.safeParse(data);
-    if (!res.success) {
-      ok = false;
-      console.error(`Schema validation failed for models file: ${f}`);
-      logIssues(res.error);
-    }
+function readCollections<T>(directory: string, schema: z.ZodType<T, z.ZodTypeDef, unknown>) {
+  const records: { file: string; data: T }[] = [];
+  let valid = true;
+  for (const file of readdirSync(join(dataDir, directory)).filter(file => file.endsWith('.json'))) {
+    const data = readCatalogFile(join(directory, file), schema);
+    if (data === undefined) valid = false;
+    else records.push({ file, data });
   }
-  return ok;
+  return valid ? records : undefined;
 }
 
-function validateProvidersDir() {
-  const providersDir = join(dataDir, 'providers');
-  const files = readdirSync(providersDir).filter(f => extname(f) === '.json');
-  let ok = true;
-  for (const f of files) {
-    const full = join(providersDir, f);
-    const data = readJson(full);
-    const res = ProviderSourceSchema.safeParse(data);
-    if (!res.success) {
-      ok = false;
-      console.error(`Schema validation failed for provider file: ${f}`);
-      logIssues(res.error);
-    }
-  }
-  return ok;
-}
-
-function validateOrgsFile() {
-  const orgsPath = join(dataDir, 'orgs.json');
-  if (!existsSync(orgsPath)) return false;
-  const data = readJson(orgsPath);
-  const res = OrganizationsMapSchema.safeParse(data);
-  if (!res.success) {
-    console.error('Schema validation failed for orgs.json');
-    logIssues(res.error);
-    return false;
-  }
-  return true;
-}
-
-type RawModel = {
-  id: string;
-  aliases?: string[];
-  extends?: string;
-  overrides?: {
-    aliases?: string[];
-  };
-};
-
-type RawModelCollection = {
-  creator: string;
-  models: RawModel[];
-};
-
-type RawProviderEntry = {
-  creator: string;
-  include: 'all' | string[];
-  exclude?: string[];
-  idPrefix?: string;
-  idOverrides?: Record<string, string>;
-};
-
-type RawProvider = {
-  id: string;
-  models?: RawProviderEntry[];
-};
-
-function validateRelationships() {
-  const orgs = readJson(join(dataDir, 'orgs.json')) as Record<string, unknown>;
-  const modelFiles = readdirSync(join(dataDir, 'models')).filter(f => extname(f) === '.json');
-  const providerFiles = readdirSync(join(dataDir, 'providers')).filter(f => extname(f) === '.json');
-  const collections = modelFiles.map(file => ({
-    file,
-    data: readJson(join(dataDir, 'models', file)) as RawModelCollection,
-  }));
-  const providers = providerFiles.map(file => ({
-    file,
-    data: readJson(join(dataDir, 'providers', file)) as RawProvider,
-  }));
-
+function validateRelationships(
+  orgs: z.infer<typeof OrganizationsMapSchema>,
+  collections: { file: string; data: ModelCollection }[],
+  providers: { file: string; data: ProviderSource }[],
+) {
   let ok = true;
   const fail = (message: string) => {
     ok = false;
     console.error(`Data relationship validation failed: ${message}`);
   };
 
-  const creators = new Set(collections.map(collection => collection.data.creator));
   const creatorFiles = new Map<string, string>();
-  const modelsById = new Map<string, { creator: string; file: string; model: RawModel }>();
+  const modelsById = new Map<string, { creator: string; file: string; model: Model }>();
 
   for (const { file, data } of collections) {
     const existingCreatorFile = creatorFiles.get(data.creator);
@@ -196,7 +117,7 @@ function validateRelationships() {
 
     const resolvedProviderIds = new Map<string, string>();
     for (const entry of provider.models ?? []) {
-      if (!creators.has(entry.creator)) {
+      if (!creatorFiles.has(entry.creator)) {
         fail(`${file} references unknown model creator '${entry.creator}'`);
         continue;
       }
@@ -239,13 +160,10 @@ function validateRelationships() {
 }
 
 function main() {
-  let ok = true;
-  ok &&= validateModelsDir();
-  ok &&= validateProvidersDir();
-  ok &&= validateOrgsFile();
-  ok &&= validateRelationships();
-
-  if (!ok) {
+  const collections = readCollections('models', ModelCollectionSchema);
+  const providers = readCollections('providers', ProviderSourceSchema);
+  const orgs = readCatalogFile('orgs.json', OrganizationsMapSchema);
+  if (!collections || !providers || !orgs || !validateRelationships(orgs, collections, providers)) {
     console.error('❌ Data validation failed');
     process.exit(1);
   } else {
