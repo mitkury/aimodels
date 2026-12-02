@@ -28,6 +28,7 @@ metadata. Read the page that matches the model file being changed:
 - [Liquid AI](./liquid.md)
 - [Meta](./meta.md)
 - [Meituan](./meituan.md)
+- [Microsoft](./microsoft.md)
 - [MiniMax](./minimax.md)
 - [Mistral](./mistral.md)
 - [NVIDIA](./nvidia.md)
@@ -40,12 +41,14 @@ metadata. Read the page that matches the model file being changed:
 - [Recraft](./recraft.md)
 - [Salesforce](./salesforce.md)
 - [Sarvam AI](./sarvam.md)
+- [ScaleDown](./scaledown.md)
 - [Sber](./sber.md)
 - [SenseTime](./sensetime.md)
 - [Shanghai Artificial Intelligence Laboratory](./internlm.md)
 - [StepFun](./stepfun.md)
 - [Thinking Machines Lab](./thinkingmachines.md)
 - [Tencent](./tencent.md)
+- [T-Tech](./t-tech.md)
 - [Upstage](./upstage.md)
 - [Xiaomi](./xiaomi.md)
 - [xAI](./xai.md)
@@ -342,3 +345,20 @@ model-specific mappings.
 
 Rechecked the OpenAI, Claude, Gemini, xAI, DeepSeek, Model Studio, and
 Mistral changelogs and the Bedrock, Together, Groq and Ollama catalogs.
+
+## December 2, 2026 audit
+
+Added Amazon Ergo 1.0, the public GLM-5.4 API, NVIDIA's hosted reranker,
+Microsoft's Azure LLM Speech route, ScaleDown Toolcall, and the T-Decision-1
+and Skill-Venus checkpoints. Reconciled Ling 3.2 Flash availability with
+OpenRouter's endpoint API. The creator and provider notes link the evidence
+for each change.
+
+Rechecked OpenAI, Claude Platform, Gemini API, xAI, DeepSeek, Model Studio,
+Mistral, Bedrock, Together, Groq, Ollama, and OpenRouter's modality lists.
+InclusionAI's [UBTree checkpoint](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree)
+is a speculative drafter that requires a separate target model.
+[Ming Image 0.2 Design Layer](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer)
+publishes [weights](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer/commit/6690fa1d857cc549564f34de2432d6ece8084a8e)
+for image decomposition. Its caller-specified layer count has no documented
+maximum, which the current image context schema requires.

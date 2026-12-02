@@ -2,6 +2,25 @@
   "creator": "aws",
   "models": [
     {
+      "id": "amazon.ergo-1.0",
+      "name": "Amazon Ergo 1.0",
+      "license": "amazon-ergo-open-weights",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "json-out",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": 131072
+      },
+      "releasedAt": "2026-12-01"
+    },
+    {
       "id": "amazon.nova-2-5-sonic",
       "name": "Amazon Nova 2.5 Sonic",
       "license": "proprietary",

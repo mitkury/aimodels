@@ -1,0 +1,32 @@
+{
+  "creator": "t-tech",
+  "models": [
+    {
+      "id": "t-tech/T-Decision-1-27B",
+      "name": "T-Decision-1 27B",
+      "license": "apache-2.0",
+      "capabilities": ["txt-in"],
+      "context": {"type": "token", "total": null, "maxOutput": 0}
+    },
+    {
+      "id": "t-tech/T-Decision-1-9B",
+      "extends": "t-tech/T-Decision-1-27B",
+      "overrides": {"name": "T-Decision-1 9B"}
+    },
+    {
+      "id": "t-tech/T-Decision-1-4B",
+      "extends": "t-tech/T-Decision-1-27B",
+      "overrides": {"name": "T-Decision-1 4B"}
+    },
+    {
+      "id": "t-tech/T-Decision-1-2B",
+      "extends": "t-tech/T-Decision-1-27B",
+      "overrides": {"name": "T-Decision-1 2B"}
+    },
+    {
+      "id": "t-tech/T-Decision-1-0.8B",
+      "extends": "t-tech/T-Decision-1-27B",
+      "overrides": {"name": "T-Decision-1 0.8B"}
+    }
+  ]
+}

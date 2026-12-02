@@ -197,7 +197,6 @@
       "include": [
         "lingdt-decision-fast-1.0",
         "inclusionAI/LingSante-3.1-air-VL",
-        "Ling-3.2-flash",
         "Ling-3.1-flash",
         "Ling-3.0-flash-VL"
       ],
@@ -205,8 +204,7 @@
         "lingdt-decision-fast-1.0": "antdigital/lingdt-decision-fast-1.0:free",
         "inclusionAI/LingSante-3.1-air-VL": "inclusionai/lingsante-3.1-air-vl",
         "Ling-3.1-flash": "inclusionai/ling-3.1-flash",
-        "Ling-3.0-flash-VL": "inclusionai/ling-3.0-flash-vl",
-        "Ling-3.2-flash": "inclusionai/ling-3.2-flash"
+        "Ling-3.0-flash-VL": "inclusionai/ling-3.0-flash-vl"
       }
     },
     {
@@ -227,12 +225,25 @@
     {
       "creator": "zai",
       "include": [
+        "glm-5.4",
         "glm-5.3-flashx",
         "glm-5.3",
         "glm-5.3-flash",
         "glm-5.3-flashx-legal"
       ],
       "idPrefix": "z-ai/"
+    },
+    {
+      "creator": "microsoft",
+      "include": ["azure-llm-speech"],
+      "idPrefix": "microsoft/"
+    },
+    {
+      "creator": "scaledown",
+      "include": ["toolcall"],
+      "idOverrides": {
+        "toolcall": "scaledown/toolcall:free"
+      }
     },
     {
       "creator": "tencent",
@@ -364,9 +375,11 @@
     {
       "creator": "aws",
       "include": [
+        "amazon.ergo-1.0",
         "amazon.nova-2-lite-v1:0"
       ],
       "idOverrides": {
+        "amazon.ergo-1.0": "amazon/ergo-1.0",
         "amazon.nova-2-lite-v1:0": "amazon/nova-2-lite-v1"
       }
     },

@@ -2,6 +2,17 @@
   "creator": "nvidia",
   "models": [
     {
+      "id": "nvidia/nemotron-3.5-rerank-1b",
+      "name": "NVIDIA Nemotron 3.5 Rerank 1B",
+      "license": "openmdw-1.1",
+      "capabilities": ["txt-in", "img-in"],
+      "context": {
+        "type": "token",
+        "total": 10240,
+        "maxOutput": 0
+      }
+    },
+    {
       "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
       "name": "Nemotron Labs Image 30B A3B",
       "license": "nvidia-license",

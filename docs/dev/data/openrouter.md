@@ -161,3 +161,16 @@ The [all-modality model list](https://openrouter.ai/api/v1/models?output_modalit
 omits `inclusionai/ling-3.0-tiny`, and its [endpoints response](https://openrouter.ai/api/v1/models/inclusionai/ling-3.0-tiny/endpoints)
 lists no active providers. Remove the OpenRouter mapping and preserve the
 canonical model and its Ant Ling route.
+
+## December 2, 2026 reconciliation
+
+The [all-modality model list](https://openrouter.ai/api/v1/models?output_modalities=all)
+and endpoint responses verify `z-ai/glm-5.4`, `amazon/ergo-1.0`,
+`microsoft/azure-llm-speech`, and `scaledown/toolcall:free`. The
+[transcription-only list](https://openrouter.ai/api/v1/models?output_modalities=transcription)
+also includes Azure LLM Speech.
+
+Neither [paid](https://openrouter.ai/api/v1/models/inclusionai/ling-3.2-flash/endpoints)
+nor [free](https://openrouter.ai/api/v1/models/inclusionai/ling-3.2-flash%3Afree/endpoints)
+Ling 3.2 Flash has active endpoints. Remove the OpenRouter mapping and retain
+the model and its Ant Ling API route.

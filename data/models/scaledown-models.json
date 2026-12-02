@@ -1,0 +1,13 @@
+{
+  "creator": "scaledown",
+  "models": [
+    {
+      "id": "toolcall",
+      "name": "ScaleDown Toolcall",
+      "license": "proprietary",
+      "aliases": ["toolcall-1"],
+      "capabilities": ["txt-in", "img-in", "fn-out"],
+      "context": {"type": "token", "total": 1000000, "maxOutput": null}
+    }
+  ]
+}

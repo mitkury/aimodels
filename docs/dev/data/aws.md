@@ -37,3 +37,20 @@ October 5 launch, 256K context, 64K output, text/speech input and output, and
 tool use. It uses InvokeModelWithBidirectionalStream, not Converse or Chat
 Completions. Catalog availability does not imply every wrapper adapter supports
 that speech protocol.
+
+## December 2, 2026 audit
+
+The [Ergo 1.0 Bedrock card](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)
+establishes a December 1 launch, text input and output, tool calling,
+structured outputs, reasoning, and a 131,072-token output limit. The
+[weight card](https://huggingface.co/Amazon-FMR/Ergo) documents 1,048,576
+context tokens and the Amazon Ergo Open-Weights License. The
+[release commit](https://huggingface.co/Amazon-FMR/Ergo/commit/5700ec7df58ec686f71aff5705e640c03aa530f9)
+identifies the initial release.
+
+Bedrock documents `amazon.ergo-1.0` as the base model ID and requires a
+cross-Region profile. Use `us.amazon.ergo-1.0` for the catalog's US East
+endpoint. AWS also supports `global.amazon.ergo-1.0`.
+[OpenRouter](https://openrouter.ai/api/v1/models/amazon/ergo-1.0/endpoints)
+and [Vercel AI Gateway](https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway)
+each serve `amazon/ergo-1.0`.

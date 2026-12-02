@@ -9,6 +9,7 @@
       "creator": "antgroup",
       "include": "all",
       "exclude": [
+        "inclusionAI/Skill-Venus-Embedding-0.6B",
         "inclusionAI/SingVL_S1_27B",
         "inclusionAI/ZwZ2-27B-Qwen3.8",
         "lingdt-decision-fast-1.0",

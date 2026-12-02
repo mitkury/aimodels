@@ -191,6 +191,24 @@
     "country": "USA",
     "founded": 1975
   },
+  "microsoft": {
+    "name": "Microsoft",
+    "websiteUrl": "https://www.microsoft.com",
+    "country": "USA",
+    "founded": 1975
+  },
+  "scaledown": {
+    "name": "ScaleDown",
+    "websiteUrl": "https://scaledown.ai",
+    "country": "USA",
+    "founded": 2024
+  },
+  "t-tech": {
+    "name": "T-Tech",
+    "websiteUrl": "https://t-tech.dev",
+    "country": "RUS",
+    "founded": 2006
+  },
   "aws": {
     "name": "Amazon Web Services",
     "websiteUrl": "https://aws.amazon.com",

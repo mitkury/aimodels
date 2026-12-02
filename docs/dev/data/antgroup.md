@@ -82,3 +82,11 @@ publish Apache 2.0 weights for text and image decisions. The model scores
 candidate answers directly without generating output tokens. Its
 [configuration](https://huggingface.co/inclusionAI/SingVL_S1_27B/blob/main/config.json)
 sets 262,144 text positions. No hosted selector was verified.
+
+## December 2, 2026 audit
+
+The [Skill-Venus Embedding 0.6B card](https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B)
+and [November 26 weight upload](https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B/commit/87aeaf66abac7058eb070da090421ba61bc6717a)
+establish Apache 2.0 weights. The documented retrieval procedure normalizes
+its 1,024-dimensional vectors, and the [retrieval configuration](https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B/blob/main/retrieval_config.json)
+uses an 8,192-token input limit. No hosted selector was verified.

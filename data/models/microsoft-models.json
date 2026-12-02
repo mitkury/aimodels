@@ -1,0 +1,12 @@
+{
+  "creator": "microsoft",
+  "models": [
+    {
+      "id": "azure-llm-speech",
+      "name": "Azure LLM Speech",
+      "license": "proprietary",
+      "capabilities": ["audio-in", "txt-out"],
+      "context": {"type": "audio-in", "total": null, "maxOutput": null}
+    }
+  ]
+}

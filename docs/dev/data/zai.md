@@ -49,3 +49,16 @@ describes its legal-domain training. Add a separate record with the guide's
 shared modalities, context, thinking and tools. No model-specific published
 weight license or API release date was verified; keep a proprietary license
 override instead of assuming the base Flash weights' MIT license.
+
+## December 2, 2026 audit
+
+The [GLM-5.4 guide](https://docs.z.ai/guides/llm/glm-5.4) lists the public
+`glm-5.4` API selector, text/image/video input, reasoning, tools, structured
+outputs, 1M context and 128K output. [API pricing](https://docs.z.ai/guides/overview/pricing)
+now lists GLM-5.4. The model's public weight release and license remain
+unverified.
+
+[OpenRouter](https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints) serves
+`z-ai/glm-5.4`, [Vercel AI Gateway](https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway)
+serves `zai/glm-5.4`, and [Baseten](https://www.baseten.co/resources/changelog/glm-54-available-on-baseten/)
+serves `zai-org/GLM-5.4`. The catalog uses Z.ai's documented native limits.

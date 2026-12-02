@@ -1,0 +1,13 @@
+{
+  "id": "nvidia-retrieval",
+  "name": "NVIDIA NIM Retrieval",
+  "apiUrl": "https://ai.api.nvidia.com/v1/retrieval",
+  "apiDocsUrl": "https://build.nvidia.com/nvidia/nemotron-3_5-rerank-1b/apireference",
+  "pricing": {},
+  "models": [
+    {
+      "creator": "nvidia",
+      "include": ["nvidia/nemotron-3.5-rerank-1b"]
+    }
+  ]
+}

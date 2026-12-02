@@ -5,6 +5,23 @@
   "apiDocsUrl": "https://vercel.com/docs/ai-gateway/sdks-and-apis/openai-chat-completions",
   "models": [
     {
+      "creator": "aws",
+      "include": ["amazon.ergo-1.0"],
+      "idOverrides": {
+        "amazon.ergo-1.0": "amazon/ergo-1.0"
+      }
+    },
+    {
+      "creator": "zai",
+      "include": ["glm-5.4"],
+      "idPrefix": "zai/"
+    },
+    {
+      "creator": "scaledown",
+      "include": ["toolcall"],
+      "idPrefix": "scaledown/"
+    },
+    {
       "creator": "stepfun",
       "include": ["step-5"],
       "idPrefix": "stepfun/"

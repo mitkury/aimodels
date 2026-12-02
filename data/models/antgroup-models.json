@@ -2,6 +2,19 @@
   "creator": "antgroup",
   "models": [
     {
+      "id": "inclusionAI/Skill-Venus-Embedding-0.6B",
+      "name": "Skill-Venus Embedding 0.6B",
+      "license": "apache-2.0",
+      "capabilities": ["txt-in", "vec-out"],
+      "context": {
+        "type": "embedding",
+        "total": 8192,
+        "unit": "token",
+        "dimensions": 1024,
+        "normalized": true
+      }
+    },
+    {
       "id": "inclusionAI/SingVL_S1_27B",
       "name": "Sing VL S1 27B",
       "license": "apache-2.0",

@@ -55,3 +55,16 @@ has standalone text-to-image weights in the
 NVIDIA limits the weights to non-commercial research and evaluation.
 The catalog lists the card's recommended resolutions. The model accepts
 other resolutions and no NVIDIA NIM serving selector was verified.
+
+## December 2, 2026 audit
+
+The [NIM API reference](https://build.nvidia.com/nvidia/nemotron-3_5-rerank-1b/apireference)
+and [model card](https://build.nvidia.com/nvidia/nemotron-3_5-rerank-1b/modelcard)
+document the hosted preview `nvidia/nemotron-3.5-rerank-1b` with a November 30
+release target. It scores text queries against text and image passages, with
+a 10,240-token limit per pair in the hosted API. Scores are floats, and the
+model generates no output tokens. The reranker uses the NIM Retrieval API
+at `ai.api.nvidia.com/v1/retrieval`. NVIDIA publishes
+[BF16](https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16) and
+[NVFP4](https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4) checkpoints
+under OpenMDW 1.1. The self-hosted model supports up to 32,768 tokens per pair.
