@@ -1,0 +1,11 @@
+{
+  "id": "qwen-speech",
+  "name": "Qwen Model Studio Speech",
+  "apiDocsUrl": "https://www.alibabacloud.com/help/en/model-studio/realtime-tts-user-guide",
+  "models": [
+    {
+      "creator": "qwen",
+      "include": ["qwen-audio-3.1-tts-plus", "qwen-audio-3.1-tts-flash"]
+    }
+  ]
+}

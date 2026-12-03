@@ -2,6 +2,24 @@
   "creator": "bytedance",
   "models": [
     {
+      "id": "doubao-seed-audio-1-5-261128",
+      "name": "Seed Audio 1.5",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "audio-in",
+        "video-in",
+        "audio-out",
+        "video-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
       "id": "doubao-seed-tts-3.0",
       "name": "Seed-TTS 3.0",
       "license": "proprietary",

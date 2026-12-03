@@ -191,6 +191,18 @@
     "country": "USA",
     "founded": 1975
   },
+  "fish-audio": {
+    "name": "Fish Audio",
+    "websiteUrl": "https://fish.audio",
+    "country": "USA",
+    "founded": 2025
+  },
+  "recursive": {
+    "name": "Recursive Superintelligence",
+    "websiteUrl": "https://recursive.com",
+    "country": "USA",
+    "founded": 2025
+  },
   "microsoft": {
     "name": "Microsoft",
     "websiteUrl": "https://www.microsoft.com",

@@ -146,3 +146,16 @@ publish CC BY-NC-SA 4.0 weights. The inference repository uses MIT for code.
 Both models take text questions and audio and return decisions with no
 generated text tokens. Tiny supports streaming decisions. Model Studio's
 public catalog does not list either checkpoint as a callable selector.
+
+## December 3, 2026 audit
+
+Model Studio documents two selectable text-to-speech models,
+[`qwen-audio-3.1-tts-plus`](https://help.aliyun.com/en/model-studio/qwen-audio-3-1-tts-plus)
+and [`qwen-audio-3.1-tts-flash`](https://help.aliyun.com/en/model-studio/qwen-audio-3-1-tts-flash).
+The [speech guide](https://www.alibabacloud.com/help/en/model-studio/realtime-tts-user-guide)
+uses region-specific workspace endpoints. The native model cards do not
+publish common context limits. Alibaba's [release notes](https://www.alibabacloud.com/help/en/model-studio/newly-released-models)
+date the native Plus and Flash releases to October 21 and October 12,
+respectively. OpenRouter's
+[speech list](https://openrouter.ai/api/v1/models?output_modalities=speech)
+added both under the `qwen/` namespace on December 2.

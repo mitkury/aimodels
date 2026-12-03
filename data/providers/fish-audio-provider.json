@@ -1,0 +1,7 @@
+{
+  "id": "fish-audio",
+  "name": "Fish Audio",
+  "apiUrl": "https://api.fish.audio/v1",
+  "apiDocsUrl": "https://docs.fish.audio/api-reference/introduction",
+  "pricing": {}
+}

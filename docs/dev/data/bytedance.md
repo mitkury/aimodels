@@ -35,3 +35,12 @@ documents `doubao-seed-tts-3.0` as the streaming text-to-speech selector.
 It belongs to Volcengine's voice API. [OpenRouter](https://openrouter.ai/bytedance-seed/seed-tts-3-0)
 lists `bytedance-seed/seed-tts-3-0` as a speech route dated November 25.
 The native release date and common model-wide limits are unverified.
+
+## December 3, 2026 audit
+
+[Volcano Ark](https://docs.volcengine.com/docs/ark/seed-audio-1-5?lang=en)
+lists `doubao-seed-audio-1-5-261128`. The [BytePlus ModelArk catalog](https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-list)
+uses `dola-seed-audio-1-5-261128` and documents text, image, audio, and video
+inputs and audio or dubbed video output, depending on the task.
+[OpenRouter](https://openrouter.ai/api/v1/models/bytedance-seed/seed-audio-1-5/endpoints)
+serves the model as `bytedance-seed/seed-audio-1-5` through its speech API.

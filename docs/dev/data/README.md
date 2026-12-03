@@ -16,6 +16,7 @@ metadata. Read the page that matches the model file being changed:
 - [Cohere](./cohere.md)
 - [Decagon](./decagon.md)
 - [DeepSeek](./deepseek.md)
+- [Fish Audio](./fish-audio.md)
 - [Google](./google.md)
 - [HeyGen](./heygen.md)
 - [IBM](./ibm.md)
@@ -39,6 +40,7 @@ metadata. Read the page that matches the model file being changed:
 - [Qwen](./qwen.md)
 - [RadixArk](./radixark.md)
 - [Recraft](./recraft.md)
+- [Recursive Superintelligence](./recursive.md)
 - [Salesforce](./salesforce.md)
 - [Sarvam AI](./sarvam.md)
 - [ScaleDown](./scaledown.md)
@@ -362,3 +364,18 @@ is a speculative drafter that requires a separate target model.
 publishes [weights](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer/commit/6690fa1d857cc549564f34de2432d6ece8084a8e)
 for image decomposition. Its caller-specified layer count has no documented
 maximum, which the current image context schema requires.
+
+## December 3, 2026 audit
+
+Added the two Gemini 4 Live APIs, Fish Audio's S3 Pro and Transcribe 2
+models, ByteDance Seed Audio 1.5, the Qwen Audio 3.1 TTS models, and the
+Flint 1.1 public checkpoint. Verified new OpenRouter audio routes and
+a BytePlus ModelArk GLM-5.4 route. Removed the unavailable OpenRouter
+Step 5 Preview mapping. Creator notes record exact selectors.
+
+The [Together changelog](https://docs.together.ai/docs/changelog) confirms
+the serverless retirement of `canopylabs/orpheus-3b-0.1-ft`. That selector
+is absent from the catalog's Together mapping. NVIDIA's
+[release announcement](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries)
+schedules Nemotron 4 Super for early 2027 and Nemotron 3.5 Decision for
+mid-December, so neither announcement establishes current availability.

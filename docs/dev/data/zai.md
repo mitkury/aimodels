@@ -62,3 +62,9 @@ unverified.
 `z-ai/glm-5.4`, [Vercel AI Gateway](https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway)
 serves `zai/glm-5.4`, and [Baseten](https://www.baseten.co/resources/changelog/glm-54-available-on-baseten/)
 serves `zai-org/GLM-5.4`. The catalog uses Z.ai's documented native limits.
+
+## December 3, 2026 audit
+
+[BytePlus ModelArk's model catalog](https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-list)
+lists GLM-5.4 as `glm-5-4-261123`, with a 1M-class context, vision inputs,
+and function calling. Map it to the existing `glm-5.4` model.

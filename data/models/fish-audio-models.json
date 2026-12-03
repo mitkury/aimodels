@@ -1,0 +1,53 @@
+{
+  "creator": "fish-audio",
+  "models": [
+    {
+      "id": "s3-pro",
+      "name": "Fish Audio S3 Pro",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-02",
+      "aliases": [
+        "s3-pro-free"
+      ]
+    },
+    {
+      "id": "transcribe-2-pro",
+      "name": "Fish Audio Transcribe 2 Pro",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-02"
+    },
+    {
+      "id": "transcribe-stream-2",
+      "name": "Fish Audio Transcribe Stream 2",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-02"
+    }
+  ]
+}

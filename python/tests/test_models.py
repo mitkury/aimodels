@@ -499,7 +499,7 @@ def test_november_provider_routes():
         ["mimo-v2.6-flash", "openrouter", "xiaomi/mimo-v2.6-flash"],
         ["mimo-v2.6-pro-ultraspeed", "openrouter", "xiaomi/mimo-v2.6-pro-ultraspeed"],
         ["grok-4.7", "openrouter", "x-ai/grok-4.7"],
-        ["step-5-preview", "openrouter", "stepfun/step-5-preview"],
+        ["step-5", "openrouter", "stepfun/step-5"],
         ["kimi-k3.1-pro", "openrouter", "moonshotai/kimi-k3.1-pro"],
         ["glm-5.3-flashx", "openrouter", "z-ai/glm-5.3-flashx"],
         ["claude-opus-5-5", "bedrock", "anthropic.claude-opus-5-5"],

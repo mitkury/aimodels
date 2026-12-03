@@ -1,0 +1,22 @@
+{
+  "creator": "recursive",
+  "models": [
+    {
+      "id": "RecursiveSI/flint-v1.1",
+      "name": "Flint 1.1",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      }
+    }
+  ]
+}

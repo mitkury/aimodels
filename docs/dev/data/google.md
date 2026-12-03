@@ -210,3 +210,17 @@ to `gemini-3.5-flash-lite` from December 1. Retain the old model records
 and use the replacement selectors for current mappings. OpenRouter's
 [model list](https://openrouter.ai/api/v1/models?output_modalities=all)
 omits both old stable routes and their endpoints return no providers.
+
+## December 3, 2026 audit
+
+The [Gemini API release notes](https://ai.google.dev/gemini-api/docs/changelog#12-02-2026)
+establish the December 2 release of `gemini-4-live` and `gemini-4-live-translate`
+on the Gemini Live API. The [Live model card](https://aistudio.google.com/docs/models/gemini-4-live.md)
+documents 131,072 input tokens and 65,536 output tokens, audio and text
+output, configurable background reasoning, and asynchronous tools.
+The [Translate API card](https://aistudio.google.com/docs/models/gemini-4-live-translate.md)
+documents 16,384 input tokens and 32,768 output tokens, with speech input,
+translated speech, and transcript output. Use the limits for the public API.
+
+Google also announced that `gemini-4-argon` will route to `gemini-4-carbon`
+on December 15. Argon's native mapping remains active before that date.

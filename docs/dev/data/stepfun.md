@@ -49,3 +49,8 @@ one-million-token context and a 64,000-token output limit. It supports
 adjustable thinking, tools and JSON schema. [OpenRouter](https://openrouter.ai/stepfun/step-5)
 and [Vercel AI Gateway](https://vercel.com/ai-gateway/models/stepfun/step-5)
 serve it as `stepfun/step-5`. The Preview remains independently listed.
+
+## December 3, 2026 audit
+
+OpenRouter's [preview endpoint response](https://openrouter.ai/api/v1/models/stepfun/step-5-preview/endpoints)
+now lists no providers. The production `stepfun/step-5` route remains active.

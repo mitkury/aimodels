@@ -6,6 +6,13 @@
   "pricing": {},
   "models": [
     {
+      "creator": "recursive",
+      "include": ["RecursiveSI/flint-v1.1"],
+      "idOverrides": {
+        "RecursiveSI/flint-v1.1": "recursive/flint-v1.1:free"
+      }
+    },
+    {
       "creator": "openai",
       "include": [
         "gpt-6.2-astra",
@@ -160,6 +167,8 @@
       "creator": "qwen",
       "include": [
         "qwen4-max",
+        "qwen-audio-3.1-tts-plus",
+        "qwen-audio-3.1-tts-flash",
         "qwen3.8-omni-flash",
         "qwen3.8-max-0902",
         "qwen3.8-flash",
@@ -360,8 +369,7 @@
     {
       "creator": "stepfun",
       "include": [
-        "step-5",
-        "step-5-preview"
+        "step-5"
       ],
       "idPrefix": "stepfun/"
     },
@@ -414,11 +422,13 @@
     {
       "creator": "bytedance",
       "include": [
+        "doubao-seed-audio-1-5-261128",
         "doubao-seed-tts-3.0",
         "doubao-seedance-2-5-flash-261115",
         "doubao-seedream-5-5-261028"
       ],
       "idOverrides": {
+        "doubao-seed-audio-1-5-261128": "bytedance-seed/seed-audio-1-5",
         "doubao-seed-tts-3.0": "bytedance-seed/seed-tts-3-0",
         "doubao-seedream-5-5-261028": "bytedance-seed/seedream-5-5",
         "doubao-seedance-2-5-flash-261115": "bytedance/seedance-2.5-flash"

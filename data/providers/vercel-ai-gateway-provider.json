@@ -5,6 +5,11 @@
   "apiDocsUrl": "https://vercel.com/docs/ai-gateway/sdks-and-apis/openai-chat-completions",
   "models": [
     {
+      "creator": "fish-audio",
+      "include": ["s3-pro", "transcribe-2-pro"],
+      "idPrefix": "fish-audio/"
+    },
+    {
       "creator": "aws",
       "include": ["amazon.ergo-1.0"],
       "idOverrides": {

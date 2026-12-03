@@ -174,3 +174,17 @@ Neither [paid](https://openrouter.ai/api/v1/models/inclusionai/ling-3.2-flash/en
 nor [free](https://openrouter.ai/api/v1/models/inclusionai/ling-3.2-flash%3Afree/endpoints)
 Ling 3.2 Flash has active endpoints. Remove the OpenRouter mapping and retain
 the model and its Ant Ling API route.
+
+## December 3, 2026 reconciliation
+
+The [speech list](https://openrouter.ai/api/v1/models?output_modalities=speech)
+and model endpoint responses verify `bytedance-seed/seed-audio-1-5`,
+`qwen/qwen-audio-3.1-tts-plus`, and `qwen/qwen-audio-3.1-tts-flash`.
+The [Flint endpoint list](https://openrouter.ai/api/v1/models/recursive/flint-v1.1%3Afree/endpoints)
+confirms the versioned `recursive/flint-v1.1:free` route.
+
+The [Step 5 Preview endpoint list](https://openrouter.ai/api/v1/models/stepfun/step-5-preview/endpoints)
+is empty and the selector is absent from the public model list. The
+[production Step 5 endpoint](https://openrouter.ai/api/v1/models/stepfun/step-5/endpoints)
+remains listed. Retain the preview's model record and remove its
+OpenRouter mapping.

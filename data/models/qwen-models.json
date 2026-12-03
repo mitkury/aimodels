@@ -2,6 +2,36 @@
   "creator": "qwen",
   "models": [
     {
+      "id": "qwen-audio-3.1-tts-plus",
+      "name": "Qwen Audio 3.1 TTS Plus",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-10-21"
+    },
+    {
+      "id": "qwen-audio-3.1-tts-flash",
+      "name": "Qwen Audio 3.1 TTS Flash",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-10-12"
+    },
+    {
       "id": "goodwin71/Qwen-Audio-Jev-Base",
       "name": "Qwen Audio Jev Base",
       "license": "cc-by-nc-sa-4.0",

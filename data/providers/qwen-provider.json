@@ -9,6 +9,8 @@
       "creator": "qwen",
       "include": "all",
       "exclude": [
+        "qwen-audio-3.1-tts-plus",
+        "qwen-audio-3.1-tts-flash",
         "goodwin71/Qwen-Audio-Jev-Base",
         "goodwin71/Qwen-Audio-Jev-Tiny",
         "qwen4-max-preview",
