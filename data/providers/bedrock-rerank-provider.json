@@ -1,0 +1,14 @@
+{
+  "id": "bedrock-rerank",
+  "name": "Amazon Bedrock Rerank",
+  "apiUrl": "https://bedrock-agent-runtime.us-west-2.amazonaws.com",
+  "apiDocsUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/rerank-supported.html",
+  "models": [
+    {
+      "creator": "aws",
+      "include": [
+        "amazon.rerank-v1:0"
+      ]
+    }
+  ]
+}

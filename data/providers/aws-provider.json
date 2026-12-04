@@ -8,6 +8,7 @@
     {
       "creator": "aws",
       "include": "all",
+      "exclude": ["amazon.rerank-v1:0"],
       "idOverrides": {
         "amazon.ergo-1.0": "us.amazon.ergo-1.0"
       }

@@ -2,6 +2,21 @@
   "creator": "microsoft",
   "models": [
     {
+      "id": "MAI-Transcribe-2.5",
+      "name": "MAI Transcribe 2.5",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-03"
+    },
+    {
       "id": "azure-llm-speech",
       "name": "Azure LLM Speech",
       "license": "proprietary",

@@ -2,6 +2,34 @@
   "creator": "recraft",
   "models": [
     {
+      "id": "recraftv2",
+      "name": "Recraft V2",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-out"
+      ],
+      "context": {
+        "maxOutput": 6,
+        "sizes": [
+          "1024x1024",
+          "2048x1024",
+          "1024x2048",
+          "1536x1024",
+          "1024x1536",
+          "1365x1024",
+          "1024x1365",
+          "1280x1024",
+          "1024x1280",
+          "1024x1707",
+          "1434x1024",
+          "1024x1434",
+          "1820x1024",
+          "1024x1820"
+        ]
+      }
+    },
+    {
       "id": "recraftv4_1_flash_v2",
       "name": "Recraft V4.1 Flash V2",
       "license": "proprietary",

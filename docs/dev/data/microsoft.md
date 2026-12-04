@@ -16,3 +16,13 @@ and [endpoint list](https://openrouter.ai/api/v1/models/microsoft/azure-llm-spee
 establish a separately selectable `microsoft/azure-llm-speech` route served by
 Azure. Use the Microsoft product slug for the canonical record and map the
 OpenRouter ID. Azure's existing OpenAI provider does not expose that selector.
+
+## December 4, 2026 audit
+
+Microsoft's [December 3 announcement](https://microsoft.ai/news/mai-transcribe-2-5/)
+and [Azure Speech API guide](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe)
+verify the public preview of `MAI-Transcribe-2.5`. Select it with
+`enhancedMode.model` on a resource's fast transcription endpoint. The
+[OpenRouter endpoint](https://openrouter.ai/api/v1/models/microsoft/mai-transcribe-2.5/endpoints)
+and [Vercel AI Gateway](https://vercel.com/ai-gateway/models/microsoft/mai-transcribe-2.5)
+both accept `microsoft/mai-transcribe-2.5`.

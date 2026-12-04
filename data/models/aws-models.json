@@ -2,6 +2,19 @@
   "creator": "aws",
   "models": [
     {
+      "id": "amazon.rerank-v1:0",
+      "name": "Amazon Rerank 1.0",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in"
+      ],
+      "context": {
+        "type": "token",
+        "total": null,
+        "maxOutput": 0
+      }
+    },
+    {
       "id": "amazon.ergo-1.0",
       "name": "Amazon Ergo 1.0",
       "license": "amazon-ergo-open-weights",

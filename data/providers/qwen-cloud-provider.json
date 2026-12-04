@@ -1,0 +1,12 @@
+{
+  "id": "qwen-cloud",
+  "name": "QwenCloud",
+  "apiUrl": "https://ap-southeast-1.maas.qwencloudapi.com/compatible-mode/v1",
+  "apiDocsUrl": "https://docs.qwencloud.com/models/qwen4-35b-a3b",
+  "models": [
+    {
+      "creator": "qwen",
+      "include": ["qwen4-35b-a3b"]
+    }
+  ]
+}

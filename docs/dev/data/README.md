@@ -5,6 +5,7 @@ metadata. Read the page that matches the model file being changed:
 
 - [Alibaba Cloud](./alibaba-cloud.md)
 - [Aleph Alpha](./aleph-alpha.md)
+- [Allen Institute for AI](./allenai.md)
 - [Amini](./amini.md)
 - [Ant Group](./antgroup.md)
 - [Anthropic](./anthropic.md)
@@ -12,6 +13,7 @@ metadata. Read the page that matches the model file being changed:
 - [Baidu](./baidu.md)
 - [Baseten](./baseten.md)
 - [BharatGen](./bharatgen.md)
+- [Black Forest Labs](./black-forest-labs.md)
 - [ByteDance Seed](./bytedance.md)
 - [Cohere](./cohere.md)
 - [Decagon](./decagon.md)
@@ -379,3 +381,11 @@ is absent from the catalog's Together mapping. NVIDIA's
 [release announcement](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries)
 schedules Nemotron 4 Super for early 2027 and Nemotron 3.5 Decision for
 mid-December, so neither announcement establishes current availability.
+
+## December 4, 2026 audit
+
+Added the MiniMax M4 API, Qwen4 35B A3B weights and serving IDs,
+Ai2's Molmo 3 and MolmoWeb 2 weights, FLUX 3.1 Image and MAI Transcribe 2.5.
+Reconciled the native Gemini Omni redirect and added verified Step 5,
+DeepSeek Flash, Recraft, Amazon Rerank, and Cohere Embed routes.
+Creator notes link the release and serving evidence.

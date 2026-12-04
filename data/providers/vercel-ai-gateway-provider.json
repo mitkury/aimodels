@@ -5,6 +5,27 @@
   "apiDocsUrl": "https://vercel.com/docs/ai-gateway/sdks-and-apis/openai-chat-completions",
   "models": [
     {
+      "creator": "black-forest-labs",
+      "include": ["flux-3.1-image"],
+      "idPrefix": "bfl/"
+    },
+    {
+      "creator": "minimax",
+      "include": ["MiniMax-M4"],
+      "idOverrides": {
+        "MiniMax-M4": "minimax/minimax-m4"
+      }
+    },
+    {
+      "creator": "microsoft",
+      "include": [
+        "MAI-Transcribe-2.5"
+      ],
+      "idOverrides": {
+        "MAI-Transcribe-2.5": "microsoft/mai-transcribe-2.5"
+      }
+    },
+    {
       "creator": "fish-audio",
       "include": ["s3-pro", "transcribe-2-pro"],
       "idPrefix": "fish-audio/"

@@ -188,3 +188,12 @@ is empty and the selector is absent from the public model list. The
 [production Step 5 endpoint](https://openrouter.ai/api/v1/models/stepfun/step-5/endpoints)
 remains listed. Retain the preview's model record and remove its
 OpenRouter mapping.
+
+## December 4, 2026 reconciliation
+
+The [all-modality list](https://openrouter.ai/api/v1/models?output_modalities=all)
+and modality-specific catalogs verify `minimax/minimax-m4`,
+`black-forest-labs/flux-3-1-image`, `microsoft/mai-transcribe-2.5`,
+`recraft/recraft-v2`, `amazon/rerank-v1`, `cohere/embed-english-v3.0`
+and `cohere/embed-multilingual-v3.0`. Each endpoint response lists an
+active provider.

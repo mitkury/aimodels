@@ -1,0 +1,84 @@
+{
+  "creator": "allenai",
+  "models": [
+    {
+      "id": "allenai/Molmo3-4B",
+      "name": "Molmo 3 4B",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "img-in",
+        "video-in"
+      ],
+      "context": {
+        "type": "token",
+        "total": 16384,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "allenai/Molmo3-8B",
+      "name": "Molmo 3 8B",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "img-in",
+        "video-in"
+      ],
+      "context": {
+        "type": "token",
+        "total": 16384,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "allenai/molmoweb2_4B",
+      "name": "MolmoWeb 2 4B",
+      "license": "apache-2.0",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "allenai/molmoweb2_9B",
+      "name": "MolmoWeb 2 9B",
+      "license": "apache-2.0",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "allenai/molmoweb2_27B",
+      "name": "MolmoWeb 2 27B",
+      "license": "apache-2.0",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      }
+    }
+  ]
+}

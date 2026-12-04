@@ -6,6 +6,15 @@
   "pricing": {},
   "models": [
     {
+      "creator": "black-forest-labs",
+      "include": [
+        "flux-3.1-image"
+      ],
+      "idOverrides": {
+        "flux-3.1-image": "black-forest-labs/flux-3-1-image"
+      }
+    },
+    {
       "creator": "recursive",
       "include": ["RecursiveSI/flint-v1.1"],
       "idOverrides": {
@@ -244,8 +253,11 @@
     },
     {
       "creator": "microsoft",
-      "include": ["azure-llm-speech"],
-      "idPrefix": "microsoft/"
+      "include": ["azure-llm-speech", "MAI-Transcribe-2.5"],
+      "idPrefix": "microsoft/",
+      "idOverrides": {
+        "MAI-Transcribe-2.5": "microsoft/mai-transcribe-2.5"
+      }
     },
     {
       "creator": "scaledown",
@@ -311,11 +323,13 @@
     {
       "creator": "minimax",
       "include": [
+        "MiniMax-M4",
         "MiniMax-H3-Image",
         "MiniMax-H3-Image-Highspeed",
         "MiniMax-M3.1-Flash"
       ],
       "idOverrides": {
+        "MiniMax-M4": "minimax/minimax-m4",
         "MiniMax-H3-Image": "minimax/minimax-h3-image",
         "MiniMax-H3-Image-Highspeed": "minimax/minimax-h3-image-highspeed",
         "MiniMax-M3.1-Flash": "minimax/minimax-m3.1-flash"
@@ -383,10 +397,12 @@
     {
       "creator": "aws",
       "include": [
+        "amazon.rerank-v1:0",
         "amazon.ergo-1.0",
         "amazon.nova-2-lite-v1:0"
       ],
       "idOverrides": {
+        "amazon.rerank-v1:0": "amazon/rerank-v1",
         "amazon.ergo-1.0": "amazon/ergo-1.0",
         "amazon.nova-2-lite-v1:0": "amazon/nova-2-lite-v1"
       }
@@ -394,6 +410,8 @@
     {
       "creator": "cohere",
       "include": [
+        "embed-english-v3.0",
+        "embed-multilingual-v3.0",
         "command-a-plus-05-2026",
         "command-a-03-2025",
         "command-r7b-12-2024",
@@ -401,6 +419,8 @@
         "command-r-plus-08-2024"
       ],
       "idOverrides": {
+        "embed-english-v3.0": "cohere/embed-english-v3.0",
+        "embed-multilingual-v3.0": "cohere/embed-multilingual-v3.0",
         "command-a-plus-05-2026": "cohere/command-a-plus",
         "command-a-03-2025": "cohere/command-a",
         "command-r7b-12-2024": "cohere/command-r7b-12-2024",
@@ -463,9 +483,11 @@
     {
       "creator": "recraft",
       "include": [
+        "recraftv2",
         "recraftv4_1_flash_v2"
       ],
       "idOverrides": {
+        "recraftv2": "recraft/recraft-v2",
         "recraftv4_1_flash_v2": "recraft/recraft-v4.1-flash-v2"
       }
     }

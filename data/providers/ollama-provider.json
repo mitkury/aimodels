@@ -3,6 +3,23 @@
   "name": "Ollama",
   "models": [
     {
+      "creator": "allenai",
+      "include": ["allenai/Molmo3-4B", "allenai/Molmo3-8B"],
+      "idOverrides": {
+        "allenai/Molmo3-4B": "molmo3:4b",
+        "allenai/Molmo3-8B": "molmo3:8b"
+      }
+    },
+    {
+      "creator": "qwen",
+      "include": [
+        "qwen4-35b-a3b"
+      ],
+      "idOverrides": {
+        "qwen4-35b-a3b": "qwen4:35b-a3b"
+      }
+    },
+    {
       "creator": "thinkingmachines",
       "include": [
         "thinkingmachines/Inkling-2-Mini"

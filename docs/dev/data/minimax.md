@@ -85,3 +85,14 @@ The same catalog verifies [H3](https://developers.cloudflare.com/ai/models/minim
 and [H3 Image Highspeed](https://developers.cloudflare.com/ai/models/minimax/h3-image-highspeed/)
 as `minimax/h3`, `minimax/h3-max`, `minimax/h3-image` and
 `minimax/h3-image-highspeed`.
+
+## December 4, 2026 audit
+
+The [M4 announcement](https://www.minimax.io/blog/m4) and
+[Chat Completions reference](https://platform.minimax.io/docs/api-reference/text-openai-api)
+document the public `MiniMax-M4` API selector, a 1,000,000-token context,
+text/image/video input, adaptive reasoning, and tools.
+[OpenRouter](https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints)
+and [Vercel AI Gateway](https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway)
+serve it as `minimax/minimax-m4`. MiniMax's [release repository](https://github.com/MiniMax-AI/MiniMax-M4)
+says the weights will follow. The catalog records the current hosted release.

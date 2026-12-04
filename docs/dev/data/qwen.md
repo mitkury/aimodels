@@ -159,3 +159,15 @@ date the native Plus and Flash releases to October 21 and October 12,
 respectively. OpenRouter's
 [speech list](https://openrouter.ai/api/v1/models?output_modalities=speech)
 added both under the `qwen/` namespace on December 2.
+
+## December 4, 2026 audit
+
+[Qwen4 upstream](https://github.com/QwenLM/Qwen4) dates the public weight
+release to December 4. The [Apache 2.0 checkpoint](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+uses `Qwen/Qwen4-35B-A3B` for downloads. [Model Studio](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen4-35b-a3b)
+and [QwenCloud](https://docs.qwencloud.com/models/qwen4-35b-a3b) accept the
+native selector `qwen4-35b-a3b`. The API documents text/image/video input,
+tools, structured output, reasoning, 1,000,000 context tokens and up to
+256K output in thinking mode. The weight configuration uses 1,048,576
+positions. [Ollama](https://ollama.com/library/qwen4:35b-a3b) publishes the
+local selector `qwen4:35b-a3b`.

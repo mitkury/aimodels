@@ -6,6 +6,15 @@
   "pricing": {},
   "models": [
     {
+      "creator": "stepfun",
+      "include": [
+        "step-5"
+      ],
+      "idOverrides": {
+        "step-5": "stepfun-ai/Step-5"
+      }
+    },
+    {
       "creator": "deepseek",
       "include": [
         "deepseek-ai/DeepSeek-V4-Pro-0813",

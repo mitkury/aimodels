@@ -54,3 +54,12 @@ endpoint. AWS also supports `global.amazon.ergo-1.0`.
 [OpenRouter](https://openrouter.ai/api/v1/models/amazon/ergo-1.0/endpoints)
 and [Vercel AI Gateway](https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway)
 each serve `amazon/ergo-1.0`.
+
+## December 4, 2026 audit
+
+The [Bedrock reranking catalog](https://docs.aws.amazon.com/bedrock/latest/userguide/rerank-supported.html)
+lists `amazon.rerank-v1:0` in Oregon and other regions. It uses the
+Bedrock Agent Runtime Rerank operation. OpenRouter's
+[reranking list](https://openrouter.ai/api/v1/models?output_modalities=rerank)
+and [endpoint API](https://openrouter.ai/api/v1/models/amazon/rerank-v1/endpoints)
+confirm `amazon/rerank-v1` as a new OpenRouter route for the existing model.

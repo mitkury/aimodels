@@ -1,0 +1,28 @@
+{
+  "creator": "black-forest-labs",
+  "models": [
+    {
+      "id": "flux-3.1-image",
+      "name": "FLUX 3.1 Image",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "img-out"
+      ],
+      "context": {
+        "maxOutput": 1,
+        "sizes": [
+          "1024x1024",
+          "2048x2048",
+          "4096x4096",
+          "1280x720",
+          "1920x1080",
+          "2560x1440",
+          "3840x2160"
+        ]
+      },
+      "releasedAt": "2026-12-03"
+    }
+  ]
+}

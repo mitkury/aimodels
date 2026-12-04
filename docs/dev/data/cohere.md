@@ -48,3 +48,12 @@ Command R and R+ snapshots. Cohere lists the older snapshots as
 [deprecated](https://docs.cohere.com/v2/docs/deprecations) and documents Nightly
 on the [legacy Generate endpoint](https://docs.cohere.com/v2/reference/generate-v1).
 The August 2024 Command R and R+ remain listed as replacements and on OpenRouter.
+
+## December 4, 2026 audit
+
+[Bedrock's English](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-cohere-embed-english.html)
+and [Multilingual](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-cohere-embed-multilingual.html)
+cards list `cohere.embed-english-v3` and `cohere.embed-multilingual-v3`.
+OpenRouter's [embeddings catalog](https://openrouter.ai/api/v1/models?output_modalities=embeddings)
+added `cohere/embed-english-v3.0` and `cohere/embed-multilingual-v3.0`
+via Bedrock on December 3.

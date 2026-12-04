@@ -2,6 +2,27 @@
   "creator": "qwen",
   "models": [
     {
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "img-in",
+        "video-in",
+        "fn-out",
+        "json-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1000000,
+        "maxOutput": 262144
+      },
+      "releasedAt": "2026-12-04"
+    },
+    {
       "id": "qwen-audio-3.1-tts-plus",
       "name": "Qwen Audio 3.1 TTS Plus",
       "license": "proprietary",

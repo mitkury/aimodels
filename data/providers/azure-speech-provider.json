@@ -1,0 +1,13 @@
+{
+  "id": "azure-speech",
+  "name": "Azure Speech",
+  "apiDocsUrl": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe",
+  "models": [
+    {
+      "creator": "microsoft",
+      "include": [
+        "MAI-Transcribe-2.5"
+      ]
+    }
+  ]
+}

@@ -224,3 +224,12 @@ translated speech, and transcript output. Use the limits for the public API.
 
 Google also announced that `gemini-4-argon` will route to `gemini-4-carbon`
 on December 15. Argon's native mapping remains active before that date.
+
+## December 4, 2026 audit
+
+The [Gemini API changelog](https://ai.google.dev/gemini-api/docs/changelog)
+states that Google began routing `gemini-omni-1.1-flash` requests to
+`gemini-omni-1.2-flash` on December 3. Exclude the old model from native
+availability and keep its historical record. OpenRouter's
+[endpoint list](https://openrouter.ai/api/v1/models/google/gemini-omni-1.1-flash/endpoints)
+still lists the old serving selector with an active endpoint.

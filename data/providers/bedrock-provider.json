@@ -6,8 +6,20 @@
   "pricing": {},
   "models": [
     {
+      "creator": "cohere",
+      "include": [
+        "embed-english-v3.0",
+        "embed-multilingual-v3.0"
+      ],
+      "idOverrides": {
+        "embed-english-v3.0": "cohere.embed-english-v3",
+        "embed-multilingual-v3.0": "cohere.embed-multilingual-v3"
+      }
+    },
+    {
       "creator": "aws",
       "include": "all",
+      "exclude": ["amazon.rerank-v1:0"],
       "idOverrides": {
         "amazon.ergo-1.0": "us.amazon.ergo-1.0"
       }

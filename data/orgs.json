@@ -191,6 +191,18 @@
     "country": "USA",
     "founded": 1975
   },
+  "allenai": {
+    "name": "Allen Institute for AI",
+    "websiteUrl": "https://allenai.org",
+    "country": "USA",
+    "founded": 2014
+  },
+  "black-forest-labs": {
+    "name": "Black Forest Labs",
+    "websiteUrl": "https://bfl.ai",
+    "country": "DEU",
+    "founded": 2024
+  },
   "fish-audio": {
     "name": "Fish Audio",
     "websiteUrl": "https://fish.audio",

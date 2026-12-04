@@ -98,3 +98,11 @@ lists `deepseek-ai/DeepSeek-V4-Pro-0813` as the serverless replacement for its
 original Pro route. The [current Together catalog](https://docs.together.ai/docs/serverless/models)
 also lists `deepseek-ai/DeepSeek-V4.1-Flash-1017` and its `-fast` serving
 tier. Together confirms the two use the same weights and different selectors.
+
+## December 4, 2026 audit
+
+[LLM Gateway](https://llmgateway.io/models/deepseek-v4.1-flash-1017-ultrafast)
+and its [model-list API](https://api.llmgateway.io/v1/models) identify
+`deepseek-v4.1-flash-1017-ultrafast` as a Fireworks-hosted serving tier for
+the existing DeepSeek V4.1 Flash 1017 model. Map it to the existing Fast
+record. The same API lists `deepseek-v4.1-flash-1017` as the standard route.

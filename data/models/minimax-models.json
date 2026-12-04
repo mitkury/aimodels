@@ -2,6 +2,25 @@
   "creator": "minimax",
   "models": [
     {
+      "id": "MiniMax-M4",
+      "name": "MiniMax M4",
+      "license": "proprietary",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "img-in",
+        "video-in",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1000000,
+        "maxOutput": null
+      }
+    },
+    {
       "id": "MiniMax-H3-Image",
       "name": "MiniMax H3 Image",
       "license": "minimax-h3-image-community-license-agreement",

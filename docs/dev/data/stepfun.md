@@ -54,3 +54,9 @@ serve it as `stepfun/step-5`. The Preview remains independently listed.
 
 OpenRouter's [preview endpoint response](https://openrouter.ai/api/v1/models/stepfun/step-5-preview/endpoints)
 now lists no providers. The production `stepfun/step-5` route remains active.
+
+## December 4, 2026 audit
+
+The [Together changelog](https://docs.together.ai/docs/changelog)
+lists production Step 5 as `stepfun-ai/Step-5` on serverless, with
+1,048,576 context tokens, text and image input, and function calling.
