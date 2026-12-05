@@ -2,6 +2,24 @@
   "creator": "salesforce",
   "models": [
     {
+      "id": "salesforce-sovereign-intelligence/SOV-Omni-1-Mini",
+      "name": "SOV-Omni-1-Mini",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "audio-in",
+        "txt-in",
+        "txt-out",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 32768,
+        "maxOutput": null
+      }
+    },
+    {
       "id": "salesforce-sovereign-intelligence/SOV-Transcribe-1",
       "name": "SOV-Transcribe-1",
       "license": "apache-2.0",

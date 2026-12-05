@@ -64,10 +64,12 @@
     {
       "creator": "qwen",
       "include": [
-        "qwen4-max"
+        "qwen4-max",
+        "qwen4-35b-a3b"
       ],
       "idOverrides": {
-        "qwen4-max": "alibaba/qwen4-max"
+        "qwen4-max": "alibaba/qwen4-max",
+        "qwen4-35b-a3b": "alibaba/qwen4-35b-a3b"
       }
     },
     {

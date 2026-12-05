@@ -191,6 +191,12 @@
     "country": "USA",
     "founded": 1975
   },
+  "tether": {
+    "name": "Tether",
+    "websiteUrl": "https://qvac.tether.io",
+    "country": "SLV",
+    "founded": 2014
+  },
   "allenai": {
     "name": "Allen Institute for AI",
     "websiteUrl": "https://allenai.org",

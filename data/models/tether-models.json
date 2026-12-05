@@ -1,0 +1,37 @@
+{
+  "creator": "tether",
+  "models": [
+    {
+      "id": "qvac/VisionPsy2-850M",
+      "name": "VisionPsy2 850M",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "img-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 131072,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "qvac/VisionPsy2-490M",
+      "name": "VisionPsy2 490M",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "img-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 131072,
+        "maxOutput": null
+      }
+    }
+  ]
+}

@@ -176,6 +176,7 @@
       "creator": "qwen",
       "include": [
         "qwen4-max",
+        "qwen4-35b-a3b",
         "qwen-audio-3.1-tts-plus",
         "qwen-audio-3.1-tts-flash",
         "qwen3.8-omni-flash",

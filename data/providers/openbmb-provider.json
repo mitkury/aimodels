@@ -1,0 +1,14 @@
+{
+  "id": "openbmb",
+  "name": "MiniCPM Open Platform",
+  "apiUrl": "https://api.modelbest.cn/v1",
+  "apiDocsUrl": "https://platform.modelbest.cn/console/docs",
+  "models": [
+    {
+      "creator": "openbmb",
+      "include": [
+        "MiniCPM5-15B-A2.5B"
+      ]
+    }
+  ]
+}

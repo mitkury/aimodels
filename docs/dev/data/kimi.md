@@ -58,3 +58,11 @@ Moonshot published [K3.1 Pro weights](https://huggingface.co/moonshotai/Kimi-K3.
 under the [Kimi K3.1 Pro License](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/LICENSE).
 Record the custom license separately from K3's license. The highspeed
 selector remains an alias.
+
+## December 5, 2026 audit
+
+[Together's December 4 changelog](https://docs.together.ai/docs/changelog)
+adds Messages and Responses API support for `moonshotai/Kimi-K3.1-Pro`.
+The [serverless catalog](https://docs.together.ai/docs/serverless/models)
+also verifies `moonshotai/Kimi-K3`. Map both exact IDs to the existing
+Moonshot records.

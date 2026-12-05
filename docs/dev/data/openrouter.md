@@ -197,3 +197,12 @@ and modality-specific catalogs verify `minimax/minimax-m4`,
 `recraft/recraft-v2`, `amazon/rerank-v1`, `cohere/embed-english-v3.0`
 and `cohere/embed-multilingual-v3.0`. Each endpoint response lists an
 active provider.
+
+## December 5, 2026 reconciliation
+
+The [Qwen4 endpoint list](https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints)
+confirms the active `qwen/qwen4-35b-a3b` route. The modality lists still
+include every previously configured OpenRouter route.
+[Tinsel Alpha](https://openrouter.ai/stealth/tinsel-alpha) is a callable
+experimental selector from an undisclosed creator. Leave it uncataloged
+until its creator identity can be verified.

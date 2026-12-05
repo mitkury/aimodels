@@ -171,3 +171,11 @@ tools, structured output, reasoning, 1,000,000 context tokens and up to
 256K output in thinking mode. The weight configuration uses 1,048,576
 positions. [Ollama](https://ollama.com/library/qwen4:35b-a3b) publishes the
 local selector `qwen4:35b-a3b`.
+
+## December 5, 2026 audit
+
+[OpenRouter's endpoints](https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints)
+verify `qwen/qwen4-35b-a3b` with active providers. The
+[Vercel AI Gateway release](https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway)
+documents `alibaba/qwen4-35b-a3b`. Both map to the existing canonical
+`qwen4-35b-a3b` model.

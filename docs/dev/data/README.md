@@ -52,6 +52,7 @@ metadata. Read the page that matches the model file being changed:
 - [StepFun](./stepfun.md)
 - [Thinking Machines Lab](./thinkingmachines.md)
 - [Tencent](./tencent.md)
+- [Tether](./tether.md)
 - [T-Tech](./t-tech.md)
 - [Upstage](./upstage.md)
 - [Xiaomi](./xiaomi.md)
@@ -389,3 +390,10 @@ Ai2's Molmo 3 and MolmoWeb 2 weights, FLUX 3.1 Image and MAI Transcribe 2.5.
 Reconciled the native Gemini Omni redirect and added verified Step 5,
 DeepSeek Flash, Recraft, Amazon Rerank, and Cohere Embed routes.
 Creator notes link the release and serving evidence.
+
+## December 5, 2026 audit
+
+Added MiniCPM5-15B-A2.5B, SOV-Omni-1-Mini and both VisionPsy2 checkpoints.
+Added verified Qwen4 routes on OpenRouter and Vercel and Kimi routes on
+Together. The [Mistral Crash Dynamics announcement](https://mistral.ai/news/mistral-crash-dynamics/)
+describes an early customer preview with weights planned for January 2027.
