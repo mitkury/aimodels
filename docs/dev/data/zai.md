@@ -68,3 +68,11 @@ serves `zai-org/GLM-5.4`. The catalog uses Z.ai's documented native limits.
 [BytePlus ModelArk's model catalog](https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-list)
 lists GLM-5.4 as `glm-5-4-261123`, with a 1M-class context, vision inputs,
 and function calling. Map it to the existing `glm-5.4` model.
+
+## December 6, 2026 audit
+
+[Amazon Bedrock's GLM 5.4 card](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.html)
+dates its launch to December 4. Bedrock Runtime requires
+`us.zai.glm-5.4` or `global.zai.glm-5.4` for cross-Region inference.
+Map the US profile to the existing `glm-5.4` record for the catalog's
+US East endpoint.

@@ -2,6 +2,23 @@
   "creator": "nvidia",
   "models": [
     {
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+      "name": "NVIDIA Nemotron 3.5 Bolt E2B",
+      "license": "openmdw-1.1",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 65536,
+        "maxOutput": 65536
+      }
+    },
+    {
       "id": "nvidia/nemotron-3.5-rerank-1b",
       "name": "NVIDIA Nemotron 3.5 Rerank 1B",
       "license": "openmdw-1.1",

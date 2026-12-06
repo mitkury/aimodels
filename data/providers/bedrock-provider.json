@@ -6,6 +6,13 @@
   "pricing": {},
   "models": [
     {
+      "creator": "zai",
+      "include": ["glm-5.4"],
+      "idOverrides": {
+        "glm-5.4": "us.zai.glm-5.4"
+      }
+    },
+    {
       "creator": "cohere",
       "include": [
         "embed-english-v3.0",

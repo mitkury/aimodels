@@ -9,6 +9,7 @@
       "creator": "nvidia",
       "include": "all",
       "exclude": [
+        "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
         "nvidia/nemotron-3.5-rerank-1b",
         "nvidia/Nemotron-Labs-Image-30B-A3B",
         "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",

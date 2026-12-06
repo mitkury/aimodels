@@ -63,3 +63,11 @@ Bedrock Agent Runtime Rerank operation. OpenRouter's
 [reranking list](https://openrouter.ai/api/v1/models?output_modalities=rerank)
 and [endpoint API](https://openrouter.ai/api/v1/models/amazon/rerank-v1/endpoints)
 confirm `amazon/rerank-v1` as a new OpenRouter route for the existing model.
+
+## December 6, 2026 audit
+
+[Amazon Science announced Chronos-3](https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language)
+on December 4. Its [Hugging Face model card](https://huggingface.co/amazon/chronos-3-base)
+links five forecasting checkpoints. The model accepts numeric time
+series with optional text and returns numeric forecasts. The current
+catalog schema has no time-series input or output capability.

@@ -68,3 +68,15 @@ at `ai.api.nvidia.com/v1/retrieval`. NVIDIA publishes
 [BF16](https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16) and
 [NVFP4](https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4) checkpoints
 under OpenMDW 1.1. The self-hosted model supports up to 32,768 tokens per pair.
+
+## December 6, 2026 audit
+
+NVIDIA's [Bolt E2B card](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16)
+and [December 4 weight upload](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16/commit/fc557a5bc493e2db3bdf0ebb6c81c3330f7fc7b2)
+establish the OpenMDW 1.1 checkpoint
+`nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16`. The card documents text input
+and output, reasoning controls, native tool calling, and published limits
+of 64K input and 64K output. Use the card's limits for this checkpoint.
+The [2GB GGUF](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB)
+is an alternate packaging of the same model. No hosted NIM selector was
+verified.
