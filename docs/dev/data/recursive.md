@@ -14,3 +14,8 @@ calling, using a shared 262,144-token window.
 [OpenRouter](https://openrouter.ai/recursive/flint-v1.1%3Afree)
 serves the versioned route `recursive/flint-v1.1:free`. Its moving
 `~recursive/flint-latest:free` route is not a fixed model selector.
+
+## December 7, 2026 audit
+
+[Ollama's library](https://ollama.com/library/flint-1.1) documents the
+local chat selector `flint-1.1` for the existing Flint 1.1 checkpoint.

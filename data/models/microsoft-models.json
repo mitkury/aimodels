@@ -2,6 +2,28 @@
   "creator": "microsoft",
   "models": [
     {
+      "id": "microsoft/Sico-GUI-9B",
+      "name": "Sico-GUI 9B",
+      "license": "mit",
+      "capabilities": ["txt-in", "img-in", "txt-out", "reason"],
+      "context": {"type": "token", "total": 262144, "maxOutput": null}
+    },
+    {
+      "id": "microsoft/Sico-GUI-4B",
+      "name": "Sico-GUI 4B",
+      "extends": "microsoft/Sico-GUI-9B"
+    },
+    {
+      "id": "microsoft/Sico-GUI-2B",
+      "name": "Sico-GUI 2B",
+      "extends": "microsoft/Sico-GUI-9B"
+    },
+    {
+      "id": "microsoft/Sico-GUI-0.8B",
+      "name": "Sico-GUI 0.8B",
+      "extends": "microsoft/Sico-GUI-9B"
+    },
+    {
       "id": "MAI-Transcribe-2.5",
       "name": "MAI Transcribe 2.5",
       "license": "proprietary",

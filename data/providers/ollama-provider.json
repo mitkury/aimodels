@@ -3,6 +3,13 @@
   "name": "Ollama",
   "models": [
     {
+      "creator": "recursive",
+      "include": ["RecursiveSI/flint-v1.1"],
+      "idOverrides": {
+        "RecursiveSI/flint-v1.1": "flint-1.1"
+      }
+    },
+    {
       "creator": "allenai",
       "include": ["allenai/Molmo3-4B", "allenai/Molmo3-8B"],
       "idOverrides": {

@@ -179,3 +179,14 @@ verify `qwen/qwen4-35b-a3b` with active providers. The
 [Vercel AI Gateway release](https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway)
 documents `alibaba/qwen4-35b-a3b`. Both map to the existing canonical
 `qwen4-35b-a3b` model.
+
+## December 7, 2026 audit
+
+The [Model Studio release log](https://www.alibabacloud.com/help/en/model-studio/newly-released-models)
+lists `qwen-image-3.0`, `qwen4-max`, and `qwen3.8-omni-flash` for Singapore's
+global deployment on December 7. The image model first appeared in the August
+4 API release log. The [image API reference](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-image-generation-and-editing-api-reference)
+documents generation and editing, optional thinking, up to three reference
+images, and up to six outputs. It accepts a variable pixel area of 512² to
+2048² and aspect ratios from 1:8 to 8:1. The context therefore has no fixed
+size enumeration. Map the selector to Model Studio's workspace-addressed API.

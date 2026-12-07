@@ -35,3 +35,14 @@ public release date. OpenRouter's new `upstage/solar-pro-4-contributor` route
 is mapped to the same canonical model because Upstage explicitly says
 Contributor mode runs the same model; it changes data handling and price, not
 intrinsic capabilities.
+
+## December 7, 2026 audit
+
+The [Solar Mini 4.5 model card](https://console.upstage.ai/docs/models/solar-mini-4-5)
+confirms the December 3 production release. `solar-mini-4-5` and `solar-mini-4`
+select snapshot `solar-mini-4-5-261203`. Requests to `solar-mini-4-5-preview`
+redirect to the stable version, so the preview record remains historical.
+The stable card confirms the same 512K context, 128K output, configurable
+reasoning, structured output, and tool calling. The live
+[OpenRouter route](https://openrouter.ai/api/v1/models/upstage/solar-mini-4-5/endpoints)
+still shows the November 25 endpoint, so it remains mapped to the preview.

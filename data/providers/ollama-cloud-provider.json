@@ -5,6 +5,17 @@
   "apiDocsUrl": "https://docs.ollama.com/cloud",
   "models": [
     {
+      "creator": "aws",
+      "include": ["amazon.ergo-1.0"],
+      "idOverrides": {
+        "amazon.ergo-1.0": "ergo"
+      }
+    },
+    {
+      "creator": "zai",
+      "include": ["glm-5.4"]
+    },
+    {
       "creator": "tencent",
       "include": ["hy4"]
     },

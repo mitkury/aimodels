@@ -2,6 +2,14 @@
   "creator": "qwen",
   "models": [
     {
+      "id": "qwen-image-3.0",
+      "name": "Qwen-Image 3.0",
+      "license": "proprietary",
+      "capabilities": ["txt-in", "img-in", "img-out", "reason"],
+      "context": {"maxOutput": 6, "sizes": []},
+      "releasedAt": "2026-08-04"
+    },
+    {
       "id": "qwen4-35b-a3b",
       "name": "Qwen4 35B A3B",
       "license": "apache-2.0",

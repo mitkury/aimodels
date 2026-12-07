@@ -1,0 +1,12 @@
+{
+  "creator": "soket",
+  "models": [
+    {
+      "id": "soketlabs/EKA-1",
+      "name": "EKA-1",
+      "license": "apache-2.0",
+      "capabilities": ["chat", "txt-in", "txt-out", "reason", "fn-out"],
+      "context": {"type": "token", "total": 65536, "maxOutput": null}
+    }
+  ]
+}

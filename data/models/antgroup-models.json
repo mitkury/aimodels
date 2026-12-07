@@ -2,6 +2,13 @@
   "creator": "antgroup",
   "models": [
     {
+      "id": "inclusionAI/LemonDecider-4B-preview",
+      "name": "LemonDecider 4B Preview",
+      "license": "apache-2.0",
+      "capabilities": ["txt-in"],
+      "context": {"type": "token", "total": 262144, "maxOutput": 0}
+    },
+    {
       "id": "inclusionAI/Skill-Venus-Embedding-0.6B",
       "name": "Skill-Venus Embedding 0.6B",
       "license": "apache-2.0",

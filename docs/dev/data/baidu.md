@@ -60,3 +60,10 @@ checkpoint ID is recorded as an alias and the model's license is updated rather
 than adding a duplicate intrinsic record. The card reports a 1,048,576-token
 self-hosted context, while Qianfan documents rounded hosted limits; retain the
 existing API limits. Hugging Face shows no active Inference Providers route.
+
+## December 7, 2026 audit
+
+The [OpenRouter model list](https://openrouter.ai/api/v1/models?output_modalities=all)
+omits `baidu/ernie-5.5-flash-preview:free`, and its [endpoint API](https://openrouter.ai/api/v1/models/baidu/ernie-5.5-flash-preview:free/endpoints)
+returns no active endpoints. Remove the OpenRouter mapping and retain the
+existing Baidu model and checkpoint records.

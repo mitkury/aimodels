@@ -71,3 +71,9 @@ on December 4. Its [Hugging Face model card](https://huggingface.co/amazon/chron
 links five forecasting checkpoints. The model accepts numeric time
 series with optional text and returns numeric forecasts. The current
 catalog schema has no time-series input or output capability.
+
+## December 7, 2026 audit
+
+[Ollama's Ergo listing](https://ollama.com/library/ergo) and the
+[Cloud model list](https://ollama.com/api/tags) verify `ergo` on the hosted
+chat API. Map it to the existing Amazon Ergo 1.0 record.

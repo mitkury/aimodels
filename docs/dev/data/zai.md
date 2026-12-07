@@ -76,3 +76,9 @@ dates its launch to December 4. Bedrock Runtime requires
 `us.zai.glm-5.4` or `global.zai.glm-5.4` for cross-Region inference.
 Map the US profile to the existing `glm-5.4` record for the catalog's
 US East endpoint.
+
+## December 7, 2026 audit
+
+[Ollama's GLM-5.4 listing](https://ollama.com/library/glm-5.4) documents
+`glm-5.4` on the hosted chat API. The `glm-5.4:cloud` spelling is used by the
+local CLI to forward requests to Ollama Cloud.

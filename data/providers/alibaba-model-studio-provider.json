@@ -1,8 +1,12 @@
 {
   "id": "alibaba-model-studio",
   "name": "Alibaba Cloud Model Studio",
-  "apiDocsUrl": "https://www.alibabacloud.com/help/en/model-studio/deepseek-api",
+  "apiDocsUrl": "https://help.aliyun.com/en/model-studio/models",
   "models": [
+    {
+      "creator": "qwen",
+      "include": ["qwen-image-3.0", "qwen4-max", "qwen3.8-omni-flash"]
+    },
     {
       "creator": "deepseek",
       "include": [

@@ -90,3 +90,13 @@ and [November 26 weight upload](https://huggingface.co/inclusionAI/Skill-Venus-E
 establish Apache 2.0 weights. The documented retrieval procedure normalizes
 its 1,024-dimensional vectors, and the [retrieval configuration](https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B/blob/main/retrieval_config.json)
 uses an 8,192-token input limit. No hosted selector was verified.
+
+## December 7, 2026 audit
+
+The [LemonDecider 4B Preview model card](https://huggingface.co/inclusionAI/LemonDecider-4B-preview)
+documents a public BF16 checkpoint under `inclusionAI/LemonDecider-4B-preview`.
+The [upstream history](https://huggingface.co/inclusionAI/LemonDecider-4B-preview/commits/main)
+records the December 3 initial upload and the December 5 and 7 package updates.
+The current Apache-2.0 checkpoint accepts up to 262,144 input tokens per
+question and returns decision scores or probabilities without generating text.
+The card documents a local runtime and does not establish an Ant Ling route.

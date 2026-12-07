@@ -26,3 +26,15 @@ verify the public preview of `MAI-Transcribe-2.5`. Select it with
 [OpenRouter endpoint](https://openrouter.ai/api/v1/models/microsoft/mai-transcribe-2.5/endpoints)
 and [Vercel AI Gateway](https://vercel.com/ai-gateway/models/microsoft/mai-transcribe-2.5)
 both accept `microsoft/mai-transcribe-2.5`.
+
+## December 7, 2026 audit
+
+The public [Sico-GUI 0.8B](https://huggingface.co/microsoft/Sico-GUI-0.8B),
+[2B](https://huggingface.co/microsoft/Sico-GUI-2B),
+[4B](https://huggingface.co/microsoft/Sico-GUI-4B), and
+[9B](https://huggingface.co/microsoft/Sico-GUI-9B) cards document MIT
+checkpoints with shared 262,144-token contexts. Each consumes a screenshot
+and text instructions and generates reasoning, a summary, and an XML-tagged
+UI action as text. The [9B revision history](https://huggingface.co/microsoft/Sico-GUI-9B/commits/main)
+records the December 4 weight upload. No hosted route or dedicated function
+calling API was verified.

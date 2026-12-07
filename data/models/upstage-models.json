@@ -2,6 +2,13 @@
   "creator": "upstage",
   "models": [
     {
+      "id": "solar-mini-4-5",
+      "name": "Solar Mini 4.5",
+      "extends": "solar-mini-4-5-preview",
+      "aliases": ["solar-mini-4-5-261203", "solar-mini-4"],
+      "releasedAt": "2026-12-03"
+    },
+    {
       "id": "solar-mini-4-5-preview",
       "name": "Solar Mini 4.5 Preview",
       "license": "proprietary",
