@@ -1,4 +1,28 @@
 {
+  "0g": {
+    "name": "0G Foundation",
+    "websiteUrl": "https://0g.ai",
+    "country": "CYM",
+    "founded": 2023
+  },
+  "assemblyai": {
+    "name": "AssemblyAI",
+    "websiteUrl": "https://www.assemblyai.com",
+    "country": "USA",
+    "founded": 2017
+  },
+  "databricks": {
+    "name": "Databricks",
+    "websiteUrl": "https://www.databricks.com",
+    "country": "USA",
+    "founded": 2013
+  },
+  "subq": {
+    "name": "Subquadratic",
+    "websiteUrl": "https://subq.ai",
+    "country": "USA",
+    "founded": 2026
+  },
   "bharatgen": {
     "name": "BharatGen",
     "websiteUrl": "https://bharatgen.com",

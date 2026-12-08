@@ -2,6 +2,13 @@
   "creator": "allenai",
   "models": [
     {
+      "id": "allenai/DR-Tulu2-4B",
+      "name": "DR Tulu 2 4B",
+      "license": "apache-2.0",
+      "capabilities": ["txt-in", "txt-out", "reason", "fn-out"],
+      "context": {"type": "token", "total": 131072, "maxOutput": null}
+    },
+    {
       "id": "allenai/Molmo3-4B",
       "name": "Molmo 3 4B",
       "license": "apache-2.0",

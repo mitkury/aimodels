@@ -4,8 +4,23 @@
   "apiDocsUrl": "https://help.aliyun.com/en/model-studio/models",
   "models": [
     {
+      "creator": "alibaba-cloud",
+      "include": ["happywan", "happywan-prime", "wan3.0-video", "wan3.0-video-prime"]
+    },
+    {
       "creator": "qwen",
-      "include": ["qwen-image-3.0", "qwen4-max", "qwen3.8-omni-flash"]
+      "include": [
+        "qwen-image-3.0",
+        "qwen-image-3.0-pro",
+        "qwen4-max",
+        "qwen3.8-omni-flash",
+        "qwen3.7-plus",
+        "qwen3.8-flash"
+      ]
+    },
+    {
+      "creator": "zai",
+      "include": ["glm-5.4"]
     },
     {
       "creator": "deepseek",

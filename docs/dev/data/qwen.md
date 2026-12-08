@@ -190,3 +190,20 @@ documents generation and editing, optional thinking, up to three reference
 images, and up to six outputs. It accepts a variable pixel area of 512² to
 2048² and aspect ratios from 1:8 to 8:1. The context therefore has no fixed
 size enumeration. Map the selector to Model Studio's workspace-addressed API.
+
+## December 8, 2026 audit
+
+The [Model Studio release log](https://www.alibabacloud.com/help/en/model-studio/newly-released-models)
+adds Singapore global deployment for `qwen-image-3.0-pro`, `qwen3.7-plus`,
+and `qwen3.8-flash`. The [generation and editing API](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-image-generation-and-editing-api-reference)
+documents the Pro model's shared 3.0 limits. The earlier release log dates
+its initial API availability to August 6.
+
+The native cards verify [`qwen-audio-3.1-tts-next`](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next),
+[`qwen-audio-3.1-asr-flash`](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-asr-flash),
+and [`qwen-audio-3.1-asr-flash-filetrans`](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-asr-flash-filetrans).
+All three now have active `qwen/`-prefixed routes in the OpenRouter
+[speech](https://openrouter.ai/api/v1/models?output_modalities=speech)
+and [transcription](https://openrouter.ai/api/v1/models?output_modalities=transcription)
+lists. The native TTS Next accepts reference audio while the OpenRouter
+route advertises text input.

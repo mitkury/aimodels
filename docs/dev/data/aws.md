@@ -77,3 +77,11 @@ catalog schema has no time-series input or output capability.
 [Ollama's Ergo listing](https://ollama.com/library/ergo) and the
 [Cloud model list](https://ollama.com/api/tags) verify `ergo` on the hosted
 chat API. Map it to the existing Amazon Ergo 1.0 record.
+
+## December 8, 2026 audit
+
+The [Databricks release notes](https://docs.databricks.com/aws/en/release-notes/product/2026/december#amazon-ergo-10-is-now-available-on-unity-gateway)
+verify the December 4 Unity Gateway route `system.ai.amazon-ergo-1-0` for
+the existing model. The gateway uses a workspace-specific endpoint. The
+[Databricks company page](https://www.databricks.com/company/about-us) dates
+its founding to 2013 in the US.

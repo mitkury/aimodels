@@ -82,3 +82,10 @@ US East endpoint.
 [Ollama's GLM-5.4 listing](https://ollama.com/library/glm-5.4) documents
 `glm-5.4` on the hosted chat API. The `glm-5.4:cloud` spelling is used by the
 local CLI to forward requests to Ollama Cloud.
+
+## December 8, 2026 audit
+
+The [Alibaba Model Studio release log](https://www.alibabacloud.com/help/en/model-studio/newly-released-models)
+and [model card](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/glm-5-4)
+verify the previously missing `glm-5.4` selector. Model Studio documents
+text and image input and a 128K maximum output for its route.

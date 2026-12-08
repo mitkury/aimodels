@@ -1,0 +1,12 @@
+{
+  "creator": "0g",
+  "models": [
+    {
+      "id": "0gm-2.0",
+      "name": "0GM-2.0",
+      "capabilities": ["chat", "txt-in", "txt-out", "reason", "fn-out"],
+      "context": {"type": "token", "total": 262144, "maxOutput": 65535},
+      "releasedAt": "2026-12-04"
+    }
+  ]
+}

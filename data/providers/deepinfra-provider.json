@@ -7,8 +7,10 @@
     {
       "creator": "antgroup",
       "include": [
-        "inclusionAI/LingSante-3.1-air-VL"
-      ]
+        "inclusionAI/LingSante-3.1-air-VL",
+        "Ling-3.2-flash"
+      ],
+      "idOverrides": {"Ling-3.2-flash": "inclusionAI/Ling-3.2-flash"}
     }
   ]
 }

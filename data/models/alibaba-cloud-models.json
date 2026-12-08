@@ -2,6 +2,35 @@
   "creator": "alibaba-cloud",
   "models": [
     {
+      "id": "happywan",
+      "name": "HappyWan",
+      "license": "proprietary",
+      "capabilities": ["txt-in", "img-in", "video-in", "audio-in", "video-out"],
+      "context": {"maxOutput": 1, "sizes": ["480p", "720p", "1080p"]},
+      "releasedAt": "2026-12-07"
+    },
+    {
+      "id": "happywan-prime",
+      "name": "HappyWan Prime",
+      "extends": "happywan",
+      "aliases": ["happywan-prime-us"],
+      "releasedAt": "2026-12-07"
+    },
+    {
+      "id": "wan3.0-video",
+      "name": "Wan 3.0 Video",
+      "license": "proprietary",
+      "capabilities": ["txt-in", "img-in", "video-in", "audio-in", "video-out"],
+      "context": {"maxOutput": 1, "sizes": ["480p", "720p", "1080p"]},
+      "releasedAt": "2026-08-06"
+    },
+    {
+      "id": "wan3.0-video-prime",
+      "name": "Wan 3.0 Video Prime",
+      "extends": "wan3.0-video",
+      "releasedAt": "2026-08-20"
+    },
+    {
       "id": "decision-model",
       "name": "Alibaba Cloud Decision Model",
       "license": "proprietary",

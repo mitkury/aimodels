@@ -100,3 +100,13 @@ records the December 3 initial upload and the December 5 and 7 package updates.
 The current Apache-2.0 checkpoint accepts up to 262,144 input tokens per
 question and returns decision scores or probabilities without generating text.
 The card documents a local runtime and does not establish an Ant Ling route.
+
+## December 8, 2026 audit
+
+The [December 7 weight upload](https://huggingface.co/inclusionAI/Ling-3.2-flash/commit/98c961533524ae1221a825e739409c1e1f7400b5)
+and [model card](https://huggingface.co/inclusionAI/Ling-3.2-flash) verify
+MIT weights for the existing `Ling-3.2-flash` identity. Add the checkpoint
+ID as an alias and keep the earlier native API release date. [DeepInfra](https://deepinfra.com/inclusionAI/Ling-3.2-flash)
+documents `inclusionAI/Ling-3.2-flash` with a provider-specific 262,144-token
+limit. The [OpenRouter paid route](https://openrouter.ai/api/v1/models/inclusionai/ling-3.2-flash/endpoints)
+is active again through DeepInfra. The free route has no active endpoint.

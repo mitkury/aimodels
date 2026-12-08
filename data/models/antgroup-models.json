@@ -78,6 +78,8 @@
     {
       "id": "Ling-3.2-flash",
       "name": "Ling 3.2 Flash",
+      "license": "mit",
+      "aliases": ["inclusionAI/Ling-3.2-flash"],
       "capabilities": [
         "chat",
         "txt-in",

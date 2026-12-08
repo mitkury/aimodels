@@ -7,3 +7,18 @@ specifies 268,288 tokens, text and image inputs, and scores returned by the
 customer's workspace ID and region, so the catalog leaves the static API URL
 unset. [Company information](https://www.alibabacloud.com/en/press-room/latest-ai-technologies-and-new-logo-unveiled-by-alibaba-cloud?_p_lc=1)
 dates Alibaba Cloud to 2009.
+
+## December 8, 2026 audit
+
+The [Model Studio release log](https://www.alibabacloud.com/help/en/model-studio/newly-released-models)
+dates `happywan` and `happywan-prime` to December 7 and the US-only
+`happywan-prime-us` selector to December 8. The [video API](https://www.alibabacloud.com/help/en/model-studio/happywan-video-generation-api-reference)
+and [model card](https://www.alibabacloud.com/help/en/model-studio/happywan)
+document multimodal input and one video of up to 45 seconds at 480p, 720p,
+or 1080p. The [OpenRouter video list](https://openrouter.ai/api/v1/models?output_modalities=video)
+verifies `alibaba/happywan` and `alibaba/happywan-prime`.
+
+The same release log adds global scope in Singapore for `wan3.0-video` and
+`wan3.0-video-prime`, originally listed on August 6 and 20. The
+[Wan 3.0 API guide](https://help.aliyun.com/en/model-studio/wan3-video-generation-guide)
+documents multimodal input and video generation for both selectors.

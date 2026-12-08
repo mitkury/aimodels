@@ -1,0 +1,23 @@
+{
+  "creator": "subq",
+  "models": [
+    {
+      "id": "subq-snap-1.3",
+      "name": "SubQ Snap 1.3",
+      "license": "proprietary",
+      "capabilities": ["txt-in", "img-in"],
+      "context": {"type": "token", "total": 393216, "maxOutput": 0},
+      "aliases": ["subq-snap-latest"],
+      "releasedAt": "2026-12-07"
+    },
+    {
+      "id": "subq-savant-1.4",
+      "name": "SubQ Savant 1.4 Preview",
+      "license": "proprietary",
+      "capabilities": ["chat", "txt-in", "img-in", "txt-out", "reason", "fn-out", "json-out"],
+      "context": {"type": "token", "total": 4000000, "maxOutput": null},
+      "aliases": ["subq-savant-latest"],
+      "releasedAt": "2026-12-02"
+    }
+  ]
+}

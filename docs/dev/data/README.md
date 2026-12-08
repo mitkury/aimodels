@@ -3,11 +3,13 @@
 These pages record the first-party sources used to maintain creator-owned model
 metadata. Read the page that matches the model file being changed:
 
+- [0G Foundation](./0g.md)
 - [Alibaba Cloud](./alibaba-cloud.md)
 - [Aleph Alpha](./aleph-alpha.md)
 - [Allen Institute for AI](./allenai.md)
 - [Amini](./amini.md)
 - [Ant Group](./antgroup.md)
+- [AssemblyAI](./assemblyai.md)
 - [Anthropic](./anthropic.md)
 - [Amazon Web Services](./aws.md)
 - [Baidu](./baidu.md)
@@ -51,6 +53,7 @@ metadata. Read the page that matches the model file being changed:
 - [Shanghai Artificial Intelligence Laboratory](./internlm.md)
 - [Soket AI](./soket.md)
 - [StepFun](./stepfun.md)
+- [Subquadratic](./subq.md)
 - [Thinking Machines Lab](./thinkingmachines.md)
 - [Tencent](./tencent.md)
 - [Tether](./tether.md)

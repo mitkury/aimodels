@@ -57,3 +57,17 @@ cards list `cohere.embed-english-v3` and `cohere.embed-multilingual-v3`.
 OpenRouter's [embeddings catalog](https://openrouter.ai/api/v1/models?output_modalities=embeddings)
 added `cohere/embed-english-v3.0` and `cohere/embed-multilingual-v3.0`
 via Bedrock on December 3.
+
+## December 8, 2026 audit
+
+The [December 7 API release](https://docs.cohere.com/changelog/transcribe-2)
+and [Transcribe reference](https://docs.cohere.com/docs/transcribe) verify
+`cohere-transcribe-2.0` and `cohere-transcribe-2.0-nano` on the transcription
+endpoint. Both have public Apache-2.0 weights, a 25 MB API file limit, and
+word-level timestamps. The [2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0/commit/77da1ffc0fb0783fa8a297b36c2d7e4e0d26df6d)
+and [Nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/commit/bf13328378932fad899ac9512a792075df9b2316)
+weight commits establish the checkpoint contents. OpenRouter now has active
+[Transcribe 2](https://openrouter.ai/api/v1/models/cohere/transcribe-2/endpoints)
+and [Transcribe 2 Nano](https://openrouter.ai/api/v1/models/cohere/transcribe-2-nano/endpoints)
+routes. The same model-list check confirmed the four previously unmapped
+[Embed 5 and Rerank 5 routes](https://docs.cohere.com/v1/changelog/embed-rerank-v5-openrouter).

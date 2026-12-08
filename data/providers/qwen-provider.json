@@ -9,6 +9,10 @@
       "creator": "qwen",
       "include": "all",
       "exclude": [
+        "qwen-image-3.0-pro",
+        "qwen-audio-3.1-asr-flash",
+        "qwen-audio-3.1-asr-flash-filetrans",
+        "qwen-audio-3.1-tts-next",
         "qwen-image-3.0",
         "qwen-audio-3.1-tts-plus",
         "qwen-audio-3.1-tts-flash",

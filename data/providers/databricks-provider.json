@@ -1,0 +1,12 @@
+{
+  "id": "databricks",
+  "name": "Databricks Unity Gateway",
+  "apiDocsUrl": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#amazon-ergo-10-is-now-available-on-unity-gateway",
+  "models": [
+    {
+      "creator": "aws",
+      "include": ["amazon.ergo-1.0"],
+      "idOverrides": {"amazon.ergo-1.0": "system.ai.amazon-ergo-1-0"}
+    }
+  ]
+}

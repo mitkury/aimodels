@@ -6,6 +6,15 @@
   "pricing": {},
   "models": [
     {
+      "creator": "alibaba-cloud",
+      "include": ["happywan", "happywan-prime"],
+      "idPrefix": "alibaba/"
+    },
+    {
+      "creator": "assemblyai",
+      "include": ["assemblyai/assemblyai-tts-1-1"]
+    },
+    {
       "creator": "black-forest-labs",
       "include": [
         "flux-3.1-image"
@@ -179,6 +188,9 @@
         "qwen4-35b-a3b",
         "qwen-audio-3.1-tts-plus",
         "qwen-audio-3.1-tts-flash",
+        "qwen-audio-3.1-tts-next",
+        "qwen-audio-3.1-asr-flash",
+        "qwen-audio-3.1-asr-flash-filetrans",
         "qwen3.8-omni-flash",
         "qwen3.8-max-0902",
         "qwen3.8-flash",
@@ -214,12 +226,14 @@
     {
       "creator": "antgroup",
       "include": [
+        "Ling-3.2-flash",
         "lingdt-decision-fast-1.0",
         "inclusionAI/LingSante-3.1-air-VL",
         "Ling-3.1-flash",
         "Ling-3.0-flash-VL"
       ],
       "idOverrides": {
+        "Ling-3.2-flash": "inclusionai/ling-3.2-flash",
         "lingdt-decision-fast-1.0": "antdigital/lingdt-decision-fast-1.0:free",
         "inclusionAI/LingSante-3.1-air-VL": "inclusionai/lingsante-3.1-air-vl",
         "Ling-3.1-flash": "inclusionai/ling-3.1-flash",
@@ -411,6 +425,12 @@
     {
       "creator": "cohere",
       "include": [
+        "cohere-transcribe-2.0",
+        "cohere-transcribe-2.0-nano",
+        "embed-v5.0-pro",
+        "embed-v5.0-fast",
+        "rerank-v5.0-pro",
+        "rerank-v5.0-fast",
         "embed-english-v3.0",
         "embed-multilingual-v3.0",
         "command-a-plus-05-2026",
@@ -420,6 +440,12 @@
         "command-r-plus-08-2024"
       ],
       "idOverrides": {
+        "cohere-transcribe-2.0": "cohere/transcribe-2",
+        "cohere-transcribe-2.0-nano": "cohere/transcribe-2-nano",
+        "embed-v5.0-pro": "cohere/embed-5-pro",
+        "embed-v5.0-fast": "cohere/embed-5-fast",
+        "rerank-v5.0-pro": "cohere/rerank-5-pro",
+        "rerank-v5.0-fast": "cohere/rerank-5-fast",
         "embed-english-v3.0": "cohere/embed-english-v3.0",
         "embed-multilingual-v3.0": "cohere/embed-multilingual-v3.0",
         "command-a-plus-05-2026": "cohere/command-a-plus",

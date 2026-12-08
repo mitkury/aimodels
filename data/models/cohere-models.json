@@ -2,6 +2,20 @@
   "creator": "cohere",
   "models": [
     {
+      "id": "cohere-transcribe-2.0",
+      "name": "Cohere Transcribe 2",
+      "license": "apache-2.0",
+      "capabilities": ["audio-in", "txt-out"],
+      "context": {"type": "audio-in", "total": null, "maxOutput": null},
+      "releasedAt": "2026-12-07"
+    },
+    {
+      "id": "cohere-transcribe-2.0-nano",
+      "name": "Cohere Transcribe 2 Nano",
+      "extends": "cohere-transcribe-2.0",
+      "releasedAt": "2026-12-07"
+    },
+    {
       "id": "embed-v5.0-pro",
       "name": "Cohere Embed 5 Pro",
       "license": "proprietary",

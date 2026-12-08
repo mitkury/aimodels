@@ -23,3 +23,12 @@ and [`allenai/molmoweb2_27B`](https://huggingface.co/allenai/molmoweb2_27B/commi
 Their configurations set 262,144 text positions. They generate text
 representing browser actions from screenshots and instructions. The catalog
 lists the final checkpoints.
+
+## December 8, 2026 audit
+
+Ai2's [December 1 launch](https://allenai.org/blog/dr-tulu2) links the final
+Apache-2.0 `allenai/DR-Tulu2-4B` checkpoint and its
+[first weight commit](https://huggingface.co/allenai/DR-Tulu2-4B/commit/b44cda4a6601b0f024b276b03ca32ebff25f728f).
+The [card](https://huggingface.co/allenai/DR-Tulu2-4B) documents text input,
+research reasoning and tool calls, and a 128K training context. The catalog
+records the documented training context. No hosted selector was verified.

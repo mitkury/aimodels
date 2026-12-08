@@ -1,0 +1,7 @@
+{
+  "id": "0g",
+  "name": "0G Private Computer",
+  "apiUrl": "https://router-api.0g.ai/v1",
+  "apiDocsUrl": "https://pc.0g.ai/models/0gm-2.0",
+  "models": [{"creator": "0g", "include": ["0gm-2.0"]}]
+}
