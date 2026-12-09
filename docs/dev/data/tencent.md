@@ -124,3 +124,10 @@ IDs from its default coverage.
 [Ollama's cloud model list](https://ollama.com/api/tags) reports the direct
 API selector `hy4`. The [library page](https://ollama.com/library/hy4)
 uses `hy4:cloud` for CLI use.
+
+## December 9, 2026 audit
+
+`tencent/hy4-preview` is absent from the [OpenRouter model list](https://openrouter.ai/api/v1/models?output_modalities=all)
+and its [endpoint list](https://openrouter.ai/api/v1/models/tencent/hy4-preview/endpoints)
+returns no active endpoints. Remove that route and keep the historical
+`hy4-preview` record. OpenRouter continues to list `tencent/hy4`.

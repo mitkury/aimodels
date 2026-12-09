@@ -6,7 +6,7 @@
   "models": [
     {
       "creator": "qwen",
-      "include": ["qwen4-35b-a3b"]
+      "include": ["qwen4-35b-a3b", "qwen3.7-text-embedding"]
     }
   ]
 }

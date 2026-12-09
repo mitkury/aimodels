@@ -5,6 +5,16 @@
   "apiDocsUrl": "https://vercel.com/docs/ai-gateway/sdks-and-apis/openai-chat-completions",
   "models": [
     {
+      "creator": "google",
+      "include": ["gemini-nano-banana-3"],
+      "idPrefix": "google/"
+    },
+    {
+      "creator": "meta",
+      "include": ["muse-ember-1.1"],
+      "idPrefix": "meta/"
+    },
+    {
       "creator": "black-forest-labs",
       "include": ["flux-3.1-image"],
       "idPrefix": "bfl/"

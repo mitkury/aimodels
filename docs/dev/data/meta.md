@@ -74,3 +74,17 @@ records. Remove Groq availability for Llama Guard 4, which is still listed on
 OpenRouter. [Groq's deprecation table](https://console.groq.com/docs/deprecations)
 gives the shutdown dates and distinguishes the enterprise exception for
 Llama 3.1 8B and Llama 3.3 70B.
+
+## December 9, 2026 audit
+
+The [Meta launch](https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1)
+dates API availability of `muse-ember-1.1` to December 7. The
+[model card](https://dev.meta.ai/docs/muse-ember) confirms the 1.0 modalities,
+tools, structured output, thinking, and 1,048,576 / 524,288 token limits.
+[OpenRouter](https://openrouter.ai/api/v1/models/meta/muse-ember-1.1:free/endpoints)
+serves `meta/muse-ember-1.1:free`. [Vercel](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free)
+and [Cloudflare](https://developers.cloudflare.com/ai/models/meta/muse-ember-1.1/)
+serve `meta/muse-ember-1.1`. [Google Cloud](https://docs.cloud.google.com/gemini/platform/models/partner-models/meta/muse-ember-1-1)
+accepts `muse-ember-1.1` in the global Meta Responses endpoint's model field.
+The Google Cloud route lists text and image input. Vercel identifies its
+earlier Tinsel Alpha listing as the same model.

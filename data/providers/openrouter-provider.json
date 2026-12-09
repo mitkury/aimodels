@@ -110,6 +110,7 @@
         "gemini-4-hydrogen",
         "gemini-omni-1.2-flash",
         "gemini-omni-1.1-flash",
+        "gemini-nano-banana-3",
         "gemini-nano-banana-2.1",
         "gemini-4-argon",
         "gemini-3.8-flash",
@@ -148,6 +149,7 @@
       "creator": "meta",
       "include": [
         "meta-models/Muse-Spark-Open-816B-A42B",
+        "muse-ember-1.1",
         "muse-ember-1.0",
         "muse-wonder-1.0",
         "muse-spark-1.1",
@@ -159,6 +161,7 @@
       "idPrefix": "meta/",
       "idOverrides": {
         "meta-models/Muse-Glimmer-30B": "meta/muse-glimmer-30b",
+        "muse-ember-1.1": "meta/muse-ember-1.1:free",
         "muse-ember-1.0": "meta/muse-ember",
         "muse-wonder-1.0": "meta/muse-wonder",
         "meta-models/Muse-Spark-Open-816B-A42B": "meta/muse-spark-open",
@@ -286,7 +289,6 @@
       "include": [
         "hy-world2-panorama",
         "hy4-flash",
-        "hy4-preview",
         "hy4"
       ],
       "idPrefix": "tencent/",

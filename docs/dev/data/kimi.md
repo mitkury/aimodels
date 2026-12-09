@@ -66,3 +66,9 @@ adds Messages and Responses API support for `moonshotai/Kimi-K3.1-Pro`.
 The [serverless catalog](https://docs.together.ai/docs/serverless/models)
 also verifies `moonshotai/Kimi-K3`. Map both exact IDs to the existing
 Moonshot records.
+
+## December 9, 2026 audit
+
+The [Model Studio release log](https://www.alibabacloud.com/help/en/model-studio/newly-released-models)
+documents `kimi-k3.1-pro` for Singapore global deployment on December 8.
+Map the selector to the existing Kimi K3.1 Pro record.

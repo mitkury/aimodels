@@ -8,8 +8,13 @@
     {
       "creator": "google",
       "include": [
-        "gemini-4-neon-cyber-permissive"
+        "gemini-4-neon-cyber-permissive",
+        "gemini-nano-banana-3"
       ]
+    },
+    {
+      "creator": "meta",
+      "include": ["muse-ember-1.1"]
     }
   ]
 }

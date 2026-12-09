@@ -32,3 +32,16 @@ Apache-2.0 `allenai/DR-Tulu2-4B` checkpoint and its
 The [card](https://huggingface.co/allenai/DR-Tulu2-4B) documents text input,
 research reasoning and tool calls, and a 128K training context. The catalog
 records the documented training context. No hosted selector was verified.
+
+## December 9, 2026 audit
+
+Ai2's [December 8 SPECTER3 release](https://allenai.org/blog/specter3) publishes
+four Apache-2.0 checkpoints. The cards and weight revisions for
+[small](https://huggingface.co/allenai/specter3-small),
+[base](https://huggingface.co/allenai/specter3-base),
+[large](https://huggingface.co/allenai/specter3-large), and
+[late](https://huggingface.co/allenai/specter3-late/commit/ff23489258896bdaedef494b27098261ee87ea00)
+establish public weights. The three dense models produce one normalized vector
+per text at full dimensions of 640, 1,024, and 2,560 respectively, with tested
+32,768-token inputs. Late produces one normalized 128-dimensional vector per
+token and takes up to 8,192 tokens. No hosted selector was verified.

@@ -2,6 +2,12 @@
   "creator": "meta",
   "models": [
     {
+      "id": "muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "extends": "muse-ember-1.0",
+      "releasedAt": "2026-12-07"
+    },
+    {
       "id": "muse-ember-1.0",
       "name": "Muse Ember",
       "license": "proprietary",

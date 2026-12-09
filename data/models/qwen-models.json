@@ -2,6 +2,22 @@
   "creator": "qwen",
   "models": [
     {
+      "id": "qwen3.7-text-embedding",
+      "name": "Qwen3.7 Text Embedding",
+      "license": "proprietary",
+      "capabilities": ["txt-in", "vec-out"],
+      "context": {"type": "embedding", "total": 128000, "unit": "token", "dimensions": 1024, "embeddingType": "text"},
+      "releasedAt": "2026-07-31"
+    },
+    {
+      "id": "qwen-audio-3.1-understanding",
+      "name": "Qwen Audio 3.1 Understanding",
+      "license": "proprietary",
+      "capabilities": ["txt-in", "audio-in", "txt-out"],
+      "context": {"type": "token", "total": 65536, "maxOutput": 65536},
+      "releasedAt": "2026-12-08"
+    },
+    {
       "id": "qwen-image-3.0-pro",
       "name": "Qwen-Image 3.0 Pro",
       "extends": "qwen-image-3.0",

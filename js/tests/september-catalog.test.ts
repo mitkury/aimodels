@@ -50,7 +50,6 @@ describe('September 2026 catalog additions', () => {
     ["deepseek-v4-flash-vision-exp", "tencent", "deepseek/deepseek-v4-flash-vision-exp"],
     ["glm-5.3", "openrouter", "z-ai/glm-5.3"],
     ["glm-5.3-flash", "tencent", "glm-5.3-flash"],
-    ["hy4-preview", "openrouter", "tencent/hy4-preview"],
     ["parse-v5.0", "cohere", "parse-v5.0"]
   ])('translates %s on %s', (id, provider, providerId) => {
     const model = models.id(id);
@@ -65,6 +64,7 @@ describe('September 2026 catalog additions', () => {
     ["CohereLabs/North-Micro-Vision-Instruct", "cohere"],
     ["meta-models/Muse-Glimmer-30B", "meta"],
     ["claude-mythos-5-1", "openrouter"],
+    ["hy4-preview", "openrouter"],
     ["qwen3.8-max-preview", "openrouter"],
     ["Qwen/Qwen3.8-Flash-Next", "openrouter"],
     ["gpt-image-2.5-sunburst", "openrouter"],

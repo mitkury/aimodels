@@ -207,3 +207,18 @@ All three now have active `qwen/`-prefixed routes in the OpenRouter
 and [transcription](https://openrouter.ai/api/v1/models?output_modalities=transcription)
 lists. The native TTS Next accepts reference audio while the OpenRouter
 route advertises text input.
+
+## December 9, 2026 audit
+
+The [Model Studio release log](https://www.alibabacloud.com/help/en/model-studio/newly-released-models)
+lists `qwen-audio-3.1-understanding` in Singapore on December 8. The
+[model card](https://docs.qwencloud.com/models/qwen-audio-3-1-understanding)
+documents text and audio input, text output, and 64K token limits. The
+[Model Studio audio reference](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/audio-understanding)
+places it on the workspace-addressed audio endpoint.
+
+The same release log adds Singapore global scope for `qwen3.7-text-embedding`,
+originally listed on July 31. [Model Studio](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/embedding)
+and [QwenCloud](https://docs.qwencloud.com/developer-guides/embeddings/embedding)
+document the selector with 1,024 default dimensions, selectable dimensions
+from 256 to 2,560, and a 128,000-token batch ceiling.

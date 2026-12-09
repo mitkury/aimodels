@@ -15,8 +15,14 @@
         "qwen4-max",
         "qwen3.8-omni-flash",
         "qwen3.7-plus",
-        "qwen3.8-flash"
+        "qwen3.8-flash",
+        "qwen3.7-text-embedding",
+        "qwen-audio-3.1-understanding"
       ]
+    },
+    {
+      "creator": "kimi",
+      "include": ["kimi-k3.1-pro"]
     },
     {
       "creator": "zai",

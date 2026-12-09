@@ -2,6 +2,49 @@
   "creator": "allenai",
   "models": [
     {
+      "id": "allenai/specter3-small",
+      "name": "SPECTER3 Small",
+      "license": "apache-2.0",
+      "capabilities": ["txt-in", "vec-out"],
+      "context": {
+        "type": "embedding",
+        "total": 32768,
+        "unit": "token",
+        "dimensions": 640,
+        "normalized": true
+      }
+    },
+    {
+      "id": "allenai/specter3-base",
+      "name": "SPECTER3 Base",
+      "extends": "allenai/specter3-small",
+      "overrides": {
+        "context": {"type": "embedding", "total": 32768, "unit": "token", "dimensions": 1024, "normalized": true}
+      }
+    },
+    {
+      "id": "allenai/specter3-large",
+      "name": "SPECTER3 Large",
+      "extends": "allenai/specter3-small",
+      "overrides": {
+        "context": {"type": "embedding", "total": 32768, "unit": "token", "dimensions": 2560, "normalized": true}
+      }
+    },
+    {
+      "id": "allenai/specter3-late",
+      "name": "SPECTER3 Late",
+      "license": "apache-2.0",
+      "capabilities": ["txt-in", "vec-out"],
+      "context": {
+        "type": "embedding",
+        "total": 8192,
+        "unit": "token",
+        "dimensions": 128,
+        "embeddingType": "late-interaction",
+        "normalized": true
+      }
+    },
+    {
       "id": "allenai/DR-Tulu2-4B",
       "name": "DR Tulu 2 4B",
       "license": "apache-2.0",

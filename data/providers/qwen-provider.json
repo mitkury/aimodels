@@ -9,6 +9,8 @@
       "creator": "qwen",
       "include": "all",
       "exclude": [
+        "qwen3.7-text-embedding",
+        "qwen-audio-3.1-understanding",
         "qwen-image-3.0-pro",
         "qwen-audio-3.1-asr-flash",
         "qwen-audio-3.1-asr-flash-filetrans",

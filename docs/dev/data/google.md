@@ -233,3 +233,19 @@ states that Google began routing `gemini-omni-1.1-flash` requests to
 availability and keep its historical record. OpenRouter's
 [endpoint list](https://openrouter.ai/api/v1/models/google/gemini-omni-1.1-flash/endpoints)
 still lists the old serving selector with an active endpoint.
+
+## December 9, 2026 audit
+
+The [Gemini API changelog](https://aistudio.google.com/docs/changelog#12-08-2026)
+dates paid-tier GA for `gemini-nano-banana-3` to December 8. The
+[Gemini API card](https://aistudio.google.com/docs/models/gemini-nano-banana-3.md)
+documents text, image, and video input, text and image output, configurable
+thinking, 131,072 input tokens, and 65,536 output tokens. It also documents
+transparent PNGs, layer decomposition, SVG output, and image output up to 8K.
+The [Google Cloud model card](https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3)
+confirms the same selector. [OpenRouter](https://openrouter.ai/api/v1/models/google/gemini-nano-banana-3/endpoints)
+and [Vercel](https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway)
+serve `google/gemini-nano-banana-3`. Nano Banana 2.1 remains available.
+
+The same changelog schedules `lyria-realtime-exp` to shut down on December 15.
+This selector has no existing catalog mapping to remove.
