@@ -131,3 +131,16 @@ uses `hy4:cloud` for CLI use.
 and its [endpoint list](https://openrouter.ai/api/v1/models/tencent/hy4-preview/endpoints)
 returns no active endpoints. Remove that route and keep the historical
 `hy4-preview` record. OpenRouter continues to list `tencent/hy4`.
+
+## December 10, 2026 audit
+
+Tencent's [WeMM-Embedding-Omni release](https://github.com/Tencent/WeMM-Embedding#news)
+lists five Apache-2.0 checkpoints. The December 9 weight uploads verify
+[`0.9B`](https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B/commit/d0ecc516e5b0dadc2e25a9adb172c09926d66895),
+[`3B`](https://huggingface.co/tencent/WeMM-Embedding-Omni-3B/commit/66c84be57c74d9664008ede936ba24bd60e98598),
+[`5B`](https://huggingface.co/tencent/WeMM-Embedding-Omni-5B/commit/3cc55aca7b2b4e67c5f1bac157ad91c5da180564),
+[`9B`](https://huggingface.co/tencent/WeMM-Embedding-Omni-9B/commit/b60b7e43daff2e91f710487a7d779e46b72926b0), and
+[`35B-A3B`](https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B/commit/8ddb421f8f5af397c677cd34c1a5478a288d5aa5).
+The cards document normalized embeddings from text, images, audio, and video,
+at full dimensions of 1,024, 2,048, 2,560, 4,096, and 2,048 respectively.
+No TokenHub selector or uniform token ceiling was verified.

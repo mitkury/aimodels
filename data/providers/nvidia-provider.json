@@ -9,6 +9,7 @@
       "creator": "nvidia",
       "include": "all",
       "exclude": [
+        "nvidia/Nemotron-Labs-Agent-Context-Aware-Rerank-4B",
         "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
         "nvidia/nemotron-3.5-rerank-1b",
         "nvidia/Nemotron-Labs-Image-30B-A3B",

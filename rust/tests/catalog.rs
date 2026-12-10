@@ -46,8 +46,8 @@ fn resolves_canonical_ids_for_each_provider() {
         ("claude-opus-5", "bedrock", "anthropic.claude-opus-5"),
         (
             "thinkingmachines/Inkling",
-            "together",
-            "thinkingmachines/inkling",
+            "thinkingmachines",
+            "thinkingmachines/Inkling",
         ),
     ];
     for (id, provider, expected) in cases {
@@ -68,6 +68,16 @@ fn resolves_canonical_ids_for_each_provider() {
             .id_for("openrouter"),
         None
     );
+    assert_eq!(
+        models()
+            .id("thinkingmachines/Inkling")
+            .unwrap()
+            .id_for("together"),
+        None
+    );
+    assert!(models()
+        .from_provider_id("together", "thinkingmachines/inkling")
+        .is_none());
 }
 
 #[test]

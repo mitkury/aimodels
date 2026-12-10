@@ -106,3 +106,9 @@ and its [model-list API](https://api.llmgateway.io/v1/models) identify
 `deepseek-v4.1-flash-1017-ultrafast` as a Fireworks-hosted serving tier for
 the existing DeepSeek V4.1 Flash 1017 model. Map it to the existing Fast
 record. The same API lists `deepseek-v4.1-flash-1017` as the standard route.
+
+## December 10, 2026 audit
+
+[Together's December 9 changelog](https://docs.together.ai/docs/changelog)
+retired serverless `deepseek-ai/DeepSeek-V4-Pro-0813`. Dedicated deployment
+remains available. Remove the serverless catalog route and retain the model.

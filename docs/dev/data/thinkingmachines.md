@@ -64,3 +64,9 @@ says it is available on Tinker for inference and customization.
 [Ollama](https://ollama.com/library/inkling-2-mini) uses `inkling-2-mini` for
 local inference. Ollama does not currently label the Mini listing as a cloud
 model, so it is not added to Ollama Cloud.
+
+## December 10, 2026 audit
+
+[Together's December 9 changelog](https://docs.together.ai/docs/changelog)
+retired serverless `thinkingmachines/Inkling`. Dedicated deployment remains
+available. Remove the serverless catalog route and retain the native model.

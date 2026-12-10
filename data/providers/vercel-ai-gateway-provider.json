@@ -5,6 +5,11 @@
   "apiDocsUrl": "https://vercel.com/docs/ai-gateway/sdks-and-apis/openai-chat-completions",
   "models": [
     {
+      "creator": "alibaba-cloud",
+      "include": ["happywan", "happywan-prime"],
+      "idPrefix": "alibaba/"
+    },
+    {
       "creator": "google",
       "include": ["gemini-nano-banana-3"],
       "idPrefix": "google/"
@@ -16,7 +21,7 @@
     },
     {
       "creator": "black-forest-labs",
-      "include": ["flux-3.1-image"],
+      "include": ["flux-3.1-image", "flux-3.1-video"],
       "idPrefix": "bfl/"
     },
     {

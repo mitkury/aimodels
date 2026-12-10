@@ -25,7 +25,6 @@
     {
       "creator": "deepseek",
       "include": [
-        "deepseek-ai/DeepSeek-V4-Pro-0813",
         "deepseek-ai/DeepSeek-V4.1-Flash-1017",
         "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast"
       ]
@@ -50,13 +49,7 @@
     },
     {
       "creator": "thinkingmachines",
-      "include": [
-        "thinkingmachines/Inkling-2-Small",
-        "thinkingmachines/Inkling"
-      ],
-      "idOverrides": {
-        "thinkingmachines/Inkling": "thinkingmachines/inkling"
-      }
+      "include": ["thinkingmachines/Inkling-2-Small"]
     }
   ]
 }

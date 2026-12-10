@@ -9,6 +9,11 @@
       "creator": "tencent",
       "include": "all",
       "exclude": [
+        "tencent/WeMM-Embedding-Omni-0.9B",
+        "tencent/WeMM-Embedding-Omni-3B",
+        "tencent/WeMM-Embedding-Omni-5B",
+        "tencent/WeMM-Embedding-Omni-9B",
+        "tencent/WeMM-Embedding-Omni-35B-A3B",
         "tencent/WeMM-Ecom-35B-A3B",
         "tencent/WeMM-Ecom-9B",
         "tencent/WeMM-Ecom-4B",

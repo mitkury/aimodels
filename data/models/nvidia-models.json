@@ -2,6 +2,13 @@
   "creator": "nvidia",
   "models": [
     {
+      "id": "nvidia/Nemotron-Labs-Agent-Context-Aware-Rerank-4B",
+      "name": "Nemotron Labs Agent Context-Aware Rerank 4B",
+      "license": "cc-by-nc-4.0",
+      "capabilities": ["txt-in"],
+      "context": {"type": "token", "total": 32768, "maxOutput": 0}
+    },
+    {
       "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
       "name": "NVIDIA Nemotron 3.5 Bolt E2B",
       "license": "openmdw-1.1",

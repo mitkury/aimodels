@@ -114,14 +114,13 @@ def test_provider_specific_model_ids():
     )
 
 
-def test_inkling_provider_specific_model_ids():
+def test_inkling_after_together_serverless_retirement():
     model = models.id("thinkingmachines/Inkling")
     assert model is not None
     assert model.creatorId == "thinkingmachines"
-    assert set(model.providerIds) >= {"thinkingmachines", "together"}
     assert model.id_for("thinkingmachines") == "thinkingmachines/Inkling"
-    assert model.id_for("together") == "thinkingmachines/inkling"
-    assert models.from_provider_id("together", "thinkingmachines/inkling") is model
+    assert model.id_for("together") is None
+    assert models.from_provider_id("together", "thinkingmachines/inkling") is None
 
 
 def test_recent_provider_specific_model_ids():

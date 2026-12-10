@@ -22,3 +22,10 @@ The same release log adds global scope in Singapore for `wan3.0-video` and
 `wan3.0-video-prime`, originally listed on August 6 and 20. The
 [Wan 3.0 API guide](https://help.aliyun.com/en/model-studio/wan3-video-generation-guide)
 documents multimodal input and video generation for both selectors.
+
+## December 10, 2026 audit
+
+The Vercel AI Gateway [model list](https://ai-gateway.vercel.sh/v1/models)
+and its [HappyWan](https://vercel.com/ai-gateway/models/alibaba/happywan)
+and [HappyWan Prime](https://vercel.com/ai-gateway/models/alibaba/happywan-prime)
+pages verify `alibaba/happywan` and `alibaba/happywan-prime`.

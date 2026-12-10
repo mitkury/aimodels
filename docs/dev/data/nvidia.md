@@ -80,3 +80,11 @@ of 64K input and 64K output. Use the card's limits for this checkpoint.
 The [2GB GGUF](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB)
 is an alternate packaging of the same model. No hosted NIM selector was
 verified.
+
+## December 10, 2026 audit
+
+The [December 9 release card](https://huggingface.co/nvidia/Nemotron-Labs-Agent-Context-Aware-Rerank-4B)
+and [weight commit](https://huggingface.co/nvidia/Nemotron-Labs-Agent-Context-Aware-Rerank-4B/commit/8794d924d847a23245da36041a7ff9fe5ad62249)
+establish the CC BY-NC 4.0 checkpoint `nvidia/Nemotron-Labs-Agent-Context-Aware-Rerank-4B`.
+It scores text query and document pairs with a 32,768-token context. The
+downloadable weights have no verified NVIDIA NIM selector.

@@ -2,5 +2,5 @@
   "id": "black-forest-labs",
   "name": "Black Forest Labs",
   "apiUrl": "https://api.bfl.ai/v1",
-  "apiDocsUrl": "https://docs.bfl.ml/api-reference/utility/generate-an-image-with-flux-3-1.md"
+  "apiDocsUrl": "https://docs.bfl.ml/quick_start/introduction"
 }

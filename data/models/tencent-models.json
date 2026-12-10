@@ -2,6 +2,45 @@
   "creator": "tencent",
   "models": [
     {
+      "id": "tencent/WeMM-Embedding-Omni-0.9B",
+      "name": "WeMM-Embedding-Omni 0.9B",
+      "license": "apache-2.0",
+      "capabilities": ["txt-in", "img-in", "audio-in", "video-in", "vec-out"],
+      "context": {"type": "embedding", "total": null, "dimensions": 1024, "embeddingType": "multimodal", "normalized": true}
+    },
+    {
+      "id": "tencent/WeMM-Embedding-Omni-3B",
+      "name": "WeMM-Embedding-Omni 3B",
+      "extends": "tencent/WeMM-Embedding-Omni-0.9B",
+      "overrides": {
+        "context": {"type": "embedding", "total": null, "dimensions": 2048, "embeddingType": "multimodal", "normalized": true}
+      }
+    },
+    {
+      "id": "tencent/WeMM-Embedding-Omni-5B",
+      "name": "WeMM-Embedding-Omni 5B",
+      "extends": "tencent/WeMM-Embedding-Omni-0.9B",
+      "overrides": {
+        "context": {"type": "embedding", "total": null, "dimensions": 2560, "embeddingType": "multimodal", "normalized": true}
+      }
+    },
+    {
+      "id": "tencent/WeMM-Embedding-Omni-9B",
+      "name": "WeMM-Embedding-Omni 9B",
+      "extends": "tencent/WeMM-Embedding-Omni-0.9B",
+      "overrides": {
+        "context": {"type": "embedding", "total": null, "dimensions": 4096, "embeddingType": "multimodal", "normalized": true}
+      }
+    },
+    {
+      "id": "tencent/WeMM-Embedding-Omni-35B-A3B",
+      "name": "WeMM-Embedding-Omni 35B A3B",
+      "extends": "tencent/WeMM-Embedding-Omni-0.9B",
+      "overrides": {
+        "context": {"type": "embedding", "total": null, "dimensions": 2048, "embeddingType": "multimodal", "normalized": true}
+      }
+    },
+    {
       "id": "hy-mt3-pro",
       "name": "Hy-MT3 Pro",
       "aliases": [
