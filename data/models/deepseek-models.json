@@ -18,6 +18,15 @@
       }
     },
     {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-spot",
+      "extends": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "overrides": {
+        "name": "DeepSeek V4.1 Flash 1017 Spot",
+        "capabilities": ["chat", "txt-in", "txt-out", "json-out", "fn-out", "reason"],
+        "context": {"type": "token", "total": 1000000, "maxOutput": null}
+      }
+    },
+    {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "extends": "deepseek-flash",
       "overrides": {

@@ -11,7 +11,7 @@
     },
     {
       "creator": "google",
-      "include": ["gemini-nano-banana-3"],
+      "include": ["gemini-nano-banana-3", "gemini-transcribe-1", "gemini-transcribe-live-1"],
       "idPrefix": "google/"
     },
     {

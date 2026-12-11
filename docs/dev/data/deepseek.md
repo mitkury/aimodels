@@ -112,3 +112,13 @@ record. The same API lists `deepseek-v4.1-flash-1017` as the standard route.
 [Together's December 9 changelog](https://docs.together.ai/docs/changelog)
 retired serverless `deepseek-ai/DeepSeek-V4-Pro-0813`. Dedicated deployment
 remains available. Remove the serverless catalog route and retain the model.
+
+## December 11, 2026 audit
+
+[Together's December 10 changelog](https://docs.together.ai/docs/changelog)
+lists `deepseek-ai/DeepSeek-V4.1-Flash-1017-spot` as a distinct serverless
+selector for the 1017 checkpoint in NVFP4. Together documents a 1,000,000-token
+context, function calling, structured outputs, and per-million-token rates of
+$0.20 input, $0.80 output, and $0.004 cached input. The
+[serverless catalog](https://docs.together.ai/docs/serverless/models)
+lists this route under chat models.

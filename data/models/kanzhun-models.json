@@ -1,0 +1,13 @@
+{
+  "creator": "kanzhun",
+  "models": [
+    {
+      "id": "Nanbeige/Nanbeige4.3-3B",
+      "name": "Nanbeige4.3-3B",
+      "license": "apache-2.0",
+      "capabilities": ["chat", "txt-in", "txt-out", "reason", "fn-out"],
+      "context": {"type": "token", "total": 524288, "maxOutput": null},
+      "languages": ["en", "zh"]
+    }
+  ]
+}

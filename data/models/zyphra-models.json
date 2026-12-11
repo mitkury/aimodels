@@ -1,0 +1,13 @@
+{
+  "creator": "zyphra",
+  "models": [
+    {
+      "id": "Zyphra/ZAYA1.5-8B-Diffusion",
+      "name": "ZAYA1.5 8B Diffusion",
+      "license": "apache-2.0",
+      "capabilities": ["chat", "txt-in", "txt-out", "reason", "fn-out"],
+      "context": {"type": "token", "total": 131072, "maxOutput": null},
+      "languages": ["en"]
+    }
+  ]
+}

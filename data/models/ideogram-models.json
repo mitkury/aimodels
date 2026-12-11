@@ -1,0 +1,12 @@
+{
+  "creator": "ideogram",
+  "models": [
+    {
+      "id": "ideogram-ai/Ideogram-4.6-dev",
+      "name": "Ideogram 4.6 Dev",
+      "license": "ideogram-4-6-non-commercial",
+      "capabilities": ["txt-in", "img-in", "img-out"],
+      "context": {"maxOutput": 1, "sizes": ["1k", "2k", "4k"]}
+    }
+  ]
+}

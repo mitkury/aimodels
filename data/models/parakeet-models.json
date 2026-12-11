@@ -1,0 +1,13 @@
+{
+  "creator": "parakeet",
+  "models": [
+    {
+      "id": "Parakeet-Inc/kanaria",
+      "name": "Kanaria v1.0",
+      "license": "apache-2.0",
+      "capabilities": ["audio-in", "txt-out"],
+      "context": {"type": "audio-in", "total": null, "maxOutput": null},
+      "languages": ["ja"]
+    }
+  ]
+}

@@ -22,3 +22,13 @@ The [configuration](https://huggingface.co/sensenova/SenseNova-RoboRSI-27B/blob/
 sets 262,144 text positions. The November 27 model-card update links the
 [official GGUF builds](https://huggingface.co/sensenova/SenseNova-RoboRSI-27B-GGUF)
 of the same checkpoint.
+
+## December 11, 2026 audit
+
+The [SenseNova Realita card](https://huggingface.co/sensenova/SenseNova-Realita-V1.0),
+[upstream weight commit](https://huggingface.co/sensenova/SenseNova-Realita-V1.0/commit/b8641ebd2e991523b5a7c7f809a766ee0ba6541d),
+and December 10 [inference code release](https://github.com/OpenSenseNova/SenseNova-Realita)
+verify the downloadable `sensenova/SenseNova-Realita-V1.0` checkpoint for
+streaming audio-video generation from a character image and text or audio.
+The card documents 544p and 768p inference and distinguishes the Apache 2.0
+runtime from the MiniMax H3 Community License Agreement governing the weights.

@@ -249,3 +249,18 @@ serve `google/gemini-nano-banana-3`. Nano Banana 2.1 remains available.
 
 The same changelog schedules `lyria-realtime-exp` to shut down on December 15.
 This selector has no existing catalog mapping to remove.
+
+## December 11, 2026 audit
+
+The [December 10 Gemini API release notes](https://aistudio.google.com/docs/changelog#12-10-2026)
+establish `gemini-transcribe-1` for Interactions and GenerateContent and
+`gemini-transcribe-live-1` for Gemini Live. The
+[batch model card](https://aistudio.google.com/docs/models/gemini-transcribe-1.md)
+documents eight hours per recording, a 15-minute limit with diarization, and
+1,048,576 input and 262,144 output tokens. The
+[streaming model card](https://aistudio.google.com/docs/models/gemini-transcribe-live-1.md)
+documents 10 minutes per session and 32,768 input and 8,192 output tokens.
+Both return text transcripts. The [Google Cloud model card](https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1)
+lists the same selectors. Vercel serves
+[`google/gemini-transcribe-1`](https://vercel.com/ai-gateway/models/google/gemini-transcribe-1)
+and [`google/gemini-transcribe-live-1`](https://vercel.com/ai-gateway/models/google/gemini-transcribe-live-1).

@@ -9,7 +9,9 @@
       "creator": "google",
       "include": [
         "gemini-4-neon-cyber-permissive",
-        "gemini-nano-banana-3"
+        "gemini-nano-banana-3",
+        "gemini-transcribe-1",
+        "gemini-transcribe-live-1"
       ]
     },
     {

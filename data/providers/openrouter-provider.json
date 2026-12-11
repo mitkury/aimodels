@@ -54,7 +54,6 @@
         "gpt-5.1",
         "gpt-5.2",
         "gpt-5.2-pro",
-        "gpt-5-pro",
         "gpt-5.4",
         "gpt-5.4-pro",
         "gpt-5.4-mini",
@@ -249,15 +248,13 @@
       "creator": "liquid",
       "include": [
         "d1.3-ultra",
-        "d1.2-ultra",
         "d1.2",
         "lfm3-1.7b"
       ],
       "idOverrides": {
         "lfm3-1.7b": "liquid/lfm-3-1.7b",
         "d1.3-ultra": "liquid/d1.3-ultra",
-        "d1.2": "liquid/d1.2",
-        "d1.2-ultra": "liquid/d1.2-ultra"
+        "d1.2": "liquid/d1.2"
       }
     },
     {

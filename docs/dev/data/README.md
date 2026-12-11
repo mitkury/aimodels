@@ -24,8 +24,10 @@ metadata. Read the page that matches the model file being changed:
 - [Google](./google.md)
 - [HeyGen](./heygen.md)
 - [IBM](./ibm.md)
+- [Ideogram](./ideogram.md)
 - [ILLUIN Technology](./illuin.md)
 - [JetBrains](./jetbrains.md)
+- [Kanzhun (Nanbeige LLM Lab)](./kanzhun.md)
 - [Kimi](./kimi.md)
 - [KittenML](./kittenml.md)
 - [KRAFTON](./krafton.md)
@@ -39,6 +41,8 @@ metadata. Read the page that matches the model file being changed:
 - [NVIDIA](./nvidia.md)
 - [OpenAI](./openai.md)
 - [OpenBMB](./openbmb.md)
+- [Parakeet Inc.](./parakeet.md)
+- [PatientDesk AI (Spero)](./patientdesk.md)
 - [Perplexity](./perplexity.md)
 - [PrismML](./prismml.md)
 - [Qwen](./qwen.md)
@@ -62,6 +66,7 @@ metadata. Read the page that matches the model file being changed:
 - [Xiaomi](./xiaomi.md)
 - [xAI](./xai.md)
 - [Z.ai](./zai.md)
+- [Zyphra](./zyphra.md)
 
 Creator documentation establishes model identity and intrinsic capabilities. It
 does not establish availability or an ID on a third-party provider. Verify those

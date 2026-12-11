@@ -3,7 +3,14 @@
   "name": "Together AI",
   "apiUrl": "https://api.together.xyz/v1",
   "apiDocsUrl": "https://docs.together.ai/docs/inference/chat/overview",
-  "pricing": {},
+  "pricing": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017-spot": {
+      "type": "token",
+      "input": 0.2,
+      "output": 0.8,
+      "input_cached": 0.004
+    }
+  },
   "models": [
     {
       "creator": "kimi",
@@ -26,7 +33,8 @@
       "creator": "deepseek",
       "include": [
         "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast"
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-spot"
       ]
     },
     {

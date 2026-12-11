@@ -1,4 +1,34 @@
 {
+  "patientdesk": {
+    "name": "PatientDesk AI (Spero)",
+    "websiteUrl": "https://spero.audio",
+    "country": "USA",
+    "founded": 2025
+  },
+  "parakeet": {
+    "name": "Parakeet Inc.",
+    "websiteUrl": "https://parakeet-inc.com",
+    "country": "JPN",
+    "founded": 2022
+  },
+  "kanzhun": {
+    "name": "Kanzhun (Nanbeige LLM Lab)",
+    "websiteUrl": "https://ir.zhipin.com/",
+    "country": "CHN",
+    "founded": 2014
+  },
+  "ideogram": {
+    "name": "Ideogram",
+    "websiteUrl": "https://ideogram.ai",
+    "country": "CAN",
+    "founded": 2023
+  },
+  "zyphra": {
+    "name": "Zyphra",
+    "websiteUrl": "https://zyphra.com",
+    "country": "USA",
+    "founded": 2021
+  },
   "0g": {
     "name": "0G Foundation",
     "websiteUrl": "https://0g.ai",

@@ -1,0 +1,12 @@
+{
+  "id": "spero",
+  "name": "Spero",
+  "apiUrl": "https://api.spero.audio/v1",
+  "apiDocsUrl": "https://spero.audio/docs",
+  "models": [
+    {
+      "creator": "patientdesk",
+      "include": ["odesa-1-pro", "odesa-1-fast", "odesa-1-mini"]
+    }
+  ]
+}

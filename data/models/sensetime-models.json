@@ -2,6 +2,13 @@
   "creator": "sensetime",
   "models": [
     {
+      "id": "sensenova/SenseNova-Realita-V1.0",
+      "name": "SenseNova Realita V1.0",
+      "license": "minimax-h3-community-license-agreement",
+      "capabilities": ["txt-in", "img-in", "audio-in", "video-out", "audio-out"],
+      "context": {"maxOutput": 1, "sizes": ["544p", "768p"]}
+    },
+    {
       "id": "sensenova/SenseNova-RoboRSI-27B",
       "name": "SenseNova RoboRSI 27B",
       "license": "apache-2.0",

@@ -206,3 +206,12 @@ include every previously configured OpenRouter route.
 [Tinsel Alpha](https://openrouter.ai/stealth/tinsel-alpha) is a callable
 experimental selector from an undisclosed creator. Leave it uncataloged
 until its creator identity can be verified.
+
+## December 11, 2026 reconciliation
+
+The model pages for [GPT-5 Pro](https://openrouter.ai/openai/gpt-5-pro)
+and [d1.2-ultra](https://openrouter.ai/liquid/d1.2-ultra) date their last
+provider availability to December 11. Both are absent from the
+[all-modality list](https://openrouter.ai/api/v1/models?output_modalities=all)
+and have empty endpoint lists. Remove the OpenRouter mappings and retain the
+model records.

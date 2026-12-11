@@ -1,0 +1,26 @@
+{
+  "creator": "patientdesk",
+  "models": [
+    {
+      "id": "odesa-1-pro",
+      "name": "Odesa-1 Pro",
+      "license": "cc-by-nc-4.0",
+      "capabilities": ["audio-in", "txt-out"],
+      "context": {"type": "audio-in", "total": 3600, "maxOutput": null}
+    },
+    {
+      "id": "odesa-1-fast",
+      "name": "Odesa-1 Fast",
+      "license": "apache-2.0",
+      "capabilities": ["audio-in", "txt-out"],
+      "context": {"type": "audio-in", "total": 3600, "maxOutput": null}
+    },
+    {
+      "id": "odesa-1-mini",
+      "name": "Odesa-1 Mini",
+      "license": "apache-2.0",
+      "capabilities": ["audio-in", "txt-out"],
+      "context": {"type": "audio-in", "total": 3600, "maxOutput": null}
+    }
+  ]
+}

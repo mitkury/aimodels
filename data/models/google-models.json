@@ -2,6 +2,22 @@
   "creator": "google",
   "models": [
     {
+      "id": "gemini-transcribe-1",
+      "name": "Gemini Transcribe 1",
+      "license": "proprietary",
+      "capabilities": ["audio-in", "txt-out"],
+      "context": {"type": "audio-in", "total": 28800, "maxOutput": null},
+      "releasedAt": "2026-12-10"
+    },
+    {
+      "id": "gemini-transcribe-live-1",
+      "name": "Gemini Transcribe Live 1",
+      "license": "proprietary",
+      "capabilities": ["audio-in", "txt-out"],
+      "context": {"type": "audio-in", "total": 600, "maxOutput": null},
+      "releasedAt": "2026-12-10"
+    },
+    {
       "id": "gemini-nano-banana-3",
       "name": "Gemini Nano Banana 3",
       "extends": "gemini-nano-banana-2.1",
