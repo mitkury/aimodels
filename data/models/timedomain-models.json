@@ -1,0 +1,12 @@
+{
+  "creator": "timedomain",
+  "models": [
+    {
+      "id": "ACE-Music/ACE-Music-V1-Flash",
+      "name": "ACE Music V1 Flash",
+      "license": "ace-music-v1-flash-community-license",
+      "capabilities": ["txt-in", "audio-in", "audio-out"],
+      "context": {"type": "audio-out", "total": null, "maxOutput": 600}
+    }
+  ]
+}

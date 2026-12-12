@@ -2,6 +2,54 @@
   "creator": "openai",
   "models": [
     {
+      "id": "gpt-6.3-astra",
+      "extends": "gpt-6.2-astra",
+      "overrides": {
+        "name": "GPT-6.3 Astra",
+        "capabilities": ["chat", "txt-in", "txt-out", "img-in", "audio-in", "json-out", "fn-out", "reason"]
+      },
+      "releasedAt": "2026-12-11"
+    },
+    {
+      "id": "gpt-6.3-astra:batch",
+      "extends": "gpt-6.3-astra",
+      "overrides": {
+        "name": "GPT-6.3 Astra Batch"
+      }
+    },
+    {
+      "id": "gpt-6.3-astra-fast",
+      "extends": "gpt-6.3-astra",
+      "overrides": {
+        "name": "GPT-6.3 Astra Fast",
+        "capabilities": ["chat", "txt-in", "txt-out", "img-in", "json-out", "fn-out", "reason"]
+      }
+    },
+    {
+      "id": "gpt-6.3-astra-healthcare",
+      "extends": "gpt-6.3-astra",
+      "overrides": {
+        "name": "GPT-6.3 Astra Healthcare"
+      },
+      "releasedAt": "2026-12-11"
+    },
+    {
+      "id": "gpt-6.1-terra-healthcare",
+      "extends": "gpt-6.1-terra",
+      "overrides": {
+        "name": "GPT-6.1 Terra Healthcare"
+      },
+      "releasedAt": "2026-12-11"
+    },
+    {
+      "id": "gpt-6-luna-healthcare",
+      "extends": "gpt-6-luna",
+      "overrides": {
+        "name": "GPT-6 Luna Healthcare"
+      },
+      "releasedAt": "2026-12-11"
+    },
+    {
       "id": "gpt-6.2-astra-healthcare",
       "extends": "gpt-6.2-astra",
       "overrides": {

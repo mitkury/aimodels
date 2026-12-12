@@ -13,9 +13,9 @@ The catalog is also the source of truth for [aimodels.dev](https://aimodels.dev)
 Canonical model identity is independent from the provider that serves it:
 
 ```text
-canonical model: gpt-6.2-sol
-OpenAI API:      gpt-6.2-sol
-OpenRouter API:  openai/gpt-6.2-sol
+canonical model: gpt-6.3-astra
+OpenAI API:      gpt-6.3-astra
+OpenRouter API:  openai/gpt-6.3-astra
 ```
 
 Model files describe what a model is. Provider files describe where it is available and translate the canonical ID when an API expects a prefix, dated snapshot, or other provider-specific form.
@@ -23,28 +23,28 @@ Model files describe what a model is. Provider files describe where it is availa
 ```ts
 import { models } from 'aimodels';
 
-const model = models.id('gpt-6.2-sol');
-model?.idFor('openrouter'); // openai/gpt-6.2-sol
+const model = models.id('gpt-6.3-astra');
+model?.idFor('openrouter'); // openai/gpt-6.3-astra
 
-models.fromProviderId('openrouter', 'openai/gpt-6.2-sol'); // canonical Model
+models.fromProviderId('openrouter', 'openai/gpt-6.3-astra'); // canonical Model
 ```
 
 ```python
 from aimodels import models
 
-model = models.id("gpt-6.2-sol")
-model.id_for("openrouter")  # openai/gpt-6.2-sol
+model = models.id("gpt-6.3-astra")
+model.id_for("openrouter")  # openai/gpt-6.3-astra
 
-models.from_provider_id("openrouter", "openai/gpt-6.2-sol")
+models.from_provider_id("openrouter", "openai/gpt-6.3-astra")
 ```
 
 ```rust
 use aimodels::models;
 
-let model = models().id("gpt-6.2-sol").unwrap();
-model.id_for("openrouter"); // Some("openai/gpt-6.2-sol")
+let model = models().id("gpt-6.3-astra").unwrap();
+model.id_for("openrouter"); // Some("openai/gpt-6.3-astra")
 
-models().from_provider_id("openrouter", "openai/gpt-6.2-sol"); // canonical Model
+models().from_provider_id("openrouter", "openai/gpt-6.3-astra"); // canonical Model
 ```
 
 ## Repository structure

@@ -1,0 +1,13 @@
+{
+  "creator": "cloudflare",
+  "models": [
+    {
+      "id": "@cf/cloudflare/clef-2",
+      "name": "Clef 2",
+      "license": "apache-2.0",
+      "capabilities": ["txt-in", "img-in"],
+      "context": {"type": "token", "total": 65536, "maxOutput": 0},
+      "releasedAt": "2026-12-11"
+    }
+  ]
+}

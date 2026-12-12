@@ -9,6 +9,8 @@
       "creator": "openai",
       "include": "all",
       "exclude": [
+        "gpt-6.3-astra:batch",
+        "gpt-6.3-astra-fast",
         "gpt-oss-120b",
         "gpt-oss-20b",
         "o4-mini",

@@ -1,0 +1,13 @@
+{
+  "creator": "kakao",
+  "models": [
+    {
+      "id": "kakaocorp/kanana-2-o-1.3b",
+      "name": "Kanana 2 O 1.3B",
+      "license": "kanana-open-license",
+      "capabilities": ["chat", "txt-in", "img-in", "audio-in", "txt-out", "fn-out"],
+      "context": {"type": "token", "total": 32768, "maxOutput": null},
+      "languages": ["ko", "en"]
+    }
+  ]
+}

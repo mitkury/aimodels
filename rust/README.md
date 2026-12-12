@@ -21,7 +21,7 @@ cargo add aimodels
 use aimodels::{models, Capability};
 
 // Find a model by canonical ID or alias
-let model = models().id("gpt-6.2-sol").unwrap();
+let model = models().id("gpt-6.3-astra").unwrap();
 println!("{}", model.name());
 println!("{:?}", model.provider_ids().collect::<Vec<_>>());
 
@@ -30,8 +30,8 @@ let context = model.context().unwrap();
 println!("{:?} context, {:?} output", context.total, context.max_output);
 
 // Resolve canonical IDs at the provider boundary
-assert_eq!(model.id_for("openrouter"), Some("openai/gpt-6.2-sol"));
-let canonical = models().from_provider_id("openrouter", "openai/gpt-6.2-sol");
+assert_eq!(model.id_for("openrouter"), Some("openai/gpt-6.3-astra"));
+let canonical = models().from_provider_id("openrouter", "openai/gpt-6.3-astra");
 
 // Filter by capability, creator, provider, and context size; filters chain
 let vision = models().can(&[Capability::Chat, Capability::ImgIn]);

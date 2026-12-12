@@ -33,7 +33,7 @@
     },
     {
       "creator": "openai",
-      "include": ["gpt-6.2-astra", "gpt-6.2-sol"],
+      "include": ["gpt-6.3-astra", "gpt-6.2-astra", "gpt-6.2-sol"],
       "idPrefix": "us.openai."
     },
     {

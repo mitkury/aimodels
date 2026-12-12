@@ -4,6 +4,10 @@
   "apiDocsUrl": "https://developers.cloudflare.com/workers-ai/configuration/open-ai-compatibility/",
   "models": [
     {
+      "creator": "cloudflare",
+      "include": ["@cf/cloudflare/clef-2"]
+    },
+    {
       "creator": "meta",
       "include": ["muse-ember-1.1"],
       "idPrefix": "meta/"

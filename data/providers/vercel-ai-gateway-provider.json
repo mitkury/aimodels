@@ -5,6 +5,11 @@
   "apiDocsUrl": "https://vercel.com/docs/ai-gateway/sdks-and-apis/openai-chat-completions",
   "models": [
     {
+      "creator": "openai",
+      "include": ["gpt-6.3-astra", "gpt-6.3-astra-fast"],
+      "idPrefix": "openai/"
+    },
+    {
       "creator": "alibaba-cloud",
       "include": ["happywan", "happywan-prime"],
       "idPrefix": "alibaba/"

@@ -6,6 +6,13 @@
   "pricing": {},
   "models": [
     {
+      "creator": "cloudflare",
+      "include": ["@cf/cloudflare/clef-2"],
+      "idOverrides": {
+        "@cf/cloudflare/clef-2": "cloudflare/clef-2"
+      }
+    },
+    {
       "creator": "alibaba-cloud",
       "include": ["happywan", "happywan-prime"],
       "idPrefix": "alibaba/"
@@ -35,6 +42,8 @@
     {
       "creator": "openai",
       "include": [
+        "gpt-6.3-astra",
+        "gpt-6.3-astra:batch",
         "gpt-6.2-astra",
         "gpt-6.2-sol",
         "gpt-image-2.6-sunburst",

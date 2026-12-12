@@ -153,3 +153,29 @@ confirm the December 1 shutdown of `gpt-image-1-mini` and
 `gpt-image-1.5`, including the latter's dated snapshot. The table also
 retires the unlisted `chatgpt-image-latest`. The replacements are
 `gpt-image-2.6-sunburst` and `gpt-image-2.6-flare`.
+
+## December 12, 2026 audit
+
+The [December 11 API changelog](https://developers.openai.com/api/docs/changelog)
+and [model card](https://developers.openai.com/api/docs/models/gpt-6.3-astra)
+establish `gpt-6.3-astra` in Responses and Chat Completions. It has a
+1,050,000-token context, with at most 922,000 input tokens and 128,000 output
+tokens. It accepts image and text, and Responses accepts native audio input.
+The [video guide](https://developers.openai.com/api/docs/guides/tools-video-understanding)
+documents video inspection through the Responses tool `video_read`.
+
+[OpenRouter](https://openrouter.ai/api/v1/models/openai/gpt-6.3-astra/endpoints)
+serves `openai/gpt-6.3-astra` and its
+[batch endpoint](https://openrouter.ai/api/v1/models/openai/gpt-6.3-astra%3Abatch/endpoints)
+uses `openai/gpt-6.3-astra:batch`. [Vercel](https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway)
+serves `openai/gpt-6.3-astra` and `openai/gpt-6.3-astra-fast`.
+The native OpenAI Batch and Fast options use the original model ID.
+[Google Cloud](https://docs.cloud.google.com/gemini/platform/models/partner-models/openai/gpt-6-3-astra)
+serves `gpt-6.3-astra` via Responses. [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-3-astra.html)
+documents `us.openai.gpt-6.3-astra` for the catalog's US runtime endpoint and
+`global.openai.gpt-6.3-astra` for global cross-region runtime invocation.
+Google Cloud and Bedrock document text and image input.
+
+The same OpenAI changelog documents restricted Responses API access for
+`gpt-6.3-astra-healthcare`, `gpt-6.1-terra-healthcare`, and
+`gpt-6-luna-healthcare`.

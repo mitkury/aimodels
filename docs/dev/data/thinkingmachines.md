@@ -70,3 +70,19 @@ model, so it is not added to Ollama Cloud.
 [Together's December 9 changelog](https://docs.together.ai/docs/changelog)
 retired serverless `thinkingmachines/Inkling`. Dedicated deployment remains
 available. Remove the serverless catalog route and retain the native model.
+
+## December 12, 2026 audit
+
+The [December 11 model card](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base)
+and [weight commit](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base/commit/b733a3f3232b24bf3f8015d80ca16705d972d40a)
+establish the Apache 2.0 `thinkingmachines/Inkling-2-Mini-Base` checkpoint.
+It accepts text and images, produces raw text completions, and has a
+524,288-token sampling context. The [Tinker catalog](https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/)
+documents the base selector for 64K training and
+`thinkingmachines/Inkling-2-Mini-Base:peft:262144` for 256K training.
+Both selectors support 512K sampling.
+
+[Cerebras' provider card](https://inference-docs.cerebras.ai/models/inkling-2-small)
+documents `inkling-2-small` as a limited preview through Shared and Dedicated
+Inference. The [launch note](https://www.cerebras.ai/blog/inkling-2) lists
+January 13 as the preview end date.

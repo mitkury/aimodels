@@ -1,4 +1,22 @@
 {
+  "cloudflare": {
+    "name": "Cloudflare",
+    "websiteUrl": "https://www.cloudflare.com",
+    "country": "USA",
+    "founded": 2009
+  },
+  "kakao": {
+    "name": "Kakao",
+    "websiteUrl": "https://www.kakaocorp.com",
+    "country": "KOR",
+    "founded": 1995
+  },
+  "timedomain": {
+    "name": "TimeDomain (ACE Music)",
+    "websiteUrl": "https://acemusic.ai",
+    "country": "USA",
+    "founded": 2024
+  },
   "patientdesk": {
     "name": "PatientDesk AI (Spero)",
     "websiteUrl": "https://spero.audio",

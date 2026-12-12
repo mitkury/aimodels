@@ -1,0 +1,15 @@
+{
+  "id": "cerebras",
+  "name": "Cerebras",
+  "apiUrl": "https://api.cerebras.ai/v1",
+  "apiDocsUrl": "https://inference-docs.cerebras.ai/models/overview",
+  "models": [
+    {
+      "creator": "thinkingmachines",
+      "include": ["thinkingmachines/Inkling-2-Small"],
+      "idOverrides": {
+        "thinkingmachines/Inkling-2-Small": "inkling-2-small"
+      }
+    }
+  ]
+}

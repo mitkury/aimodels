@@ -6,6 +6,10 @@
   "pricing": {},
   "models": [
     {
+      "creator": "openai",
+      "include": ["gpt-6.3-astra"]
+    },
+    {
       "creator": "google",
       "include": [
         "gemini-4-neon-cyber-permissive",

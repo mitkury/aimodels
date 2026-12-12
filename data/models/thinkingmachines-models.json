@@ -2,6 +2,22 @@
   "creator": "thinkingmachines",
   "models": [
     {
+      "id": "thinkingmachines/Inkling-2-Mini-Base",
+      "name": "Inkling 2 Mini Base",
+      "license": "apache-2.0",
+      "capabilities": ["txt-in", "img-in", "txt-out"],
+      "context": {"type": "token", "total": 524288, "maxOutput": null},
+      "releasedAt": "2026-12-11"
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini-Base:peft:262144",
+      "extends": "thinkingmachines/Inkling-2-Mini-Base",
+      "overrides": {
+        "name": "Inkling 2 Mini Base (256K training)"
+      },
+      "releasedAt": "2026-12-11"
+    },
+    {
       "id": "thinkingmachines/Inkling-2-Mini",
       "name": "Inkling 2 Mini",
       "license": "apache-2.0",
