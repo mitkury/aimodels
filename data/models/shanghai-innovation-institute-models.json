@@ -1,0 +1,12 @@
+{
+  "creator": "shanghai-innovation-institute",
+  "models": [
+    {
+      "id": "OpenMOSS-Team/ETA0-27B",
+      "name": "ETA0 27B",
+      "license": "apache-2.0",
+      "capabilities": ["txt-in", "img-in", "txt-out", "reason", "fn-out"],
+      "context": {"type": "token", "total": 262144, "maxOutput": null}
+    }
+  ]
+}

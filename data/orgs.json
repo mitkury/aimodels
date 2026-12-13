@@ -1,4 +1,16 @@
 {
+  "shanghai-innovation-institute": {
+    "name": "Shanghai Innovation Institute (OpenMOSS)",
+    "websiteUrl": "https://openmoss.ai",
+    "country": "CHN",
+    "founded": 2024
+  },
+  "tubitak": {
+    "name": "TÜBİTAK BİLGEM",
+    "websiteUrl": "https://bilge.gov.tr",
+    "country": "TUR",
+    "founded": 1963
+  },
   "cloudflare": {
     "name": "Cloudflare",
     "websiteUrl": "https://www.cloudflare.com",

@@ -2,6 +2,27 @@
   "creator": "aleph-alpha",
   "models": [
     {
+      "id": "Aleph-Alpha/Bienenelfe-Mini-Base",
+      "name": "Bienenelfe Mini Base",
+      "license": "apache-2.0",
+      "capabilities": ["txt-in", "txt-out"],
+      "context": {"type": "token", "total": 262144, "maxOutput": null},
+      "languages": ["de", "en"]
+    },
+    {
+      "id": "Aleph-Alpha/Bienenelfe-Mini",
+      "name": "Bienenelfe Mini",
+      "extends": "Aleph-Alpha/Bienenelfe-Mini-Base",
+      "overrides": {
+        "capabilities": ["chat", "txt-in", "txt-out", "reason", "fn-out"]
+      }
+    },
+    {
+      "id": "Aleph-Alpha/Bienenelfe-Mini-SFT",
+      "name": "Bienenelfe Mini SFT",
+      "extends": "Aleph-Alpha/Bienenelfe-Mini"
+    },
+    {
       "id": "Aleph-Alpha/Kolibri-1.1",
       "name": "Kolibri 1.1",
       "license": "apache-2.0",

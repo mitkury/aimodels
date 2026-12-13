@@ -1,0 +1,29 @@
+{
+  "creator": "tubitak",
+  "models": [
+    {
+      "id": "BILGEM-AI/Bilge-9B-base",
+      "name": "Bilge 9B Base",
+      "license": "bilge-community-1.0",
+      "capabilities": ["txt-in", "txt-out"],
+      "context": {"type": "token", "total": null, "maxOutput": null},
+      "languages": ["tr", "en"]
+    },
+    {
+      "id": "BILGEM-AI/Bilge-gemma3-27b-translate",
+      "name": "Bilge Gemma 3 27B Translate",
+      "license": "gemma",
+      "capabilities": ["txt-in", "txt-out"],
+      "context": {"type": "token", "total": null, "maxOutput": null},
+      "languages": ["tr", "en"]
+    },
+    {
+      "id": "BILGEM-AI/Bilge-embedding-1B",
+      "name": "Bilge Embedding 1B",
+      "license": "bilge-community-1.0",
+      "capabilities": ["txt-in", "vec-out"],
+      "context": {"type": "embedding", "total": null, "dimensions": 2048, "embeddingType": "text", "normalized": true},
+      "languages": ["tr"]
+    }
+  ]
+}
