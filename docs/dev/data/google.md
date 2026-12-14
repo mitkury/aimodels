@@ -168,6 +168,15 @@ limit of 65,536 tokens. Long decode can extend the output beyond that default.
 The [OpenRouter model list](https://openrouter.ai/api/v1/models) confirms
 `google/gemini-4-neon`.
 
+The December 14 audit verified the separate
+[OpenRouter batch selector](https://openrouter.ai/google/gemini-4-neon:batch)
+`google/gemini-4-neon:batch` in the model list and its
+[endpoint API](https://openrouter.ai/api/v1/models/google/gemini-4-neon:batch/endpoints).
+This serves the same model via OpenRouter's Batches API, with a
+943,718-token output limit on the listed endpoint. The
+[Gemini API model page](https://aistudio.google.com/docs/models/gemini-4-neon)
+uses `gemini-4-neon` for native batch requests.
+
 [Genie 4](https://deepmind.google/models/model-cards/genie-4/) takes text,
 reference images, and interactive controls. The paid Gemini API streams the
 generated world as 720p video at up to 24 frames per second with synchronized

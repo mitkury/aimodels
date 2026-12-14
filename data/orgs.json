@@ -305,6 +305,12 @@
     "country": "USA",
     "founded": 2025
   },
+  "elevenlabs": {
+    "name": "ElevenLabs",
+    "websiteUrl": "https://elevenlabs.io",
+    "country": "USA",
+    "founded": 2022
+  },
   "recursive": {
     "name": "Recursive Superintelligence",
     "websiteUrl": "https://recursive.com",

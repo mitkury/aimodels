@@ -21,6 +21,7 @@ metadata. Read the page that matches the model file being changed:
 - [Cohere](./cohere.md)
 - [Decagon](./decagon.md)
 - [DeepSeek](./deepseek.md)
+- [ElevenLabs](./elevenlabs.md)
 - [Fish Audio](./fish-audio.md)
 - [Google](./google.md)
 - [HeyGen](./heygen.md)

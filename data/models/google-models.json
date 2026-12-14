@@ -82,6 +82,13 @@
       "releasedAt": "2026-11-18"
     },
     {
+      "id": "gemini-4-neon:batch",
+      "extends": "gemini-4-neon",
+      "overrides": {
+        "name": "Gemini 4 Neon Batch"
+      }
+    },
+    {
       "id": "gemini-4-neon-cyber-permissive",
       "extends": "gemini-4-neon",
       "overrides": {

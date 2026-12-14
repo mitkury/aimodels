@@ -1,0 +1,17 @@
+{
+  "creator": "elevenlabs",
+  "models": [
+    {
+      "id": "eleven_voice_changer_v2",
+      "name": "ElevenLabs Voice Changer v2",
+      "license": "proprietary",
+      "capabilities": ["audio-in", "audio-out"],
+      "context": {
+        "type": "audio-in",
+        "total": 300,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-10"
+    }
+  ]
+}

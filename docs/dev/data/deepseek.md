@@ -122,3 +122,21 @@ context, function calling, structured outputs, and per-million-token rates of
 $0.20 input, $0.80 output, and $0.004 cached input. The
 [serverless catalog](https://docs.together.ai/docs/serverless/models)
 lists this route under chat models.
+
+## December 14, 2026 audit
+
+[DeepSeek's changelog](https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update)
+confirms `deepseek-flash` now serves the 1214 revision with the same API
+selector and pricing. The [official release commit](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/commit/8108c1f477ea07125394e8be834696f6f9b13cfe)
+publishes the MIT checkpoint. The
+[configuration](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/8108c1f477ea07125394e8be834696f6f9b13cfe/config.json)
+specifies a 1,048,576-token context.
+[OpenRouter's endpoint list](https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints)
+confirms the distinct `deepseek/deepseek-v4.1-flash-1214` selector and a
+393,216-token output ceiling on the DeepSeek-backed endpoint.
+
+Ollama publishes a local
+[`deepseek-v4.1-flash:763b-a16b-1017-mxfp8` MLX tag](https://ollama.com/library/deepseek-v4.1-flash:763b-a16b-1017-mxfp8)
+whose manifest identifies the 1017 checkpoint. For that same revision, the
+[Ollama Cloud examples](https://ollama.com/library/deepseek-v4.1-flash:1017-cloud)
+send `deepseek-v4.1-flash:1017` to the hosted API.

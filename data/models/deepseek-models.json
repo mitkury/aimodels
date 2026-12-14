@@ -35,6 +35,14 @@
       "releasedAt": "2026-10-17"
     },
     {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "extends": "deepseek-flash",
+      "overrides": {
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "releasedAt": "2026-12-14"
+    },
+    {
       "id": "deepseek-flash",
       "name": "DeepSeek V4.1 Flash",
       "license": "mit",

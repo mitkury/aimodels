@@ -1,0 +1,12 @@
+{
+  "id": "elevenlabs",
+  "name": "ElevenLabs",
+  "apiUrl": "https://api.elevenlabs.io/v1",
+  "apiDocsUrl": "https://elevenlabs.io/docs/api-reference/speech-to-speech/convert",
+  "models": [
+    {
+      "creator": "elevenlabs",
+      "include": ["eleven_voice_changer_v2"]
+    }
+  ]
+}

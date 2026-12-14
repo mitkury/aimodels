@@ -115,6 +115,7 @@
       "creator": "google",
       "include": [
         "gemini-4-neon",
+        "gemini-4-neon:batch",
         "gemini-decision-1",
         "gemini-4-carbon",
         "gemini-4-hydrogen",
@@ -225,6 +226,7 @@
       "include": [
         "deepseek-ai/DeepSeek-V4-Pro-0813",
         "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "deepseek-v4-pro",
         "deepseek-flash",
         "deepseek-v4-flash-vision-exp"
@@ -233,6 +235,7 @@
       "idOverrides": {
         "deepseek-ai/DeepSeek-V4-Pro-0813": "deepseek/deepseek-v4-pro-0813",
         "deepseek-ai/DeepSeek-V4.1-Flash-1017": "deepseek/deepseek-v4.1-flash-1017",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214": "deepseek/deepseek-v4.1-flash-1214",
         "deepseek-flash": "deepseek/deepseek-v4.1-flash"
       }
     },

@@ -5,6 +5,13 @@
   "apiDocsUrl": "https://docs.ollama.com/cloud",
   "models": [
     {
+      "creator": "deepseek",
+      "include": ["deepseek-ai/DeepSeek-V4.1-Flash-1017"],
+      "idOverrides": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017": "deepseek-v4.1-flash:1017"
+      }
+    },
+    {
       "creator": "aws",
       "include": ["amazon.ergo-1.0"],
       "idOverrides": {

@@ -3,6 +3,13 @@
   "name": "Ollama",
   "models": [
     {
+      "creator": "deepseek",
+      "include": ["deepseek-ai/DeepSeek-V4.1-Flash-1017"],
+      "idOverrides": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017": "deepseek-v4.1-flash:763b-a16b-1017-mxfp8"
+      }
+    },
+    {
       "creator": "recursive",
       "include": ["RecursiveSI/flint-v1.1"],
       "idOverrides": {
