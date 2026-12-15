@@ -2,6 +2,53 @@
   "creator": "fish-audio",
   "models": [
     {
+      "id": "fishaudio/realtime1-mini-thinker",
+      "name": "Fish Audio Realtime1-Mini Thinker",
+      "license": "fish-audio-community-license-v1.1",
+      "capabilities": [
+        "chat",
+        "audio-in",
+        "txt-in",
+        "txt-out",
+        "reason",
+        "fn-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      },
+      "languages": [
+        "en",
+        "zh"
+      ]
+    },
+    {
+      "id": "fishaudio/realtime1-mini-atd",
+      "name": "Fish Audio Realtime1-Mini ATD",
+      "license": "fish-audio-community-license-v1.1",
+      "capabilities": [
+        "audio-in"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": null
+      },
+      "languages": [
+        "en",
+        "zh",
+        "fr",
+        "de",
+        "it",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "es"
+      ]
+    },
+    {
       "id": "s3-pro",
       "name": "Fish Audio S3 Pro",
       "license": "proprietary",

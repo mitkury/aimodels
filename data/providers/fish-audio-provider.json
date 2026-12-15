@@ -3,5 +3,11 @@
   "name": "Fish Audio",
   "apiUrl": "https://api.fish.audio/v1",
   "apiDocsUrl": "https://docs.fish.audio/api-reference/introduction",
-  "pricing": {}
+  "pricing": {},
+  "models": [
+    {
+      "creator": "fish-audio",
+      "include": ["s3-pro", "transcribe-2-pro", "transcribe-stream-2"]
+    }
+  ]
 }

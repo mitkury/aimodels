@@ -2,6 +2,34 @@
   "creator": "stepfun",
   "models": [
     {
+      "id": "stepaudio-3-tts",
+      "name": "StepAudio 3 TTS",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "character",
+        "total": 1000,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "stepaudio-3-asr-max",
+      "name": "StepAudio 3 ASR Max",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
       "id": "step-5",
       "name": "Step 5",
       "capabilities": ["chat", "txt-in", "img-in", "video-in", "txt-out", "reason", "fn-out", "json-out"],

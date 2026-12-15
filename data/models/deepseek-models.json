@@ -2,6 +2,13 @@
   "creator": "deepseek",
   "models": [
     {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:batch",
+      "extends": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "overrides": {
+        "name": "DeepSeek V4.1 Flash 1214 Batch"
+      }
+    },
+    {
       "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
       "extends": "deepseek-v4-pro",
       "overrides": {

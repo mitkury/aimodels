@@ -2,6 +2,25 @@
   "creator": "sensetime",
   "models": [
     {
+      "id": "sensenova-6.9-flash",
+      "name": "SenseNova 6.9 Flash",
+      "license": "proprietary",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "img-in",
+        "txt-out",
+        "reason",
+        "fn-out",
+        "json-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1000000,
+        "maxOutput": 393216
+      }
+    },
+    {
       "id": "sensenova/SenseNova-Realita-V1.0",
       "name": "SenseNova Realita V1.0",
       "license": "minimax-h3-community-license-agreement",

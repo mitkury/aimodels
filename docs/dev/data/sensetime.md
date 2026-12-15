@@ -32,3 +32,15 @@ verify the downloadable `sensenova/SenseNova-Realita-V1.0` checkpoint for
 streaming audio-video generation from a character image and text or audio.
 The card documents 544p and 768p inference and distinguishes the Apache 2.0
 runtime from the MiniMax H3 Community License Agreement governing the weights.
+
+## December 15, 2026 audit
+
+[SenseTime's December 14 launch](https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902)
+introduces SenseNova 6.9 Flash. The
+[Token Plan model guide](https://token.sensetime.com/docs/guides/llm/overview)
+gives `sensenova-6.9-flash` as the native selector.
+[Qiniu's model card and request guide](https://www.qiniu.com/ai/model/sensenova/sensenova-6.9-flash)
+verify `sensenova/sensenova-6.9-flash` at its OpenAI-compatible API with
+text/image input, text output, 1,000,000 context tokens, 393,216 output tokens,
+tool calling, reasoning, and structured outputs. The recorded limits come
+from Qiniu's documentation.

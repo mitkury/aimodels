@@ -1,0 +1,9 @@
+{
+  "id": "sensetime",
+  "name": "SenseTime Token Plan",
+  "apiUrl": "https://token.sensetime.com/api/v1",
+  "apiDocsUrl": "https://token.sensetime.com/docs/guides/llm/overview",
+  "models": [
+    {"creator": "sensetime", "include": ["sensenova-6.9-flash"]}
+  ]
+}

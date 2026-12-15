@@ -6,9 +6,10 @@
   "models": [
     {
       "creator": "deepseek",
-      "include": ["deepseek-ai/DeepSeek-V4.1-Flash-1017"],
+      "include": ["deepseek-ai/DeepSeek-V4.1-Flash-1017", "deepseek-ai/DeepSeek-V4.1-Flash-1214"],
       "idOverrides": {
-        "deepseek-ai/DeepSeek-V4.1-Flash-1017": "deepseek-v4.1-flash:1017"
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017": "deepseek-v4.1-flash:1017",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214": "deepseek-v4.1-flash:1214"
       }
     },
     {

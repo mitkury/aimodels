@@ -5,6 +5,12 @@
   "apiDocsUrl": "https://huggingface.co/docs/inference-providers/routing",
   "models": [
     {
+      "creator": "deepseek",
+      "include": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      ]
+    },
+    {
       "creator": "qwen",
       "include": [
         "Qwen/Qwen3.8-27B"

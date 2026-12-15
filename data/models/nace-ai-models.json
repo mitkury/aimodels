@@ -1,0 +1,23 @@
+{
+  "creator": "nace-ai",
+  "models": [
+    {
+      "id": "drex-max-v2",
+      "name": "Drex Max v2",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": 0
+      },
+      "releasedAt": "2026-12-11",
+      "aliases": [
+        "drex-latest"
+      ]
+    }
+  ]
+}

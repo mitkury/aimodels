@@ -2,6 +2,14 @@
   "creator": "minimax",
   "models": [
     {
+      "id": "MiniMax-M4-Highspeed",
+      "extends": "MiniMax-M4",
+      "overrides": {
+        "name": "MiniMax M4 Highspeed"
+      },
+      "releasedAt": "2026-12-14"
+    },
+    {
       "id": "MiniMax-M4",
       "name": "MiniMax M4",
       "license": "proprietary",

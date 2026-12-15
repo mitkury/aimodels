@@ -1,0 +1,14 @@
+{
+  "id": "kling-ai",
+  "name": "Kling AI",
+  "apiUrl": "https://api-singapore.klingai.com",
+  "apiDocsUrl": "https://docs.qingque.cn/d/home/eZQBGBxcjuYxcvVEF5y4g768H?identityId=2W41rGHryho",
+  "models": [
+    {
+      "creator": "kuaishou",
+      "include": [
+        "kling-4.5-preview"
+      ]
+    }
+  ]
+}

@@ -60,3 +60,15 @@ now lists no providers. The production `stepfun/step-5` route remains active.
 The [Together changelog](https://docs.together.ai/docs/changelog)
 lists production Step 5 as `stepfun-ai/Step-5` on serverless, with
 1,048,576 context tokens, text and image input, and function calling.
+
+## December 15, 2026 audit
+
+[StepFun's synthesis guide](https://platform.stepfun.ai/cookbook/stepaudio-3-tts)
+uses `stepaudio-3-tts` on its speech synthesis API. Its
+[ASR API reference](https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse)
+uses `stepaudio-3-asr-max` at `/v1/audio/asr/sse`.
+OpenRouter's APIs list active
+[StepFun speech synthesis](https://openrouter.ai/api/v1/models/stepfun/stepaudio-3-tts/endpoints)
+and [transcription endpoints](https://openrouter.ai/api/v1/models/stepfun/stepaudio-3-asr-max/endpoints)
+with the respective `stepfun/stepaudio-3-tts` and `stepfun/stepaudio-3-asr-max`
+selectors. December 15 is OpenRouter listing evidence.

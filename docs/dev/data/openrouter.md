@@ -215,3 +215,10 @@ provider availability to December 11. Both are absent from the
 [all-modality list](https://openrouter.ai/api/v1/models?output_modalities=all)
 and have empty endpoint lists. Remove the OpenRouter mappings and retain the
 model records.
+
+## December 15, 2026 reconciliation
+
+[OpenRouter's model page](https://openrouter.ai/inclusionai/ling-3.0-flash-vl)
+dates the end of availability for `inclusionai/ling-3.0-flash-vl` to
+December 15. The [endpoint list](https://openrouter.ai/api/v1/models/inclusionai/ling-3.0-flash-vl/endpoints)
+is empty. Remove the OpenRouter mapping and retain the model record.

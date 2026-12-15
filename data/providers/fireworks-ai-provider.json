@@ -1,0 +1,17 @@
+{
+  "id": "fireworks-ai",
+  "name": "Fireworks AI",
+  "apiUrl": "https://api.fireworks.ai/inference/v1",
+  "apiDocsUrl": "https://fireworks.ai/models/deepseek-ai/deepseek-v4p1-flash-1214",
+  "models": [
+    {
+      "creator": "deepseek",
+      "include": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      ],
+      "idOverrides": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214": "accounts/fireworks/models/deepseek-v4p1-flash-1214"
+      }
+    }
+  ]
+}

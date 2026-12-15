@@ -11,6 +11,7 @@
       "exclude": [
         "google/embeddinggemma-2",
         "gemini-3-pro-preview",
+        "gemini-4-argon",
         "gemini-3.1-flash-lite-preview",
         "gemini-omni-1.1-flash",
         "gemini-2.5-pro",

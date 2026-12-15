@@ -6,6 +6,15 @@
   "pricing": {},
   "models": [
     {
+      "creator": "nace-ai",
+      "include": [
+        "drex-max-v2"
+      ],
+      "idOverrides": {
+        "drex-max-v2": "nace-ai/drex-max-v2"
+      }
+    },
+    {
       "creator": "cloudflare",
       "include": ["@cf/cloudflare/clef-2"],
       "idOverrides": {
@@ -227,6 +236,7 @@
         "deepseek-ai/DeepSeek-V4-Pro-0813",
         "deepseek-ai/DeepSeek-V4.1-Flash-1017",
         "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214:batch",
         "deepseek-v4-pro",
         "deepseek-flash",
         "deepseek-v4-flash-vision-exp"
@@ -236,6 +246,7 @@
         "deepseek-ai/DeepSeek-V4-Pro-0813": "deepseek/deepseek-v4-pro-0813",
         "deepseek-ai/DeepSeek-V4.1-Flash-1017": "deepseek/deepseek-v4.1-flash-1017",
         "deepseek-ai/DeepSeek-V4.1-Flash-1214": "deepseek/deepseek-v4.1-flash-1214",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214:batch": "deepseek/deepseek-v4.1-flash-1214:batch",
         "deepseek-flash": "deepseek/deepseek-v4.1-flash"
       }
     },
@@ -245,15 +256,13 @@
         "Ling-3.2-flash",
         "lingdt-decision-fast-1.0",
         "inclusionAI/LingSante-3.1-air-VL",
-        "Ling-3.1-flash",
-        "Ling-3.0-flash-VL"
+        "Ling-3.1-flash"
       ],
       "idOverrides": {
         "Ling-3.2-flash": "inclusionai/ling-3.2-flash",
         "lingdt-decision-fast-1.0": "antdigital/lingdt-decision-fast-1.0:free",
         "inclusionAI/LingSante-3.1-air-VL": "inclusionai/lingsante-3.1-air-vl",
-        "Ling-3.1-flash": "inclusionai/ling-3.1-flash",
-        "Ling-3.0-flash-VL": "inclusionai/ling-3.0-flash-vl"
+        "Ling-3.1-flash": "inclusionai/ling-3.1-flash"
       }
     },
     {
@@ -411,7 +420,9 @@
     {
       "creator": "stepfun",
       "include": [
-        "step-5"
+        "step-5",
+        "stepaudio-3-asr-max",
+        "stepaudio-3-tts"
       ],
       "idPrefix": "stepfun/"
     },

@@ -273,3 +273,10 @@ Both return text transcripts. The [Google Cloud model card](https://docs.cloud.g
 lists the same selectors. Vercel serves
 [`google/gemini-transcribe-1`](https://vercel.com/ai-gateway/models/google/gemini-transcribe-1)
 and [`google/gemini-transcribe-live-1`](https://vercel.com/ai-gateway/models/google/gemini-transcribe-live-1).
+
+## December 15, 2026 audit
+
+The [Gemini lifecycle notice](https://aistudio.google.com/docs/deprecations#gemini-4-models)
+redirects the native `gemini-4-argon` selector to `gemini-4-carbon` on
+December 15. Exclude Argon from the native provider while retaining the model
+record and independently listed third-party availability.

@@ -96,3 +96,13 @@ text/image/video input, adaptive reasoning, and tools.
 and [Vercel AI Gateway](https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway)
 serve it as `minimax/minimax-m4`. MiniMax's [release repository](https://github.com/MiniMax-AI/MiniMax-M4)
 says the weights will follow. The catalog records the current hosted release.
+
+## December 15, 2026 audit
+
+MiniMax's [API reference](https://platform.minimax.io/docs/api-reference/text-openai-api)
+and [pricing overview](https://platform.minimax.io/docs/pricing/overview)
+list the pay-as-you-go `MiniMax-M4-Highspeed` selector with the same
+1,000,000-token context and documented capabilities as `MiniMax-M4`.
+The API reference separately lists `DeepSeek-Flash`, and the
+[model catalog](https://platform.minimax.io/docs/guides/models-intro)
+identifies the checkpoint as DeepSeek V4.1 Flash 1214.

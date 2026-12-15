@@ -460,5 +460,17 @@
     "websiteUrl": "https://www.shlab.org.cn",
     "country": "CHN",
     "founded": 2020
+  },
+  "nace-ai": {
+    "name": "Nace.AI",
+    "websiteUrl": "https://www.nace.ai",
+    "country": "USA",
+    "founded": 2024
+  },
+  "kuaishou": {
+    "name": "Kuaishou Technology",
+    "websiteUrl": "https://www.kuaishou.com",
+    "country": "CHN",
+    "founded": 2011
   }
 }

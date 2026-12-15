@@ -1,0 +1,15 @@
+{
+  "id": "qiniu",
+  "name": "Qiniu AI",
+  "apiUrl": "https://api.qnaigc.com/v1",
+  "apiDocsUrl": "https://www.qiniu.com/ai/model/sensenova/sensenova-6.9-flash",
+  "models": [
+    {
+      "creator": "sensetime",
+      "include": [
+        "sensenova-6.9-flash"
+      ],
+      "idPrefix": "sensenova/"
+    }
+  ]
+}

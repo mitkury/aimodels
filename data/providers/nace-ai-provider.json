@@ -1,0 +1,14 @@
+{
+  "id": "nace-ai",
+  "name": "Nace.AI Drex",
+  "apiUrl": "https://console.nace.ai/v1",
+  "apiDocsUrl": "https://console.nace.ai/docs/drex/reference/models",
+  "models": [
+    {
+      "creator": "nace-ai",
+      "include": [
+        "drex-max-v2"
+      ]
+    }
+  ]
+}

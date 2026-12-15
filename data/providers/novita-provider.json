@@ -1,0 +1,17 @@
+{
+  "id": "novita",
+  "name": "Novita AI",
+  "apiUrl": "https://api.novita.ai/openai",
+  "apiDocsUrl": "https://blogs.novita.ai/deepseek-v4-1-flash-1214-on-novita-ai/",
+  "models": [
+    {
+      "creator": "deepseek",
+      "include": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      ],
+      "idOverrides": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214": "deepseek/deepseek-v4.1-flash-1214"
+      }
+    }
+  ]
+}

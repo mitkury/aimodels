@@ -5,6 +5,12 @@
   "apiDocsUrl": "https://deepinfra.com/inclusionAI/LingSante-3.1-air-VL/api",
   "models": [
     {
+      "creator": "deepseek",
+      "include": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      ]
+    },
+    {
       "creator": "antgroup",
       "include": [
         "inclusionAI/LingSante-3.1-air-VL",

@@ -140,3 +140,28 @@ Ollama publishes a local
 whose manifest identifies the 1017 checkpoint. For that same revision, the
 [Ollama Cloud examples](https://ollama.com/library/deepseek-v4.1-flash:1017-cloud)
 send `deepseek-v4.1-flash:1017` to the hosted API.
+
+## December 15, 2026 serving audit
+
+The existing 1214 checkpoint is available through these routes:
+
+| Provider | Exact selector and source |
+| --- | --- |
+| Alibaba Cloud Model Studio | [`deepseek-v4.1-flash-1214`](https://www.alibabacloud.com/help/en/model-studio/deepseek-api) |
+| Cloudflare Workers AI | [`@cf/deepseek-ai/deepseek-v4.1-flash-1214`](https://developers.cloudflare.com/changelog/post/2026-12-14-deepseek-v4.1-flash-1214-workers-ai/) |
+| DeepInfra | [`deepseek-ai/DeepSeek-V4.1-Flash-1214`](https://deepinfra.com/deepseek-ai/DeepSeek-V4.1-Flash-1214/api) |
+| Fireworks AI | [`accounts/fireworks/models/deepseek-v4p1-flash-1214`](https://fireworks.ai/models/deepseek-ai/deepseek-v4p1-flash-1214) |
+| Hugging Face Inference Providers | [`deepseek-ai/DeepSeek-V4.1-Flash-1214`](https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214?expand=inferenceProviderMapping) |
+| LLM Gateway | [`deepseek-v4.1-flash-1214`](https://llmgateway.io/models/deepseek-v4.1-flash-1214) |
+| MiniMax | [`DeepSeek-Flash`](https://platform.minimax.io/docs/api-reference/text-openai-api) |
+| Novita AI | [`deepseek/deepseek-v4.1-flash-1214`](https://blogs.novita.ai/deepseek-v4-1-flash-1214-on-novita-ai/) |
+| Ollama local | [`deepseek-v4.1-flash:763b-a16b-1214-mxfp8`](https://ollama.com/library/deepseek-v4.1-flash:763b-a16b-1214-mxfp8) |
+| Ollama Cloud API | [`deepseek-v4.1-flash:1214`](https://ollama.com/library/deepseek-v4.1-flash:1214-cloud) |
+| OpenRouter Batches | [`deepseek/deepseek-v4.1-flash-1214:batch`](https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214:batch/endpoints) |
+| Vercel AI Gateway | [`deepseek/deepseek-v4.1-flash-1214`](https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway) |
+
+Model Studio still documents the separate `deepseek-v4.1-flash-1017` route.
+Cloudflare schedules its 1017 selector to redirect to 1214 on December 28.
+For Hugging Face, the [chat routing guide](https://huggingface.co/docs/inference-providers/routing)
+uses the repository ID with an optional provider suffix. The OpenRouter
+batch entry extends the same checkpoint; its endpoint has its own limits.

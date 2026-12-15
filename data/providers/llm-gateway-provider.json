@@ -9,10 +9,12 @@
       "include": [
         "deepseek-ai/DeepSeek-V4-Pro-0813",
         "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast"
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214"
       ],
       "idOverrides": {
         "deepseek-ai/DeepSeek-V4.1-Flash-1017": "deepseek-v4.1-flash-1017",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214": "deepseek-v4.1-flash-1214",
         "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast": "deepseek-v4.1-flash-1017-ultrafast",
         "deepseek-ai/DeepSeek-V4-Pro-0813": "deepseek-v4-pro-0813"
       }

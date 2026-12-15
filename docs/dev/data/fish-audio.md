@@ -17,3 +17,16 @@ WebSocket. The file model accepts recordings up to 60 minutes. Fish Audio
 announced that `transcribe-1` will retire on December 31.
 [Vercel AI Gateway](https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free)
 lists `fish-audio/s3-pro` and `fish-audio/transcribe-2-pro`.
+
+## December 15, 2026 audit
+
+[Fish Audio's December 14 release](https://fish.audio/blog/fish-audio-realtime1-mini/)
+publishes [Thinker](https://huggingface.co/fishaudio/realtime1-mini-thinker)
+and [ATD](https://huggingface.co/fishaudio/realtime1-mini-atd). The Thinker
+[weight update](https://huggingface.co/fishaudio/realtime1-mini-thinker/commit/e20e9c4027d9)
+and ATD [initial release commit](https://huggingface.co/fishaudio/realtime1-mini-atd/commit/86d58f08907d)
+contain downloadable weights under the Fish Audio Community License v1.1.
+The Thinker accepts text and speech, reasons over a 262,144-token context,
+and returns text or tool calls. ATD classifies turns from streaming speech.
+The published voice-agent stack also uses a separate TTS model for audio
+output. Both checkpoint records are for self-hosting.

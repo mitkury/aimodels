@@ -4,6 +4,15 @@
   "apiDocsUrl": "https://developers.cloudflare.com/workers-ai/configuration/open-ai-compatibility/",
   "models": [
     {
+      "creator": "deepseek",
+      "include": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      ],
+      "idOverrides": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214": "@cf/deepseek-ai/deepseek-v4.1-flash-1214"
+      }
+    },
+    {
       "creator": "cloudflare",
       "include": ["@cf/cloudflare/clef-2"]
     },

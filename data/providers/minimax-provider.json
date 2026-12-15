@@ -3,5 +3,13 @@
   "name": "MiniMax",
   "apiUrl": "https://api.minimax.io/v1",
   "apiDocsUrl": "https://platform.minimax.io/docs/api-reference/api-overview",
-  "pricing": {}
+  "pricing": {},
+  "models": [
+    {"creator": "minimax", "include": "all"},
+    {
+      "creator": "deepseek",
+      "include": ["deepseek-ai/DeepSeek-V4.1-Flash-1214"],
+      "idOverrides": {"deepseek-ai/DeepSeek-V4.1-Flash-1214": "DeepSeek-Flash"}
+    }
+  ]
 }
