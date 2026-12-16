@@ -34,3 +34,11 @@ The [OpenRouter decisions list](https://openrouter.ai/api/v1/models?output_modal
 and [live provider endpoint](https://openrouter.ai/api/v1/models/liquid/d1.3-ultra/endpoints)
 verify `liquid/d1.3-ultra` with Liquid as the serving provider and a
 65,536-token route limit. Keep the intrinsic native limit unset.
+
+## December 16, 2026 audit
+
+[OpenRouter's endpoint API](https://openrouter.ai/api/v1/models/liquid/d1.3/endpoints)
+lists `liquid/d1.3` with an active Liquid endpoint. The Decisions listing
+documents text and image input and a 65,536-token context. The response
+contains probabilities with zero generated tokens. Native Liquid API
+availability of this exact selector is unverified.

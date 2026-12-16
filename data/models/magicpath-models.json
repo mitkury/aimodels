@@ -1,0 +1,23 @@
+{
+  "creator": "magicpath",
+  "models": [
+    {
+      "id": "juice-1",
+      "name": "Juice 1",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 32000,
+        "maxOutput": 28800
+      },
+      "aliases": [
+        "juice-latest"
+      ]
+    }
+  ]
+}

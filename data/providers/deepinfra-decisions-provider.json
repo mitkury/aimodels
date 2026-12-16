@@ -1,0 +1,14 @@
+{
+  "id": "deepinfra-decisions",
+  "name": "DeepInfra Decisions",
+  "apiUrl": "https://api.deepinfra.com/v1",
+  "apiDocsUrl": "https://deepinfra.com/blog/nvidia-nemotron-3-5-decision-release",
+  "models": [
+    {
+      "creator": "nvidia",
+      "include": [
+        "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
+      ]
+    }
+  ]
+}

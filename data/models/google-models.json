@@ -2,6 +2,31 @@
   "creator": "google",
   "models": [
     {
+      "id": "lyria-4",
+      "name": "Lyria 4",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "audio-in",
+        "txt-out",
+        "audio-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": 65536
+      },
+      "releasedAt": "2026-12-15"
+    },
+    {
+      "id": "gemini-decision-2",
+      "extends": "gemini-decision-1",
+      "overrides": {
+        "name": "Gemini Decision 2"
+      },
+      "releasedAt": "2026-12-15"
+    },
+    {
       "id": "gemini-transcribe-1",
       "name": "Gemini Transcribe 1",
       "license": "proprietary",

@@ -222,3 +222,12 @@ originally listed on July 31. [Model Studio](https://docs.modelstudio.console.al
 and [QwenCloud](https://docs.qwencloud.com/developer-guides/embeddings/embedding)
 document the selector with 1,024 default dimensions, selectable dimensions
 from 256 to 2,560, and a 128,000-token batch ceiling.
+
+## December 16, 2026 audit
+
+[OpenRouter](https://openrouter.ai/qwen/qwen3.8-flash-next) lists
+`qwen/qwen3.8-flash-next` for the existing
+[Qwen3.8 Flash Next checkpoint](https://huggingface.co/Qwen/Qwen3.8-Flash-Next).
+Its [endpoint list](https://openrouter.ai/api/v1/models/qwen/qwen3.8-flash-next/endpoints)
+confirms an active Featherless endpoint. Model Studio's `qwen3.8-flash`
+continues to have its own selector.

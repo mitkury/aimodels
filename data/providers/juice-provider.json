@@ -1,0 +1,14 @@
+{
+  "id": "juice",
+  "name": "Juice",
+  "apiUrl": "https://api.tryjuice.ai/v1",
+  "apiDocsUrl": "https://tryjuice.ai/platform/docs/generations",
+  "models": [
+    {
+      "creator": "magicpath",
+      "include": [
+        "juice-1"
+      ]
+    }
+  ]
+}

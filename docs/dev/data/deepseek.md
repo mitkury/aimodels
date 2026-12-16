@@ -165,3 +165,12 @@ Cloudflare schedules its 1017 selector to redirect to 1214 on December 28.
 For Hugging Face, the [chat routing guide](https://huggingface.co/docs/inference-providers/routing)
 uses the repository ID with an optional provider suffix. The OpenRouter
 batch entry extends the same checkpoint; its endpoint has its own limits.
+
+## December 16, 2026 audit
+
+The December 15 [Together changelog](https://docs.together.ai/docs/changelog)
+and [Baseten changelog](https://www.baseten.co/resources/changelog/deepseek-v41-flash-1214-available-on-baseten/)
+both confirm the exact serverless selector
+`deepseek-ai/DeepSeek-V4.1-Flash-1214`. Together lists FP4 and
+1,000,000 context tokens. Baseten documents image input and four reasoning
+effort settings.

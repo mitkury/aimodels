@@ -1,0 +1,23 @@
+{
+  "creator": "sakana",
+  "models": [
+    {
+      "id": "fugu-max-v2.0",
+      "name": "Fugu Max v2",
+      "license": "proprietary",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1000000,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-15"
+    }
+  ]
+}

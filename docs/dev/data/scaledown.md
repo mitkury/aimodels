@@ -15,3 +15,11 @@ and leaves message content empty. OpenRouter independently lists
 [`scaledown/toolcall:free`](https://openrouter.ai/scaledown/toolcall%3Afree)
 with an active ScaleDown endpoint. [Vercel AI Gateway](https://vercel.com/ai-gateway/models/scaledown/toolcall)
 serves `scaledown/toolcall`.
+
+## December 16, 2026 audit
+
+OpenRouter's [Toolcall Fast page](https://openrouter.ai/scaledown/toolcall-fast%3Afree)
+and [endpoint list](https://openrouter.ai/api/v1/models/scaledown/toolcall-fast:free/endpoints)
+verify the separately callable `scaledown/toolcall-fast:free` tier of
+Toolcall, capped at 100,000 input tokens. It accepts text and returns one
+tool call. Native `toolcall` continues to use its existing mapping.

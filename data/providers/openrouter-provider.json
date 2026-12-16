@@ -6,6 +6,15 @@
   "pricing": {},
   "models": [
     {
+      "creator": "magicpath",
+      "include": [
+        "juice-1"
+      ],
+      "idOverrides": {
+        "juice-1": "juice/juice-1"
+      }
+    },
+    {
       "creator": "nace-ai",
       "include": [
         "drex-max-v2"
@@ -126,6 +135,8 @@
         "gemini-4-neon",
         "gemini-4-neon:batch",
         "gemini-decision-1",
+        "gemini-decision-2",
+        "lyria-4",
         "gemini-4-carbon",
         "gemini-4-hydrogen",
         "gemini-omni-1.2-flash",
@@ -181,7 +192,6 @@
       "idPrefix": "meta/",
       "idOverrides": {
         "meta-models/Muse-Glimmer-30B": "meta/muse-glimmer-30b",
-        "muse-ember-1.1": "meta/muse-ember-1.1:free",
         "muse-ember-1.0": "meta/muse-ember",
         "muse-wonder-1.0": "meta/muse-wonder",
         "meta-models/Muse-Spark-Open-816B-A42B": "meta/muse-spark-open",
@@ -191,6 +201,8 @@
     {
       "creator": "nvidia",
       "include": [
+        "nvidia/nemotron-3.5-decision-8b",
+        "nvidia/nemotron-3.5-decision-8b:free",
         "nvidia/nemotron-3.5-super-vl-120b-a12b",
         "nvidia/nemotron-3.5-lightning-30b-a3b",
         "nvidia/nemotron-3-ultra-550b-a55b",
@@ -209,6 +221,7 @@
       "include": [
         "qwen4-max",
         "qwen4-35b-a3b",
+        "Qwen/Qwen3.8-Flash-Next",
         "qwen-audio-3.1-tts-plus",
         "qwen-audio-3.1-tts-flash",
         "qwen-audio-3.1-tts-next",
@@ -227,6 +240,7 @@
         "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice": "qwen/qwen3-tts-1.7b",
         "Qwen/Qwen3.6-35B-A3B": "qwen/qwen3.6-35b-a3b",
         "Qwen/Qwen3.8-27B": "qwen/qwen3.8-27b",
+        "Qwen/Qwen3.8-Flash-Next": "qwen/qwen3.8-flash-next",
         "Qwen/Qwen3.8-2.4T-A95B": "qwen/qwen3.8-2.4t-a95b"
       }
     },
@@ -269,12 +283,14 @@
       "creator": "liquid",
       "include": [
         "d1.3-ultra",
+        "d1.3",
         "d1.2",
         "lfm3-1.7b"
       ],
       "idOverrides": {
         "lfm3-1.7b": "liquid/lfm-3-1.7b",
         "d1.3-ultra": "liquid/d1.3-ultra",
+        "d1.3": "liquid/d1.3",
         "d1.2": "liquid/d1.2"
       }
     },
@@ -299,9 +315,10 @@
     },
     {
       "creator": "scaledown",
-      "include": ["toolcall"],
+      "include": ["toolcall", "toolcall-fast"],
       "idOverrides": {
-        "toolcall": "scaledown/toolcall:free"
+        "toolcall": "scaledown/toolcall:free",
+        "toolcall-fast": "scaledown/toolcall-fast:free"
       }
     },
     {

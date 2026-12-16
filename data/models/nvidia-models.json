@@ -2,6 +2,41 @@
   "creator": "nvidia",
   "models": [
     {
+      "id": "nvidia/nemotron-3.5-decision-8b",
+      "name": "NVIDIA Nemotron 3.5 Decision 8B",
+      "license": "openmdw-1.1",
+      "capabilities": [
+        "txt-in"
+      ],
+      "context": {
+        "type": "token",
+        "total": 131072,
+        "maxOutput": 0
+      },
+      "releasedAt": "2026-12-15"
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "extends": "nvidia/nemotron-3.5-decision-8b",
+      "overrides": {
+        "name": "NVIDIA Nemotron 3.5 Decision 8B BF16"
+      }
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "extends": "nvidia/nemotron-3.5-decision-8b",
+      "overrides": {
+        "name": "NVIDIA Nemotron 3.5 Decision 8B NVFP4"
+      }
+    },
+    {
+      "id": "nvidia/nemotron-3.5-decision-8b:free",
+      "extends": "nvidia/nemotron-3.5-decision-8b",
+      "overrides": {
+        "name": "NVIDIA Nemotron 3.5 Decision 8B Free"
+      }
+    },
+    {
       "id": "nvidia/Nemotron-Labs-Agent-Context-Aware-Rerank-4B",
       "name": "Nemotron Labs Agent Context-Aware Rerank 4B",
       "license": "cc-by-nc-4.0",

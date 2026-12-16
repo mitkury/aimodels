@@ -13,6 +13,10 @@
       ]
     },
     {
+      "creator": "deepseek",
+      "include": ["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+    },
+    {
       "creator": "zai",
       "include": ["glm-5.4"],
       "idOverrides": {

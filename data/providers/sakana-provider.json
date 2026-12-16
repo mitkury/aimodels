@@ -1,0 +1,14 @@
+{
+  "id": "sakana",
+  "name": "Sakana AI",
+  "apiUrl": "https://api.sakana.ai/v1",
+  "apiDocsUrl": "https://console.sakana.ai/get-started",
+  "models": [
+    {
+      "creator": "sakana",
+      "include": [
+        "fugu-max-v2.0"
+      ]
+    }
+  ]
+}

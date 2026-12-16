@@ -88,3 +88,11 @@ serve `meta/muse-ember-1.1`. [Google Cloud](https://docs.cloud.google.com/gemini
 accepts `muse-ember-1.1` in the global Meta Responses endpoint's model field.
 The Google Cloud route lists text and image input. Vercel identifies its
 earlier Tinsel Alpha listing as the same model.
+
+## December 16, 2026 audit
+
+[Meta's launch notes](https://research.meta.ai/blog/muse-ember-1-1) announced
+free usage through December 15. OpenRouter's
+[free endpoint list](https://openrouter.ai/api/v1/models/meta/muse-ember-1.1:free/endpoints)
+is empty, and the active [paid model](https://openrouter.ai/meta/muse-ember-1.1)
+uses `meta/muse-ember-1.1`. The OpenRouter mapping now uses the paid selector.

@@ -280,3 +280,19 @@ The [Gemini lifecycle notice](https://aistudio.google.com/docs/deprecations#gemi
 redirects the native `gemini-4-argon` selector to `gemini-4-carbon` on
 December 15. Exclude Argon from the native provider while retaining the model
 record and independently listed third-party availability.
+
+## December 16, 2026 audit
+
+The [December 15 Gemini API changelog](https://aistudio.google.com/docs/changelog#12-15-2026)
+introduces paid-tier `lyria-4` and `gemini-decision-2` through `v1beta`.
+The [Lyria API card](https://aistudio.google.com/docs/models/lyria-4.md)
+documents 1,048,576 input tokens, 65,536 output tokens, text and instrumental
+audio inputs, and stereo audio plus song-plan and lyric output. OpenRouter
+lists [`google/lyria-4`](https://openrouter.ai/api/v1/models/google/lyria-4/endpoints).
+
+The [Decision 2 API card](https://aistudio.google.com/docs/models/gemini-decision-2.md)
+documents the same 262,144-token input ceiling and zero generated output
+tokens as Decision 1. [Gemini on Google Cloud](https://docs.cloud.google.com/gemini/platform/models/gemini/decision)
+offers `gemini-decision-2` in Preview, and OpenRouter lists
+[`google/gemini-decision-2`](https://openrouter.ai/api/v1/models/google/gemini-decision-2/endpoints)
+on its Decisions API. Decision 1 remains available.

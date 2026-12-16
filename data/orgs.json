@@ -472,5 +472,17 @@
     "websiteUrl": "https://www.kuaishou.com",
     "country": "CHN",
     "founded": 2011
+  },
+  "sakana": {
+    "name": "Sakana AI",
+    "websiteUrl": "https://sakana.ai",
+    "country": "JPN",
+    "founded": 2023
+  },
+  "magicpath": {
+    "name": "MagicPath",
+    "websiteUrl": "https://www.magicpath.ai",
+    "country": "USA",
+    "founded": 2025
   }
 }

@@ -2,6 +2,22 @@
   "creator": "scaledown",
   "models": [
     {
+      "id": "toolcall-fast",
+      "extends": "toolcall",
+      "overrides": {
+        "name": "ScaleDown Toolcall Fast",
+        "capabilities": [
+          "txt-in",
+          "fn-out"
+        ],
+        "context": {
+          "type": "token",
+          "total": 100000,
+          "maxOutput": null
+        }
+      }
+    },
+    {
       "id": "toolcall",
       "name": "ScaleDown Toolcall",
       "license": "proprietary",

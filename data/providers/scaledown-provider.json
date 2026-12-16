@@ -3,5 +3,6 @@
   "name": "ScaleDown",
   "apiUrl": "https://api.scaledown.ai/v1",
   "apiDocsUrl": "https://docs.scaledown.ai/api-reference/toolcall",
-  "pricing": {}
+  "pricing": {},
+  "models": [{"creator": "scaledown", "include": ["toolcall"]}]
 }

@@ -88,3 +88,21 @@ and [weight commit](https://huggingface.co/nvidia/Nemotron-Labs-Agent-Context-Aw
 establish the CC BY-NC 4.0 checkpoint `nvidia/Nemotron-Labs-Agent-Context-Aware-Rerank-4B`.
 It scores text query and document pairs with a 32,768-token context. The
 downloadable weights have no verified NVIDIA NIM selector.
+
+## December 16, 2026 audit
+
+NVIDIA's [NIM API](https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b/apireference)
+serves `nvidia/nemotron-3.5-decision-8b` in Preview at `/v1/systemone`.
+The [model card](https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b/modelcard)
+documents text or JSON state and probabilistic answers, with 131,072 input
+tokens per read and zero generated output tokens. The December 15
+[BF16 weight commit](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16/commit/23d5cfcfa6df559b92b1d4be81c7d980055f829e)
+and [NVFP4 weight commit](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4/commit/ef1a265d1bb1cf78685ef48cf249a9e3e0b28535)
+publish ungated OpenMDW 1.1 checkpoints.
+
+[DeepInfra](https://deepinfra.com/blog/nvidia-nemotron-3-5-decision-release)
+serves `nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4` at `/v1/decisions`.
+OpenRouter lists active
+[`nvidia/nemotron-3.5-decision-8b`](https://openrouter.ai/api/v1/models/nvidia/nemotron-3.5-decision-8b/endpoints)
+and [`nvidia/nemotron-3.5-decision-8b:free`](https://openrouter.ai/api/v1/models/nvidia/nemotron-3.5-decision-8b:free/endpoints)
+routes.
