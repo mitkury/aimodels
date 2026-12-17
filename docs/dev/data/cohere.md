@@ -71,3 +71,10 @@ weight commits establish the checkpoint contents. OpenRouter now has active
 and [Transcribe 2 Nano](https://openrouter.ai/api/v1/models/cohere/transcribe-2-nano/endpoints)
 routes. The same model-list check confirmed the four previously unmapped
 [Embed 5 and Rerank 5 routes](https://docs.cohere.com/v1/changelog/embed-rerank-v5-openrouter).
+
+## December 17, 2026 audit
+
+The [December 16 Parse 5.1 release](https://docs.cohere.com/changelog/parse-v5-1)
+documents `parse-v5.1` at `/v2/parse`, an 8,192-token context, and Markdown
+output from page images. This is a drop-in upgrade from `parse-v5.0`, which
+remains available until its published sunset.

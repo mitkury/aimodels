@@ -1,0 +1,19 @@
+{
+  "creator": "langchain",
+  "models": [
+    {
+      "id": "raven-1",
+      "name": "Raven 1",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in"
+      ],
+      "context": {
+        "type": "token",
+        "total": 5000000,
+        "maxOutput": 0
+      },
+      "releasedAt": "2026-12-16"
+    }
+  ]
+}

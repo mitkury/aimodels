@@ -1,0 +1,14 @@
+{
+  "id": "near-ai",
+  "name": "NEAR AI Cloud",
+  "apiUrl": "https://cloud-api.near.ai/v1",
+  "apiDocsUrl": "https://near.ai/models/levanto/sage2",
+  "models": [
+    {
+      "creator": "levanto",
+      "include": [
+        "levanto/sage2"
+      ]
+    }
+  ]
+}

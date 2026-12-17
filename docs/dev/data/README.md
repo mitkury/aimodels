@@ -35,6 +35,8 @@ metadata. Read the page that matches the model file being changed:
 - [KittenML](./kittenml.md)
 - [KRAFTON](./krafton.md)
 - [Kuaishou Technology](./kuaishou.md)
+- [LangChain](./langchain.md)
+- [Levanto Labs](./levanto.md)
 - [LG AI Research](./lgai.md)
 - [Liquid AI](./liquid.md)
 - [Meta](./meta.md)
@@ -57,6 +59,7 @@ metadata. Read the page that matches the model file being changed:
 - [Recursive Superintelligence](./recursive.md)
 - [Salesforce](./salesforce.md)
 - [Sakana AI](./sakana.md)
+- [Sandflow](./sandflow.md)
 - [Sarvam AI](./sarvam.md)
 - [ScaleDown](./scaledown.md)
 - [Sber](./sber.md)
@@ -72,6 +75,7 @@ metadata. Read the page that matches the model file being changed:
 - [TimeDomain (ACE Music)](./timedomain.md)
 - [T-Tech](./t-tech.md)
 - [TÜBİTAK BİLGEM](./tubitak.md)
+- [TypeSafe AI](./typesafe.md)
 - [Upstage](./upstage.md)
 - [Xiaomi](./xiaomi.md)
 - [xAI](./xai.md)
@@ -416,3 +420,17 @@ Added MiniCPM5-15B-A2.5B, SOV-Omni-1-Mini and both VisionPsy2 checkpoints.
 Added verified Qwen4 routes on OpenRouter and Vercel and Kimi routes on
 Together. The [Mistral Crash Dynamics announcement](https://mistral.ai/news/mistral-crash-dynamics/)
 describes an early customer preview with weights planned for January 2027.
+
+## December 17, 2026 audit
+
+Rechecked from December 14 at 13:31 UTC, overlapping the December 16 check
+by 48 hours. Added Gemini Live, Muse media generation, Cohere Parse,
+Tencent Hy Image, ByteDance Seed and Coze Turbo, Perplexity Guardian and
+Hydra, TypeSafe Jev, LangChain Raven, Levanto Sage, and the three Sandflow
+Dust checkpoints. The creator pages record the verified serving routes and
+the Meta Contributor and OpenRouter Flash Next removals.
+
+Checked the OpenAI, Claude Platform, Gemini API, xAI, DeepSeek, Model
+Studio, Mistral, OpenRouter, Bedrock, Together, Groq, and Ollama public
+sources. Direct requests to some AWS and Alibaba documentation returned
+HTTP 403, so the audit also used indexed copies of their official pages.

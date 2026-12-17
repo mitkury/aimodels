@@ -44,3 +44,12 @@ uses `dola-seed-audio-1-5-261128` and documents text, image, audio, and video
 inputs and audio or dubbed video output, depending on the task.
 [OpenRouter](https://openrouter.ai/api/v1/models/bytedance-seed/seed-audio-1-5/endpoints)
 serves the model as `bytedance-seed/seed-audio-1-5` through its speech API.
+
+## December 17, 2026 audit
+
+The [Volcano Ark release log](https://console.volcengine.com/ark/region:cn-beijing/docs/model-release-announcement)
+and [model list](https://docs.volcengine.com/docs/ark/model-list?lang=en)
+verify `doubao-seed-2-2-turbo-261215` with 1,048,576 context and 262,144
+output tokens. The [usage guide](https://ark.volcengine.com/region:cn-beijing/docs/coze-seed-2-2-turbo)
+also documents the separate `coze-2-2-turbo-261215` selector with the same
+limits, and verifies text, image, video, and audio inputs and tool calling.

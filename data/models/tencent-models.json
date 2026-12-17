@@ -2,6 +2,20 @@
   "creator": "tencent",
   "models": [
     {
+      "id": "hy-image-v3.5",
+      "name": "Hy Image 3.5",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "img-out"
+      ],
+      "context": {
+        "maxOutput": 60,
+        "sizes": []
+      }
+    },
+    {
       "id": "tencent/WeMM-Embedding-Omni-0.9B",
       "name": "WeMM-Embedding-Omni 0.9B",
       "license": "apache-2.0",

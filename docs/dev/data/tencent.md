@@ -144,3 +144,11 @@ lists five Apache-2.0 checkpoints. The December 9 weight uploads verify
 The cards document normalized embeddings from text, images, audio, and video,
 at full dimensions of 1,024, 2,048, 2,560, 4,096, and 2,048 respectively.
 No TokenHub selector or uniform token ceiling was verified.
+
+## December 17, 2026 audit
+
+The [Hy Image 3.5 announcement](https://hunyuan.tencent.com/research/hy-image35)
+and [TokenHub API guide](https://indonesia.tencentcloud.com/ind/document/product/1300/83708)
+verify `hy-image-v3.5`, with text and reference images as inputs and output up
+to 2,048 by 2,048. Its multi-image mode documents a hard cap of 60 images per
+task including auxiliary images, so the quantity of final images can be lower.

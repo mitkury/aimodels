@@ -1,0 +1,23 @@
+{
+  "id": "perplexity-orchestrator",
+  "name": "Perplexity Orchestrator",
+  "apiUrl": "https://api.perplexity.ai/orchestrator/v1",
+  "apiDocsUrl": "https://docs.perplexity.ai/docs/orchestrator/models",
+  "models": [
+    {
+      "creator": "perplexity",
+      "include": [
+        "perplexity/hydra-1-flash"
+      ]
+    },
+    {
+      "creator": "deepseek",
+      "include": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      ],
+      "idOverrides": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214": "perplexity/deepseek-v4.1-flash-1214"
+      }
+    }
+  ]
+}

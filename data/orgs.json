@@ -1,4 +1,28 @@
 {
+  "levanto": {
+    "name": "Levanto Labs",
+    "websiteUrl": "https://levanto.ai",
+    "country": "USA",
+    "founded": 2026
+  },
+  "typesafe": {
+    "name": "TypeSafe AI",
+    "websiteUrl": "https://typesafe.ai",
+    "country": "USA",
+    "founded": 2024
+  },
+  "langchain": {
+    "name": "LangChain",
+    "websiteUrl": "https://www.langchain.com",
+    "country": "USA",
+    "founded": 2023
+  },
+  "sandflow": {
+    "name": "Sandflow",
+    "websiteUrl": "https://sandflow.ai",
+    "country": "FRA",
+    "founded": 2023
+  },
   "shanghai-innovation-institute": {
     "name": "Shanghai Innovation Institute (OpenMOSS)",
     "websiteUrl": "https://openmoss.ai",

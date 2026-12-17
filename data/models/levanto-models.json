@@ -1,0 +1,18 @@
+{
+  "creator": "levanto",
+  "models": [
+    {
+      "id": "levanto/sage2",
+      "name": "Sage 2",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in"
+      ],
+      "context": {
+        "type": "token",
+        "total": 32768,
+        "maxOutput": 0
+      }
+    }
+  ]
+}

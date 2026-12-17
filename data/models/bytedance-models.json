@@ -2,6 +2,34 @@
   "creator": "bytedance",
   "models": [
     {
+      "id": "doubao-seed-2-2-turbo-261215",
+      "name": "Seed 2.2 Turbo",
+      "license": "proprietary",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "img-in",
+        "audio-in",
+        "video-in",
+        "txt-out",
+        "json-out",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": 262144
+      }
+    },
+    {
+      "id": "coze-2-2-turbo-261215",
+      "extends": "doubao-seed-2-2-turbo-261215",
+      "overrides": {
+        "name": "Coze 2.2 Turbo"
+      }
+    },
+    {
       "id": "doubao-seed-audio-1-5-261128",
       "name": "Seed Audio 1.5",
       "license": "proprietary",

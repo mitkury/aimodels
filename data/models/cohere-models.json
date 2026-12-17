@@ -2,6 +2,14 @@
   "creator": "cohere",
   "models": [
     {
+      "id": "parse-v5.1",
+      "extends": "parse-v5.0",
+      "overrides": {
+        "name": "Cohere Parse 5.1"
+      },
+      "releasedAt": "2026-12-16"
+    },
+    {
       "id": "cohere-transcribe-2.0",
       "name": "Cohere Transcribe 2",
       "license": "apache-2.0",

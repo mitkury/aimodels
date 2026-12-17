@@ -1,0 +1,23 @@
+{
+  "creator": "typesafe",
+  "models": [
+    {
+      "id": "jev-1.16.0",
+      "name": "Jev 1.16",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": 0
+      },
+      "aliases": [
+        "jev-preview"
+      ],
+      "releasedAt": "2026-12-16"
+    }
+  ]
+}

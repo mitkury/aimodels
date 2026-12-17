@@ -96,3 +96,22 @@ free usage through December 15. OpenRouter's
 [free endpoint list](https://openrouter.ai/api/v1/models/meta/muse-ember-1.1:free/endpoints)
 is empty, and the active [paid model](https://openrouter.ai/meta/muse-ember-1.1)
 uses `meta/muse-ember-1.1`. The OpenRouter mapping now uses the paid selector.
+
+## December 17, 2026 audit
+
+[Meta's December 16 launch](https://research.meta.ai/blog/muse-video2-and-image2)
+and [media API documentation](https://dev.meta.ai/docs/media-generation)
+verify native selectors `muse-image-2.0` and `muse-video-2.0`. The
+[image guide](https://dev.meta.ai/docs/muse-image) allows one to ten output
+images and flexible sizes. The [video guide](https://dev.meta.ai/docs/muse-video)
+documents asynchronous generation with embedded sound.
+
+OpenRouter's [image](https://openrouter.ai/api/v1/models/meta/muse-image-2/endpoints)
+and [video](https://openrouter.ai/api/v1/models/meta/muse-video-2/endpoints)
+endpoint lists verify `meta/muse-image-2` and `meta/muse-video-2`. The
+[Vercel AI Gateway list](https://ai-gateway.vercel.sh/v1/models) uses
+`meta/muse-image-2.0` and `meta/muse-video-2.0`.
+
+[Meta's API pricing and availability page](https://dev.meta.ai/docs/pricing-rate-limits)
+now lists Standard as the only Model API mode and limits Contributor mode to
+Muse Code subscriptions. The two Spark Contributor API aliases were removed.

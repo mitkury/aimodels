@@ -8,6 +8,8 @@
     {
       "creator": "meta",
       "include": [
+        "muse-image-2.0",
+        "muse-video-2.0",
         "muse-ember-1.1",
         "muse-ember-1.0",
         "muse-wonder-1.0",

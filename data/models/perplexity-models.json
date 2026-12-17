@@ -2,6 +2,42 @@
   "creator": "perplexity",
   "models": [
     {
+      "id": "guardian-1-decider",
+      "name": "Guardian 1 Decider",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": 0
+      },
+      "aliases": [
+        "guardian-decider-latest",
+        "perplexity/guardian-1-decider",
+        "perplexity/guardian-decider-latest"
+      ],
+      "releasedAt": "2026-12-16"
+    },
+    {
+      "id": "perplexity/hydra-1-flash",
+      "name": "Perplexity Hydra 1 Flash",
+      "license": "proprietary",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": 32768
+      },
+      "releasedAt": "2026-12-16"
+    },
+    {
       "id": "pplx-decider-v1.3",
       "name": "Perplexity Decider v1.3",
       "license": "apache-2.0",

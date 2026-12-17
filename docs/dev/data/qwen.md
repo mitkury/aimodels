@@ -231,3 +231,10 @@ from 256 to 2,560, and a 128,000-token batch ceiling.
 Its [endpoint list](https://openrouter.ai/api/v1/models/qwen/qwen3.8-flash-next/endpoints)
 confirms an active Featherless endpoint. Model Studio's `qwen3.8-flash`
 continues to have its own selector.
+
+## December 17, 2026 audit
+
+The OpenRouter [endpoint list](https://openrouter.ai/api/v1/models/qwen/qwen3.8-flash-next/endpoints)
+returned no endpoints for `qwen/qwen3.8-flash-next`, and the selector was
+absent from the active model list. Removed the provider mapping and preserved
+the public Flash Next checkpoint.

@@ -1,0 +1,14 @@
+{
+  "id": "typesafe",
+  "name": "TypeSafe AI",
+  "apiUrl": "https://api.typesafe.ai/v1",
+  "apiDocsUrl": "https://docs.typesafe.ai/models",
+  "models": [
+    {
+      "creator": "typesafe",
+      "include": [
+        "jev-1.16.0"
+      ]
+    }
+  ]
+}

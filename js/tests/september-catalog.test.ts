@@ -45,7 +45,6 @@ describe('September 2026 catalog additions', () => {
     ["muse-spark-1.3", "meta", "muse-spark-1.3"],
     ["muse-spark-1.3", "openrouter", "meta/muse-spark-1.3"],
     ["Qwen/Qwen3.8-27B", "openrouter", "qwen/qwen3.8-27b"],
-    ["Qwen/Qwen3.8-Flash-Next", "openrouter", "qwen/qwen3.8-flash-next"],
     ["qwen3.8-max-0902", "openrouter", "qwen/qwen3.8-max-0902"],
     ["qwen3.8-flash", "qwen", "qwen3.8-flash"],
     ["deepseek-v4-flash-vision-exp", "tencent", "deepseek/deepseek-v4-flash-vision-exp"],
@@ -62,6 +61,7 @@ describe('September 2026 catalog additions', () => {
     ["Qwen/Qwen3.8-27B", "qwen"],
     ["Qwen/Qwen3.8-2.4T-A95B", "qwen"],
     ["Qwen/Qwen3.8-Flash-Next", "qwen"],
+    ["Qwen/Qwen3.8-Flash-Next", "openrouter"],
     ["CohereLabs/North-Micro-Vision-Instruct", "cohere"],
     ["meta-models/Muse-Glimmer-30B", "meta"],
     ["claude-mythos-5-1", "openrouter"],
@@ -103,7 +103,6 @@ describe('September 2026 catalog additions', () => {
   it.each([
     ["gpt-image-2.5-sunburst-2026-09-08", "gpt-image-2.5-sunburst"],
     ["gpt-image-2.5-flare-2026-09-08", "gpt-image-2.5-flare"],
-    ["muse-spark-1.3-contributor", "muse-spark-1.3"],
     ["mistral-ocr-latest", "mistral-ocr-4-1"],
     ["kimi-k2.7-code-highspeed", "kimi-k2.7-code"]
   ])('resolves alias %s without duplicating a model', (alias, id) => {

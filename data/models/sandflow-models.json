@@ -1,0 +1,53 @@
+{
+  "creator": "sandflow",
+  "models": [
+    {
+      "id": "Sandflow/dust-research-v1-9b",
+      "name": "Dust 9B",
+      "license": "cc-by-nc-4.0",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-15"
+    },
+    {
+      "id": "Sandflow/dust-research-v1-4b",
+      "name": "Dust 4B",
+      "license": "cc-by-nc-4.0",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-15"
+    },
+    {
+      "id": "Sandflow/dust-research-v1-2b",
+      "name": "Dust 2B",
+      "license": "cc-by-nc-4.0",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-15"
+    }
+  ]
+}

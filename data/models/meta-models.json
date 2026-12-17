@@ -2,6 +2,39 @@
   "creator": "meta",
   "models": [
     {
+      "id": "muse-image-2.0",
+      "name": "Muse Image 2",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "img-out"
+      ],
+      "context": {
+        "maxOutput": 10,
+        "sizes": []
+      },
+      "releasedAt": "2026-12-16"
+    },
+    {
+      "id": "muse-video-2.0",
+      "name": "Muse Video 2",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "audio-in",
+        "video-in",
+        "video-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-16"
+    },
+    {
       "id": "muse-ember-1.1",
       "name": "Muse Ember 1.1",
       "extends": "muse-ember-1.0",
@@ -88,9 +121,6 @@
         "total": 1048576,
         "maxOutput": null
       },
-      "aliases": [
-        "muse-spark-1.3-contributor"
-      ],
       "releasedAt": "2026-09-02"
     },
     {
@@ -138,8 +168,7 @@
       "id": "muse-spark-1.2",
       "extends": "muse-spark-1.1",
       "overrides": {
-        "name": "Muse Spark 1.2",
-        "aliases": ["muse-spark-1.2-contributor"]
+        "name": "Muse Spark 1.2"
       }
     },
     {

@@ -296,3 +296,14 @@ tokens as Decision 1. [Gemini on Google Cloud](https://docs.cloud.google.com/gem
 offers `gemini-decision-2` in Preview, and OpenRouter lists
 [`google/gemini-decision-2`](https://openrouter.ai/api/v1/models/google/gemini-decision-2/endpoints)
 on its Decisions API. Decision 1 remains available.
+
+## December 17, 2026 audit
+
+The [December 16 Gemini API release notes](https://aistudio.google.com/docs/changelog#12-16-2026)
+list `gemini-live-1` and `gemini-live-duplex-1` on the Free and Paid tiers.
+[Live 1](https://aistudio.google.com/docs/models/gemini-live-1.md) supports
+both Live Interactions and BidiGenerateContent, with 131,072 input and 65,536
+output tokens. [Live Duplex 1](https://aistudio.google.com/docs/models/gemini-live-duplex-1.md)
+uses the v1beta Live Interactions endpoint only. It streams audio and video in
+and audio and transcripts out. Its session context is compacted automatically,
+with no fixed token ceiling published.

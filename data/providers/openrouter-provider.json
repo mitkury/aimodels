@@ -6,6 +6,28 @@
   "pricing": {},
   "models": [
     {
+      "creator": "levanto",
+      "include": ["levanto/sage2"]
+    },
+    {
+      "creator": "typesafe",
+      "include": [
+        "jev-1.16.0"
+      ],
+      "idOverrides": {
+        "jev-1.16.0": "typesafe/jev-1.16"
+      }
+    },
+    {
+      "creator": "langchain",
+      "include": [
+        "raven-1"
+      ],
+      "idOverrides": {
+        "raven-1": "langchain/raven-1:free"
+      }
+    },
+    {
       "creator": "magicpath",
       "include": [
         "juice-1"
@@ -179,6 +201,8 @@
     {
       "creator": "meta",
       "include": [
+        "muse-image-2.0",
+        "muse-video-2.0",
         "meta-models/Muse-Spark-Open-816B-A42B",
         "muse-ember-1.1",
         "muse-ember-1.0",
@@ -192,6 +216,8 @@
       "idPrefix": "meta/",
       "idOverrides": {
         "meta-models/Muse-Glimmer-30B": "meta/muse-glimmer-30b",
+        "muse-image-2.0": "meta/muse-image-2",
+        "muse-video-2.0": "meta/muse-video-2",
         "muse-ember-1.0": "meta/muse-ember",
         "muse-wonder-1.0": "meta/muse-wonder",
         "meta-models/Muse-Spark-Open-816B-A42B": "meta/muse-spark-open",
@@ -221,7 +247,6 @@
       "include": [
         "qwen4-max",
         "qwen4-35b-a3b",
-        "Qwen/Qwen3.8-Flash-Next",
         "qwen-audio-3.1-tts-plus",
         "qwen-audio-3.1-tts-flash",
         "qwen-audio-3.1-tts-next",
@@ -240,7 +265,6 @@
         "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice": "qwen/qwen3-tts-1.7b",
         "Qwen/Qwen3.6-35B-A3B": "qwen/qwen3.6-35b-a3b",
         "Qwen/Qwen3.8-27B": "qwen/qwen3.8-27b",
-        "Qwen/Qwen3.8-Flash-Next": "qwen/qwen3.8-flash-next",
         "Qwen/Qwen3.8-2.4T-A95B": "qwen/qwen3.8-2.4t-a95b"
       }
     },
@@ -521,12 +545,14 @@
     {
       "creator": "perplexity",
       "include": [
+        "guardian-1-decider",
         "pplx-decider-v1.3",
         "pplx-decider-flash-v1.3",
         "perplexity-ai/pplx-embed-v2-context-9b",
         "perplexity-ai/pplx-embed-v2-context-0.6b"
       ],
       "idOverrides": {
+        "guardian-1-decider": "perplexity/guardian-1-decider",
         "pplx-decider-v1.3": "perplexity/pplx-decider-v1.3:free",
         "pplx-decider-flash-v1.3": "perplexity/pplx-decider-flash-v1.3:free",
         "perplexity-ai/pplx-embed-v2-context-9b": "perplexity/pplx-embed-v2-context-9b",

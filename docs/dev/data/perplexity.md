@@ -31,3 +31,21 @@ through its embeddings endpoint with a 32,000-token hosted limit. Hugging Face's
 model cards currently show no deployed Inference Provider, and no native
 Perplexity API selector is documented, so neither provider gets an availability
 entry.
+
+## December 17, 2026 audit
+
+The [Guardian API guide](https://docs.perplexity.ai/docs/decisions/guardian)
+documents `guardian-1-decider`, the moving `guardian-decider-latest` alias,
+and accepted `perplexity/` forms. The [OpenRouter endpoint list](https://openrouter.ai/api/v1/models/perplexity/guardian-1-decider/endpoints)
+shows a 262,144-token context for the paid route. Its
+[free variant](https://openrouter.ai/api/v1/models/perplexity/guardian-1-decider:free/endpoints)
+has no active endpoint.
+
+The [Perplexity changelog](https://docs.perplexity.ai/docs/resources/changelog)
+dates the Hydra 1 Flash release to December 16. The [Orchestrator model list](https://docs.perplexity.ai/docs/orchestrator/models)
+confirms `perplexity/hydra-1-flash` and lists
+`perplexity/deepseek-v4.1-flash-1214` as a separate serving route for the
+December 14 checkpoint. The [Orchestrator quickstart](https://docs.perplexity.ai/docs/orchestrator/quickstart)
+specifies a distinct API base for those routes. Hydra is also listed in the
+[Agent API catalog](https://docs.perplexity.ai/docs/agent-api/models) under
+the same selector on the standard Perplexity API base.
