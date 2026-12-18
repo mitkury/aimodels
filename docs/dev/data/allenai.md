@@ -45,3 +45,11 @@ establish public weights. The three dense models produce one normalized vector
 per text at full dimensions of 640, 1,024, and 2,560 respectively, with tested
 32,768-token inputs. Late produces one normalized 128-dimensional vector per
 token and takes up to 8,192 tokens. No hosted selector was verified.
+
+## December 18, 2026 audit
+
+Ai2's [December 16 update](https://huggingface.co/blog/allenai/molmoweb2)
+announces the 2B variant. The [checkpoint](https://huggingface.co/allenai/molmoweb2_2B/commit/bb4520a4705f4635dea74bb83867a1b0682a6d8c)
+provides its final RL weights. [Ollama's model list](https://ollama.com/library/molmoweb2)
+lists the local selectors `molmoweb2:2b`, `molmoweb2:4b`, `molmoweb2:9b`,
+and `molmoweb2:27b`, each with a 256K context and text and image inputs.

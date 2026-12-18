@@ -1,0 +1,25 @@
+{
+  "creator": "sabi",
+  "models": [
+    {
+      "id": "sabicap/sabi-noema-1.5",
+      "name": "Sabi-Noema-1.5",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "img-in",
+        "video-in",
+        "txt-out",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-16"
+    }
+  ]
+}

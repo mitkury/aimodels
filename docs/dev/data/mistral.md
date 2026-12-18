@@ -81,3 +81,20 @@ establish Clipstral as a text, image and video encoder returning normalized
 contains the checkpoint and inference code. The
 [model card](https://docs.mistral.ai/models/mistral-multimodal-embed)
 documents no fixed text context limit. No hosted selector was verified.
+
+## December 18, 2026 audit
+
+The [December 17 API release notes](https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview)
+establish Public Preview for `mistral-5-nano` and `mistral-5-flash`. The
+[Nano card](https://docs.mistral.ai/models/mistral-5-nano) and
+[Flash card](https://docs.mistral.ai/models/mistral-5-flash) list the versioned
+native aliases `mistral-5-0-nano` and `mistral-5-0-flash`. Both accept text
+and images, with a 1,048,576-token window and 262,144-token output ceiling.
+
+The matching [Nano weight upload](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/commit/9cd610c3f4de49ebdaed5ca745acee74757713d6)
+and [Flash weight upload](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/commit/9f04c09b0444936bcae65aff4709310582a5650a)
+publish full checkpoints under the Mistral 5 Ecosystem Open-Weight License.
+OpenRouter lists [`mistralai/mistral-5-nano`](https://openrouter.ai/api/v1/models/mistralai/mistral-5-nano/endpoints)
+and [`mistralai/mistral-5-flash`](https://openrouter.ai/api/v1/models/mistralai/mistral-5-flash/endpoints).
+[Vercel AI Gateway](https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway)
+uses `mistral/mistral-5-nano` and `mistral/mistral-5-flash`.

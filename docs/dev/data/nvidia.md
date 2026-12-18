@@ -106,3 +106,9 @@ OpenRouter lists active
 [`nvidia/nemotron-3.5-decision-8b`](https://openrouter.ai/api/v1/models/nvidia/nemotron-3.5-decision-8b/endpoints)
 and [`nvidia/nemotron-3.5-decision-8b:free`](https://openrouter.ai/api/v1/models/nvidia/nemotron-3.5-decision-8b:free/endpoints)
 routes.
+
+## December 18, 2026 audit
+
+[Ollama](https://ollama.com/library/nemotron-3.5-decision) documents
+`nemotron-3.5-decision:8b` for local inference on the System One endpoint,
+with a 128K context and structured decisions from text input.

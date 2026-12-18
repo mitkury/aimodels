@@ -1,4 +1,10 @@
 {
+  "sabi": {
+    "name": "Sabi",
+    "websiteUrl": "https://www.sabi.com",
+    "country": "USA",
+    "founded": 2024
+  },
   "levanto": {
     "name": "Levanto Labs",
     "websiteUrl": "https://levanto.ai",

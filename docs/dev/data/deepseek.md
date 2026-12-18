@@ -174,3 +174,11 @@ both confirm the exact serverless selector
 `deepseek-ai/DeepSeek-V4.1-Flash-1214`. Together lists FP4 and
 1,000,000 context tokens. Baseten documents image input and four reasoning
 effort settings.
+
+## December 18, 2026 audit
+
+Together's [December 17 changelog](https://docs.together.ai/docs/changelog)
+announces `deepseek-ai/DeepSeek-V4.1-Flash-1214-fast`, a distinct NVFP4
+serverless tier with a 1,000,000-token context. Its [serverless catalog](https://docs.together.ai/docs/serverless/models)
+also lists `deepseek-ai/DeepSeek-V4.1-Flash-1214-spot` as a separate chat route
+with a 1,048,576-token context. The base 1214 route remains listed.

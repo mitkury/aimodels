@@ -2,6 +2,25 @@
   "creator": "google",
   "models": [
     {
+      "id": "google/embeddinggemma-biomed",
+      "name": "EmbeddingGemma for Biomedicine",
+      "license": "health-ai-developer-foundations",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "audio-in",
+        "vec-out"
+      ],
+      "context": {
+        "type": "embedding",
+        "total": 8192,
+        "dimensions": 768,
+        "embeddingType": "multimodal",
+        "normalized": true
+      },
+      "releasedAt": "2026-12-16"
+    },
+    {
       "id": "gemini-live-1",
       "name": "Gemini Live 1",
       "license": "proprietary",
@@ -342,6 +361,7 @@
         "audio-in",
         "audio-out",
         "video-in",
+        "video-out",
         "fn-out",
         "reason"
       ],
@@ -356,7 +376,18 @@
       "id": "gemini-3.8-live-extended-thinking",
       "extends": "gemini-3.8-live",
       "overrides": {
-        "name": "Gemini 3.8 Live Extended Thinking"
+        "name": "Gemini 3.8 Live Extended Thinking",
+        "capabilities": [
+          "chat",
+          "txt-in",
+          "txt-out",
+          "img-in",
+          "audio-in",
+          "audio-out",
+          "video-in",
+          "fn-out",
+          "reason"
+        ]
       },
       "releasedAt": "2026-09-15"
     },

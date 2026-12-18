@@ -8,6 +8,7 @@
     {
       "creator": "meta",
       "include": [
+        "muse-realtime-voice-1.0",
         "muse-image-2.0",
         "muse-video-2.0",
         "muse-ember-1.1",

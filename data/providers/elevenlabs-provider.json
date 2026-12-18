@@ -6,7 +6,7 @@
   "models": [
     {
       "creator": "elevenlabs",
-      "include": ["eleven_voice_changer_v2"]
+      "include": ["eleven_voice_changer_v2", "eleven_lipsync_v1"]
     }
   ]
 }

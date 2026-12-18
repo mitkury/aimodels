@@ -9,6 +9,7 @@
       "creator": "google",
       "include": "all",
       "exclude": [
+        "google/embeddinggemma-biomed",
         "google/embeddinggemma-2",
         "gemini-3-pro-preview",
         "gemini-4-argon",

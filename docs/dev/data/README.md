@@ -57,6 +57,7 @@ metadata. Read the page that matches the model file being changed:
 - [RadixArk](./radixark.md)
 - [Recraft](./recraft.md)
 - [Recursive Superintelligence](./recursive.md)
+- [Sabi](./sabi.md)
 - [Salesforce](./salesforce.md)
 - [Sakana AI](./sakana.md)
 - [Sandflow](./sandflow.md)
@@ -434,3 +435,22 @@ Checked the OpenAI, Claude Platform, Gemini API, xAI, DeepSeek, Model
 Studio, Mistral, OpenRouter, Bedrock, Together, Groq, and Ollama public
 sources. Direct requests to some AWS and Alibaba documentation returned
 HTTP 403, so the audit also used indexed copies of their official pages.
+
+## December 18, 2026 audit
+
+Rechecked from December 15 at 13:20 UTC. Added the Mistral 5 previews, Muse
+Realtime Voice, Eleven Lipsync, EmbeddingGemma for Biomedicine, Granite
+Switch 4.2 Preview, and Sabi-Noema-1.5. Verified the Gemini 3.8 Live Cloud
+route and the downloadable Hydra 1 Flash checkpoint. Also added Ai2's
+MolmoWeb 2 2B weights, Ollama routes for MolmoWeb 2, Nemotron 3.5 Decision
+and Clef 2, and Together's Fast and Spot routes for DeepSeek Flash 1214.
+
+Apple published [FLiTo weights](https://huggingface.co/apple/FLiTo/commit/71f2c7acec78052066baf44b5d54f5b305ed76d7).
+The image-to-3D checkpoint is outside the catalog's supported output
+modalities. Stability's [Signature Models API](https://docs.stability.ai/release-notes)
+serves customer-specific fine-tunes through the existing Stable Audio API.
+Neither establishes a new cataloged route.
+
+Direct requests to some provider docs were denied. Indexed first-party
+pages supplied coverage for Claude Platform, Model Studio, Bedrock, Groq,
+and Together.

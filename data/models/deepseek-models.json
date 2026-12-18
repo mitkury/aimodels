@@ -2,6 +2,24 @@
   "creator": "deepseek",
   "models": [
     {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
+      "extends": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "overrides": {
+        "name": "DeepSeek V4.1 Flash 1214 Fast",
+        "capabilities": ["chat", "txt-in", "txt-out", "json-out", "fn-out", "reason"],
+        "context": {"type": "token", "total": 1000000, "maxOutput": null}
+      }
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+      "extends": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "overrides": {
+        "name": "DeepSeek V4.1 Flash 1214 Spot",
+        "capabilities": ["chat", "txt-in", "txt-out"],
+        "context": {"type": "token", "total": 1048576, "maxOutput": null}
+      }
+    },
+    {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:batch",
       "extends": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "overrides": {

@@ -2,6 +2,22 @@
   "creator": "elevenlabs",
   "models": [
     {
+      "id": "eleven_lipsync_v1",
+      "name": "Eleven Lipsync",
+      "license": "proprietary",
+      "capabilities": [
+        "video-in",
+        "audio-in",
+        "video-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-17"
+    },
+    {
       "id": "eleven_voice_changer_v2",
       "name": "ElevenLabs Voice Changer v2",
       "license": "proprietary",

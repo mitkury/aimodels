@@ -2,6 +2,54 @@
   "creator": "mistral",
   "models": [
     {
+      "id": "mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "license": "mistral-5-ecosystem-open-weight-license",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "img-in",
+        "txt-out",
+        "fn-out",
+        "json-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": 262144
+      },
+      "aliases": [
+        "mistral-5-0-nano",
+        "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      ],
+      "releasedAt": "2026-12-17"
+    },
+    {
+      "id": "mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "license": "mistral-5-ecosystem-open-weight-license",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "img-in",
+        "txt-out",
+        "fn-out",
+        "json-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": 262144
+      },
+      "aliases": [
+        "mistral-5-0-flash",
+        "mistralai/NemoChonk-Flash-422B-A24B-Preview"
+      ],
+      "releasedAt": "2026-12-17"
+    },
+    {
       "id": "mistralai/Mistral-Multimodal-Embed-1B",
       "name": "Mistral Multimodal Embed 1B (Clipstral)",
       "license": "apache-2.0",

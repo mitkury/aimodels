@@ -307,3 +307,19 @@ output tokens. [Live Duplex 1](https://aistudio.google.com/docs/models/gemini-li
 uses the v1beta Live Interactions endpoint only. It streams audio and video in
 and audio and transcripts out. Its session context is compacted automatically,
 with no fixed token ceiling published.
+
+## December 18, 2026 audit
+
+[Google's release](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)
+and the [EmbeddingGemma for Biomedicine card](https://huggingface.co/google/embeddinggemma-biomed)
+identify `google/embeddinggemma-biomed`. It emits normalized 768-dimensional
+embeddings and uses an 8,192-token context. The model card documents text,
+image, and inherited unadapted audio inputs. The repository lists weights
+and requires accepting the Health AI Developer Foundations terms before
+downloading. The gated revision history could not be read without credentials.
+
+[Google Cloud's endpoint catalog](https://docs.cloud.google.com/gemini/platform/resources/locations)
+and [live model guide](https://docs.cloud.google.com/gemini/platform/models/guides/gemini-3-8-live)
+verify `gemini-3.8-live` on Gemini Enterprise Agent Platform with optional
+synchronized avatar video output. The existing Extended Thinking record
+retains its previously verified modalities.

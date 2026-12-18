@@ -24,7 +24,8 @@
     {
       "id": "perplexity/hydra-1-flash",
       "name": "Perplexity Hydra 1 Flash",
-      "license": "proprietary",
+      "license": "mit",
+      "aliases": ["perplexity-ai/hydra-1-flash"],
       "capabilities": [
         "chat",
         "txt-in",

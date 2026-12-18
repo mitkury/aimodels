@@ -115,3 +115,13 @@ endpoint lists verify `meta/muse-image-2` and `meta/muse-video-2`. The
 [Meta's API pricing and availability page](https://dev.meta.ai/docs/pricing-rate-limits)
 now lists Standard as the only Model API mode and limits Contributor mode to
 Muse Code subscriptions. The two Spark Contributor API aliases were removed.
+
+## December 18, 2026 audit
+
+[Meta's December 17 launch](https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice)
+and [API guide](https://dev.meta.ai/docs/muse-realtime-voice) verify
+`muse-realtime-voice-1.0` at `wss://api.meta.ai/v1/voice/realtime`. The model
+streams audio in and audio with transcripts out, with a 60-minute session
+limit. Tool execution and deeper reasoning are delegated to another model or
+the caller's agent. [Vercel AI Gateway](https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway)
+serves `meta/muse-realtime-voice-1.0`.

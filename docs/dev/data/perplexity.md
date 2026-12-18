@@ -49,3 +49,11 @@ December 14 checkpoint. The [Orchestrator quickstart](https://docs.perplexity.ai
 specifies a distinct API base for those routes. Hydra is also listed in the
 [Agent API catalog](https://docs.perplexity.ai/docs/agent-api/models) under
 the same selector on the standard Perplexity API base.
+
+## December 18, 2026 audit
+
+Perplexity's [Hydra 1 Flash model card](https://huggingface.co/perplexity-ai/hydra-1-flash)
+and [December 16 weight release](https://huggingface.co/perplexity-ai/hydra-1-flash/commit/09377a56dce44570986d58af58847e72b4a653cc)
+publish the merged FP8-GPTQ weights under MIT. The catalog records the
+checkpoint identifier `perplexity-ai/hydra-1-flash` and the updated license
+on the existing API model. The prior serving IDs remain documented.

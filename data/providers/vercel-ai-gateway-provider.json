@@ -5,6 +5,11 @@
   "apiDocsUrl": "https://vercel.com/docs/ai-gateway/sdks-and-apis/openai-chat-completions",
   "models": [
     {
+      "creator": "mistral",
+      "include": ["mistral-5-nano", "mistral-5-flash"],
+      "idPrefix": "mistral/"
+    },
+    {
       "creator": "typesafe",
       "include": [
         "jev-1.16.0"
@@ -37,7 +42,7 @@
     },
     {
       "creator": "meta",
-      "include": ["muse-image-2.0", "muse-video-2.0", "muse-ember-1.1"],
+      "include": ["muse-realtime-voice-1.0", "muse-image-2.0", "muse-video-2.0", "muse-ember-1.1"],
       "idPrefix": "meta/"
     },
     {

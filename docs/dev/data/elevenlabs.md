@@ -14,3 +14,11 @@ sets `model_id` to `eleven_voice_changer_v2` at the
 [ElevenLabs documents](https://elevenlabs.io/docs/overview/capabilities/voice-changer)
 audio input and output, with a five-minute input segment limit. The API
 defaults to the older `eleven_english_sts_v2` if the model ID is omitted.
+
+## December 18, 2026 audit
+
+The [December 17 launch](https://elevenlabs.io/blog/eleven-lipsync) and
+[API quickstart](https://elevenlabs.io/docs/eleven-api/guides/cookbooks/lipsync)
+verify `eleven_lipsync_v1` at `POST /v1/lipsync`. It synchronizes video
+with the original audio or a replacement track. The limit is 60 minutes at
+1080p and below, or 15 minutes at higher resolutions up to 4K.

@@ -416,6 +416,8 @@
     {
       "creator": "mistral",
       "include": [
+        "mistral-5-nano",
+        "mistral-5-flash",
         "mistral-large-4",
         "mistral-medium-3-5",
         "mistral-small-2603",
@@ -425,6 +427,8 @@
         "ministral-3b-2512"
       ],
       "idOverrides": {
+        "mistral-5-nano": "mistralai/mistral-5-nano",
+        "mistral-5-flash": "mistralai/mistral-5-flash",
         "mistral-large-4": "mistralai/mistral-large-4-0",
         "mistral-medium-3-5": "mistralai/mistral-medium-3-5",
         "mistral-small-2603": "mistralai/mistral-small-2603",

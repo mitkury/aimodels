@@ -35,7 +35,9 @@
         "deepseek-ai/DeepSeek-V4.1-Flash-1017",
         "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
         "deepseek-ai/DeepSeek-V4.1-Flash-1017-spot",
-        "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214-spot"
       ]
     },
     {

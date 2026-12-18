@@ -86,6 +86,14 @@
       }
     },
     {
+      "id": "allenai/molmoweb2_2B",
+      "extends": "allenai/molmoweb2_4B",
+      "overrides": {
+        "name": "MolmoWeb 2 2B"
+      },
+      "releasedAt": "2026-12-16"
+    },
+    {
       "id": "allenai/molmoweb2_4B",
       "name": "MolmoWeb 2 4B",
       "license": "apache-2.0",

@@ -2,6 +2,23 @@
   "creator": "ibm",
   "models": [
     {
+      "id": "ibm-granite/granite-switch-4.2-preview",
+      "name": "Granite Switch 4.2 Preview",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 131072,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-17"
+    },
+    {
       "id": "ibm-granite/granite-4.1-3b-llmon-preview",
       "name": "Granite 4.1 3B LLMON Preview",
       "license": "apache-2.0",

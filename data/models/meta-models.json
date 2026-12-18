@@ -2,6 +2,22 @@
   "creator": "meta",
   "models": [
     {
+      "id": "muse-realtime-voice-1.0",
+      "name": "Muse Realtime Voice 1.0",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "audio-out",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": 3600,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-17"
+    },
+    {
       "id": "muse-image-2.0",
       "name": "Muse Image 2",
       "license": "proprietary",
