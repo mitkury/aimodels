@@ -2,6 +2,31 @@
   "creator": "google",
   "models": [
     {
+      "id": "gemini-helium",
+      "extends": "gemini-4-hydrogen",
+      "overrides": {
+        "name": "Gemini Helium",
+        "context": {
+          "type": "token",
+          "total": 1048576,
+          "maxOutput": 1048576
+        }
+      },
+      "releasedAt": "2026-12-18"
+    },
+    {
+      "id": "gemini-helium:batch",
+      "extends": "gemini-helium",
+      "overrides": {
+        "name": "Gemini Helium Batch",
+        "context": {
+          "type": "token",
+          "total": 1048576,
+          "maxOutput": 65536
+        }
+      }
+    },
+    {
       "id": "google/embeddinggemma-biomed",
       "name": "EmbeddingGemma for Biomedicine",
       "license": "health-ai-developer-foundations",

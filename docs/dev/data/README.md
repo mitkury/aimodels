@@ -23,6 +23,7 @@ metadata. Read the page that matches the model file being changed:
 - [DeepSeek](./deepseek.md)
 - [ElevenLabs](./elevenlabs.md)
 - [Fish Audio](./fish-audio.md)
+- [General Reasoning](./general-reasoning.md)
 - [Google](./google.md)
 - [HeyGen](./heygen.md)
 - [IBM](./ibm.md)
@@ -34,6 +35,7 @@ metadata. Read the page that matches the model file being changed:
 - [Kimi](./kimi.md)
 - [KittenML](./kittenml.md)
 - [KRAFTON](./krafton.md)
+- [Krea](./krea.md)
 - [Kuaishou Technology](./kuaishou.md)
 - [LangChain](./langchain.md)
 - [Levanto Labs](./levanto.md)
@@ -52,6 +54,7 @@ metadata. Read the page that matches the model file being changed:
 - [Parakeet Inc.](./parakeet.md)
 - [PatientDesk AI (Spero)](./patientdesk.md)
 - [Perplexity](./perplexity.md)
+- [Prime Intellect](./prime-intellect.md)
 - [PrismML](./prismml.md)
 - [Qwen](./qwen.md)
 - [RadixArk](./radixark.md)
@@ -454,3 +457,25 @@ Neither establishes a new cataloged route.
 Direct requests to some provider docs were denied. Indexed first-party
 pages supplied coverage for Claude Platform, Model Studio, Bedrock, Groq,
 and Together.
+
+## December 19, 2026 audit
+
+Rechecked from December 16 at 13:35 UTC. Added Gemini Helium, GPT-Live 1.2,
+Seedance 2.6, and verified routes for the updated Doubao Seed Evolving and
+DeepSeek Flash 1214 tiers. Added the Glimmer 1.5, INTELLECT-4, Cascade-3,
+and Relic weight releases and the missing Vercel Raven 1 route. Added
+StepAudio 3's four production selectors and verified Runway and Inworld
+serving routes.
+
+Thinking Machines' [Inkling Interaction release](https://thinkingmachines.ai/news/inkling-interaction/)
+limits API access to design partners. No public serving selector was found.
+Amazon's [Chronos-3-Synth checkpoint](https://huggingface.co/amazon/chronos-3-synth-large)
+is a time-series forecaster, a modality outside the catalog schema.
+[Together](https://docs.together.ai/docs/changelog) removed Beam 1.0 from
+serverless while retaining dedicated deployment. The catalog had no
+serverless mapping to remove.
+
+Checked the OpenAI, Claude Platform, Gemini, xAI, DeepSeek, Model Studio,
+Mistral, OpenRouter, Bedrock, Together, Groq, and Ollama catalogs. Direct
+requests to several hosting docs returned HTTP 403, so the audit used
+indexed first-party pages for those sources.

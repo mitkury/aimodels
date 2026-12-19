@@ -1,0 +1,30 @@
+{
+  "creator": "prime-intellect",
+  "models": [
+    {
+      "id": "PrimeIntellect/INTELLECT-4",
+      "name": "INTELLECT-4",
+      "license": "mit",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": 131072
+      },
+      "releasedAt": "2026-12-18"
+    },
+    {
+      "id": "PrimeIntellect/INTELLECT-4-free",
+      "extends": "PrimeIntellect/INTELLECT-4",
+      "overrides": {
+        "name": "INTELLECT-4 Free"
+      }
+    }
+  ]
+}

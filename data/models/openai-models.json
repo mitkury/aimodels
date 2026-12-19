@@ -2,6 +2,23 @@
   "creator": "openai",
   "models": [
     {
+      "id": "gpt-live-1.2",
+      "extends": "gpt-live-1",
+      "overrides": {
+        "name": "GPT-Live 1.2",
+        "capabilities": [
+          "chat",
+          "txt-in",
+          "txt-out",
+          "audio-in",
+          "audio-out",
+          "video-in",
+          "fn-out"
+        ]
+      },
+      "releasedAt": "2026-12-18"
+    },
+    {
       "id": "gpt-6.3-astra",
       "extends": "gpt-6.2-astra",
       "overrides": {

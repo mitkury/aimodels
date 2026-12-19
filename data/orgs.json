@@ -1,4 +1,22 @@
 {
+  "prime-intellect": {
+    "name": "Prime Intellect",
+    "websiteUrl": "https://www.primeintellect.ai",
+    "country": "USA",
+    "founded": 2023
+  },
+  "general-reasoning": {
+    "name": "General Reasoning",
+    "websiteUrl": "https://www.gr.inc",
+    "country": "GBR",
+    "founded": 2025
+  },
+  "krea": {
+    "name": "Krea",
+    "websiteUrl": "https://www.krea.ai",
+    "country": "USA",
+    "founded": 2022
+  },
   "sabi": {
     "name": "Sabi",
     "websiteUrl": "https://www.sabi.com",

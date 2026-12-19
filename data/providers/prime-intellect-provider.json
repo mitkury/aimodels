@@ -1,0 +1,15 @@
+{
+  "id": "prime-intellect",
+  "name": "Prime Intellect",
+  "apiUrl": "https://api.pinference.ai/api/v1",
+  "apiDocsUrl": "https://docs.primeintellect.ai/inference",
+  "models": [
+    {
+      "creator": "prime-intellect",
+      "include": [
+        "PrimeIntellect/INTELLECT-4",
+        "PrimeIntellect/INTELLECT-4-free"
+      ]
+    }
+  ]
+}

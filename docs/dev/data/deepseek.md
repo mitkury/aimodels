@@ -182,3 +182,13 @@ announces `deepseek-ai/DeepSeek-V4.1-Flash-1214-fast`, a distinct NVFP4
 serverless tier with a 1,000,000-token context. Its [serverless catalog](https://docs.together.ai/docs/serverless/models)
 also lists `deepseek-ai/DeepSeek-V4.1-Flash-1214-spot` as a separate chat route
 with a 1,048,576-token context. The base 1214 route remains listed.
+
+## December 19, 2026 audit
+
+The [Volcano Ark catalog](https://docs.volcengine.com/docs/ark/model-list?lang=en)
+and [BytePlus ModelArk catalog](https://docs.byteplus.com/en/docs/modelark/model-list)
+list `deepseek-v4-1-flash-261214` and
+`deepseek-v4-1-flash-economy-261214`. The
+[BytePlus release notes](https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-release-announcement)
+identify the two routes as using the same checkpoint with separate capacity
+and pricing. The economy selector extends the existing 1214 record.

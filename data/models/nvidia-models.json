@@ -2,6 +2,24 @@
   "creator": "nvidia",
   "models": [
     {
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "name": "Nemotron-Labs Cascade-3 30B A3B",
+      "license": "openmdw-1.1",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-18"
+    },
+    {
       "id": "nvidia/nemotron-3.5-decision-8b",
       "name": "NVIDIA Nemotron 3.5 Decision 8B",
       "license": "openmdw-1.1",

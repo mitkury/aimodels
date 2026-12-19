@@ -30,3 +30,11 @@ The Thinker accepts text and speech, reasons over a 262,144-token context,
 and returns text or tool calls. ATD classifies turns from streaming speech.
 The published voice-agent stack also uses a separate TTS model for audio
 output. Both checkpoint records are for self-hosting.
+
+## December 19, 2026 audit
+
+Fish Audio's [developer catalog](https://fish.audio/app/developers/) and
+[Drama 3 launch](https://fish.audio/blog/fish-audio-drama-3/) verify native
+TTS selectors `s2.1-pro` and `drama-3`. The December 17
+[Runway changelog](https://docs.dev.runwayml.com/changelog/) adds them as
+`fish_s2_1_pro` and `fish_drama_3`, with 5,000-character limits on Runway.

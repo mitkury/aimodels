@@ -2,6 +2,13 @@
   "creator": "deepseek",
   "models": [
     {
+      "id": "deepseek-v4-1-flash-economy-261214",
+      "extends": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "overrides": {
+        "name": "DeepSeek V4.1 Flash 1214 Economy"
+      }
+    },
+    {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
       "extends": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "overrides": {

@@ -9,6 +9,7 @@
       "creator": "nvidia",
       "include": "all",
       "exclude": [
+        "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
         "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
         "nvidia/nemotron-3.5-decision-8b:free",

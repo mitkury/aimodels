@@ -125,3 +125,21 @@ streams audio in and audio with transcripts out, with a 60-minute session
 limit. Tool execution and deeper reasoning are delegated to another model or
 the caller's agent. [Vercel AI Gateway](https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway)
 serves `meta/muse-realtime-voice-1.0`.
+
+## December 19, 2026 audit
+
+[Meta's December 18 release](https://research.meta.ai/blog/muse-glimmer-1-5)
+and [model documentation](https://dev.meta.ai/docs/muse-glimmer) establish
+Muse Glimmer 1.5 with text, image, and video inputs, reasoning, tool calls,
+and a 1,048,576-token context. The
+[Apache-2.0 weight upload](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/commit/e1a4fc2f5a3efc1f167d4146ce521a2ecf64c48a)
+publishes the complete `meta-models/Muse-Glimmer-1.5-30B` checkpoint.
+Alternative quantizations serve the same model, and draft checkpoints are
+speculative decoding companions.
+
+[OpenRouter](https://openrouter.ai/api/v1/models/meta/muse-glimmer-1.5/endpoints)
+serves `meta/muse-glimmer-1.5` via Inworld. [Ollama](https://ollama.com/library/muse-glimmer-1.5)
+documents the local `muse-glimmer-1.5` selector with text and images.
+
+[Inworld's model card](https://inworld.ai/models/inworld-models-muse-glimmer-1-5)
+also documents the native `inworld/models/muse-glimmer-1.5` serving ID.

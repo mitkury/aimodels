@@ -1,0 +1,14 @@
+{
+  "id": "krea",
+  "name": "Krea",
+  "apiUrl": "https://api.krea.ai/generate",
+  "apiDocsUrl": "https://www.krea.ai/app/api/models/image/krea/krea-3/api",
+  "models": [
+    {
+      "creator": "krea",
+      "include": [
+        "image/krea/krea-3"
+      ]
+    }
+  ]
+}

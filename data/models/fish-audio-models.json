@@ -2,6 +2,34 @@
   "creator": "fish-audio",
   "models": [
     {
+      "id": "drama-3",
+      "name": "Fish Audio Drama 3",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "s2.1-pro",
+      "name": "Fish Audio S2.1 Pro",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
       "id": "fishaudio/realtime1-mini-thinker",
       "name": "Fish Audio Realtime1-Mini Thinker",
       "license": "fish-audio-community-license-v1.1",

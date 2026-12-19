@@ -72,3 +72,16 @@ OpenRouter's APIs list active
 and [transcription endpoints](https://openrouter.ai/api/v1/models/stepfun/stepaudio-3-asr-max/endpoints)
 with the respective `stepfun/stepaudio-3-tts` and `stepfun/stepaudio-3-asr-max`
 selectors. December 15 is OpenRouter listing evidence.
+
+## December 19, 2026 audit
+
+The [StepAudio 3 release notice](https://platform.stepfun.ai/docs/en/announcements/stepaudio-3-release)
+dates general availability to December 18 and verifies `stepaudio-3-chat`,
+`stepaudio-3-realtime`, `stepaudio-3-gen`, and `stepaudio-3-music`. The
+[Chat and Realtime guide](https://platform.stepfun.ai/docs/en/guides/models/stepaudio-3-realtime)
+distinguishes audio and text input with text-only replies from the
+full-duplex API. The respective
+[Gen](https://platform.stepfun.ai/docs/en/guides/models/stepaudio-3-gen) and
+[Music](https://platform.stepfun.ai/docs/en/guides/models/stepaudio-3-music)
+cards document text/audio inputs and audio output. The preview selectors are
+scheduled to stop working on December 31 (UTC+8).

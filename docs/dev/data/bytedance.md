@@ -53,3 +53,22 @@ verify `doubao-seed-2-2-turbo-261215` with 1,048,576 context and 262,144
 output tokens. The [usage guide](https://ark.volcengine.com/region:cn-beijing/docs/coze-seed-2-2-turbo)
 also documents the separate `coze-2-2-turbo-261215` selector with the same
 limits, and verifies text, image, video, and audio inputs and tool calling.
+
+## December 19, 2026 audit
+
+[Volcano Ark's release log](https://console.volcengine.com/ark/region:cn-beijing/docs/model-release-announcement)
+lists `doubao-seedance-2-6-261215`. The [model catalog](https://docs.volcengine.com/docs/ark/model-list?lang=en)
+documents 4–30 second clips at 24 fps, up to 4K. The
+[BytePlus release log](https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-release-announcement)
+uses `dreamina-seedance-2-6-261215`. [Vercel](https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway)
+and [OpenRouter](https://openrouter.ai/api/v1/models/bytedance/seedance-2.6/endpoints)
+serve `bytedance/seedance-2.6`.
+
+Volcano Ark's [current model catalog](https://console.volcengine.com/ark/region:cn-beijing/docs/model-list)
+also verifies the previously missing rolling `doubao-seed-evolving`
+selector. The December update adds audio input. Its API card documents
+text, image, audio, and video inputs and a 1,048,576-token context with up to
+262,144 output tokens.
+
+[Runway's December 18 changelog](https://docs.dev.runwayml.com/changelog/)
+lists `seedance2_6` as a separate provider route with multimodal references.

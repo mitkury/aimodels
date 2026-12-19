@@ -1,0 +1,17 @@
+{
+  "id": "inworld",
+  "name": "Inworld Inference",
+  "apiUrl": "https://api.inworld.ai/v1",
+  "apiDocsUrl": "https://docs.inworld.ai/router/responses",
+  "models": [
+    {
+      "creator": "meta",
+      "include": [
+        "meta-models/Muse-Glimmer-1.5-30B"
+      ],
+      "idOverrides": {
+        "meta-models/Muse-Glimmer-1.5-30B": "inworld/models/muse-glimmer-1.5"
+      }
+    }
+  ]
+}

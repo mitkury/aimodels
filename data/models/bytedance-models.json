@@ -2,6 +2,21 @@
   "creator": "bytedance",
   "models": [
     {
+      "id": "doubao-seed-evolving",
+      "name": "Doubao Seed Evolving",
+      "license": "proprietary",
+      "capabilities": ["chat", "txt-in", "img-in", "audio-in", "video-in", "txt-out", "reason"],
+      "context": {"type": "token", "total": 1048576, "maxOutput": 262144}
+    },
+    {
+      "id": "doubao-seedance-2-6-261215",
+      "extends": "doubao-seedance-2-5-flash-261115",
+      "overrides": {
+        "name": "Seedance 2.6"
+      },
+      "releasedAt": "2026-12-18"
+    },
+    {
       "id": "doubao-seed-2-2-turbo-261215",
       "name": "Seed 2.2 Turbo",
       "license": "proprietary",

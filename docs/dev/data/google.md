@@ -323,3 +323,20 @@ and [live model guide](https://docs.cloud.google.com/gemini/platform/models/guid
 verify `gemini-3.8-live` on Gemini Enterprise Agent Platform with optional
 synchronized avatar video output. The existing Extended Thinking record
 retains its previously verified modalities.
+
+## December 19, 2026 audit
+
+The [December 18 Gemini API changelog](https://aistudio.google.com/docs/changelog#12-18-2026)
+and [Helium card](https://aistudio.google.com/docs/models/gemini-helium)
+verify `gemini-helium` for Interactions and GenerateContent. It accepts text,
+image, video, audio, and documents. Its shared context is 1,048,576 tokens,
+with a 65,536-token default output cap and a higher configurable cap subject
+to the shared context. [Google Cloud](https://docs.cloud.google.com/gemini/platform/models/gemini/helium)
+also lists `gemini-helium`. Hydrogen remains listed.
+
+[OpenRouter's standard route](https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints)
+and [batch route](https://openrouter.ai/api/v1/models/google/gemini-helium:batch/endpoints)
+use `google/gemini-helium` and `google/gemini-helium:batch`. The batch
+endpoint advertises 65,536 output tokens. Native Batch uses the same
+canonical model ID. [Vercel AI Gateway](https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway)
+uses `google/gemini-helium`.

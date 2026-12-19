@@ -6,13 +6,25 @@
   "pricing": {},
   "models": [
     {
+      "creator": "deepseek",
+      "include": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "deepseek-v4-1-flash-economy-261214"
+      ],
+      "idOverrides": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214": "deepseek-v4-1-flash-261214"
+      }
+    },
+    {
       "creator": "bytedance",
       "include": [
+        "doubao-seedance-2-6-261215",
         "doubao-seed-audio-1-5-261128",
         "doubao-seedance-2-5-flash-261115",
         "doubao-seedream-5-5-261028"
       ],
       "idOverrides": {
+        "doubao-seedance-2-6-261215": "dreamina-seedance-2-6-261215",
         "doubao-seed-audio-1-5-261128": "dola-seed-audio-1-5-261128",
         "doubao-seedream-5-5-261028": "dola-seedream-5-5-261028",
         "doubao-seedance-2-5-flash-261115": "dreamina-seedance-2-5-flash-261115"

@@ -29,3 +29,10 @@ The Vercel AI Gateway [model list](https://ai-gateway.vercel.sh/v1/models)
 and its [HappyWan](https://vercel.com/ai-gateway/models/alibaba/happywan)
 and [HappyWan Prime](https://vercel.com/ai-gateway/models/alibaba/happywan-prime)
 pages verify `alibaba/happywan` and `alibaba/happywan-prime`.
+
+## December 19, 2026 audit
+
+[Runway's December 18 changelog](https://docs.dev.runwayml.com/changelog/)
+and [model catalog](https://docs.dev.runwayml.com/guides/models/)
+verify `happywan_prime`, now with 4K SDR and HDR on its video endpoints.
+The model is mapped to the existing `happywan-prime` record.

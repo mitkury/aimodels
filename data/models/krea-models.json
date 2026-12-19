@@ -1,0 +1,23 @@
+{
+  "creator": "krea",
+  "models": [
+    {
+      "id": "image/krea/krea-3",
+      "name": "Krea 3",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "img-out"
+      ],
+      "context": {
+        "maxOutput": 1,
+        "sizes": [
+          "1K",
+          "2K"
+        ]
+      },
+      "releasedAt": "2026-10-15"
+    }
+  ]
+}

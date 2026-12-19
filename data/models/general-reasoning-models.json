@@ -1,0 +1,22 @@
+{
+  "creator": "general-reasoning",
+  "models": [
+    {
+      "id": "relic-y2k-20b-chat",
+      "aliases": ["GeneralReasoning/Relic-Y2K-20B-Chat"],
+      "name": "Relic Y2K 20B Chat",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "fn-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 131072,
+        "maxOutput": null
+      }
+    }
+  ]
+}

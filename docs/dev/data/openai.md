@@ -179,3 +179,14 @@ Google Cloud and Bedrock document text and image input.
 The same OpenAI changelog documents restricted Responses API access for
 `gpt-6.3-astra-healthcare`, `gpt-6.1-terra-healthcare`, and
 `gpt-6-luna-healthcare`.
+
+## December 19, 2026 audit
+
+The [December 18 OpenAI API changelog](https://developers.openai.com/api/docs/changelog)
+and [GPT-Live-1.2 card](https://developers.openai.com/api/docs/models/gpt-live-1.2)
+verify `gpt-live-1.2` on Live sessions. It adds camera video input over
+WebRTC alongside audio and text. The model card gives no fixed native
+token ceiling. [OpenRouter's realtime alpha](https://openrouter.ai/openai/gpt-live-1.2)
+lists `openai/gpt-live-1.2` with a narrower text-and-audio route. The
+[endpoint list](https://openrouter.ai/api/v1/models/openai/gpt-live-1.2/endpoints)
+shows an active OpenAI endpoint.

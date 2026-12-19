@@ -1,0 +1,46 @@
+{
+  "id": "runway",
+  "name": "Runway Dev",
+  "apiUrl": "https://api.dev.runwayml.com/v1",
+  "apiDocsUrl": "https://docs.dev.runwayml.com/guides/models/",
+  "models": [
+    {
+      "creator": "bytedance",
+      "include": [
+        "doubao-seedance-2-6-261215"
+      ],
+      "idOverrides": {
+        "doubao-seedance-2-6-261215": "seedance2_6"
+      }
+    },
+    {
+      "creator": "alibaba-cloud",
+      "include": [
+        "happywan-prime"
+      ],
+      "idOverrides": {
+        "happywan-prime": "happywan_prime"
+      }
+    },
+    {
+      "creator": "krea",
+      "include": [
+        "image/krea/krea-3"
+      ],
+      "idOverrides": {
+        "image/krea/krea-3": "krea_image_3"
+      }
+    },
+    {
+      "creator": "fish-audio",
+      "include": [
+        "s2.1-pro",
+        "drama-3"
+      ],
+      "idOverrides": {
+        "s2.1-pro": "fish_s2_1_pro",
+        "drama-3": "fish_drama_3"
+      }
+    }
+  ]
+}

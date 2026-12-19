@@ -7,7 +7,7 @@
   "models": [
     {
       "creator": "fish-audio",
-      "include": ["s3-pro", "transcribe-2-pro", "transcribe-stream-2"]
+      "include": ["s2.1-pro", "drama-3", "s3-pro", "transcribe-2-pro", "transcribe-stream-2"]
     }
   ]
 }

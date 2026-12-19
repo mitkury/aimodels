@@ -6,8 +6,20 @@
   "pricing": {},
   "models": [
     {
+      "creator": "deepseek",
+      "include": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "deepseek-v4-1-flash-economy-261214"
+      ],
+      "idOverrides": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214": "deepseek-v4-1-flash-261214"
+      }
+    },
+    {
       "creator": "bytedance",
       "include": [
+        "doubao-seed-evolving",
+        "doubao-seedance-2-6-261215",
         "doubao-seed-2-2-turbo-261215",
         "coze-2-2-turbo-261215",
         "doubao-seed-audio-1-5-261128",

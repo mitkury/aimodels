@@ -2,6 +2,76 @@
   "creator": "stepfun",
   "models": [
     {
+      "id": "stepaudio-3-chat",
+      "name": "StepAudio 3 Chat",
+      "license": "proprietary",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "audio-in",
+        "txt-out",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-18"
+    },
+    {
+      "id": "stepaudio-3-realtime",
+      "name": "StepAudio 3 Realtime",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "audio-in",
+        "txt-out",
+        "audio-out",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-18"
+    },
+    {
+      "id": "stepaudio-3-gen",
+      "name": "StepAudio 3 Gen",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "audio-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-18"
+    },
+    {
+      "id": "stepaudio-3-music",
+      "name": "StepAudio 3 Music",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "audio-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-18"
+    },
+    {
       "id": "stepaudio-3-tts",
       "name": "StepAudio 3 TTS",
       "license": "proprietary",

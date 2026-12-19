@@ -112,3 +112,12 @@ routes.
 [Ollama](https://ollama.com/library/nemotron-3.5-decision) documents
 `nemotron-3.5-decision:8b` for local inference on the System One endpoint,
 with a 128K context and structured decisions from text input.
+
+## December 19, 2026 audit
+
+[NVIDIA's December 18 release](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/)
+and [checkpoint upload](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/commit/6598d93a669a652e2bf48e651adb8e2e45bd227c)
+verify `nvidia/Nemotron-Labs-Cascade-3-30B-A3B` under OpenMDW 1.1.
+The [model card](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)
+documents a 1,048,576-token configuration limit, text, tool calling, and
+thinking and instruct modes. No NVIDIA NIM selector was verified.

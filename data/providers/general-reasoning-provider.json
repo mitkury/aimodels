@@ -1,0 +1,14 @@
+{
+  "id": "general-reasoning",
+  "name": "General Reasoning",
+  "apiUrl": "https://api.gr.inc/v1",
+  "apiDocsUrl": "https://www.gr.inc/releases/relic#api",
+  "models": [
+    {
+      "creator": "general-reasoning",
+      "include": [
+        "relic-y2k-20b-chat"
+      ]
+    }
+  ]
+}

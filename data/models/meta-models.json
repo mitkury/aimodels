@@ -2,6 +2,26 @@
   "creator": "meta",
   "models": [
     {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "name": "Muse Glimmer 1.5 30B",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "fn-out",
+        "reason",
+        "img-in",
+        "video-in"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-18"
+    },
+    {
       "id": "muse-realtime-voice-1.0",
       "name": "Muse Realtime Voice 1.0",
       "license": "proprietary",

@@ -12,6 +12,7 @@
     {
       "creator": "google",
       "include": [
+        "gemini-helium",
         "gemini-4-neon-cyber-permissive",
         "gemini-3.8-live",
         "gemini-nano-banana-3",
