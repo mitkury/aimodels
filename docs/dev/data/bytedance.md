@@ -72,3 +72,15 @@ text, image, audio, and video inputs and a 1,048,576-token context with up to
 
 [Runway's December 18 changelog](https://docs.dev.runwayml.com/changelog/)
 lists `seedance2_6` as a separate provider route with multimodal references.
+
+## December 20, 2026 audit
+
+The [BytePlus model card](https://ai.byteplus.com/ark/region:ap-southeast-1/model/detail?Id=dreamina-seedance-2-6-flash)
+identifies Seedance 2.6 Flash as `dreamina-seedance-2-6-flash-261215` and
+specifies 4–30 second clips at 24 fps in 720p and 1080p. The
+[BeatAPI changelog](https://beatapi.io/changelog) and
+[request reference](https://docs.beatapi.io/api-reference/video-api/seedance-2-6)
+establish the December 19 launch of `seedance-2.6` and `seedance-2.6-flash`
+on BeatAPI. The [BytePlus usage guide](https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seedance-2-5-and-2-6)
+and [Volcano Ark usage guide](https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh)
+still describe Flash access as forthcoming, so Flash is mapped to BeatAPI.

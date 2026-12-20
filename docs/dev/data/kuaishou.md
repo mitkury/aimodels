@@ -12,3 +12,9 @@ documents the restricted beta at `api-singapore.klingai.com`. It uses
 `kling-4.5-preview` in the text-to-video, image-to-video, and draft-to-video
 request paths. The preview supports synchronized audio and video output,
 480p drafts and 1080p final video, with up to 45 seconds of generation.
+
+## December 20, 2026 audit
+
+The [Vercel AI Gateway release](https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway)
+and [model-list API](https://ai-gateway.vercel.sh/v1/models) verify
+`klingai/kling-4.5-preview`, with 1080p or 480p draft video and native audio.

@@ -58,8 +58,22 @@
     },
     {
       "creator": "meta",
-      "include": ["muse-realtime-voice-1.0", "muse-image-2.0", "muse-video-2.0", "muse-ember-1.1"],
-      "idPrefix": "meta/"
+      "include": [
+        "meta-models/Muse-Glimmer-1.5-30B",
+        "muse-realtime-voice-1.0",
+        "muse-image-2.0",
+        "muse-video-2.0",
+        "muse-ember-1.1"
+      ],
+      "idPrefix": "meta/",
+      "idOverrides": {
+        "meta-models/Muse-Glimmer-1.5-30B": "meta/muse-glimmer-1.5"
+      }
+    },
+    {
+      "creator": "kuaishou",
+      "include": ["kling-4.5-preview"],
+      "idPrefix": "klingai/"
     },
     {
       "creator": "black-forest-labs",

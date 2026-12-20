@@ -98,3 +98,10 @@ OpenRouter lists [`mistralai/mistral-5-nano`](https://openrouter.ai/api/v1/model
 and [`mistralai/mistral-5-flash`](https://openrouter.ai/api/v1/models/mistralai/mistral-5-flash/endpoints).
 [Vercel AI Gateway](https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway)
 uses `mistral/mistral-5-nano` and `mistral/mistral-5-flash`.
+
+## December 20, 2026 audit
+
+Ollama's local catalog lists [`mistral-5-nano`](https://ollama.com/library/mistral-5-nano/tags)
+and [`mistral-5-flash`](https://ollama.com/library/mistral-5-flash/tags).
+Both selectors resolve to downloadable default model manifests in the Ollama
+registry.

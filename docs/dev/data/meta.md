@@ -143,3 +143,9 @@ documents the local `muse-glimmer-1.5` selector with text and images.
 
 [Inworld's model card](https://inworld.ai/models/inworld-models-muse-glimmer-1-5)
 also documents the native `inworld/models/muse-glimmer-1.5` serving ID.
+
+## December 20, 2026 audit
+
+The [Vercel AI Gateway release](https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway)
+and [model-list API](https://ai-gateway.vercel.sh/v1/models) document
+`meta/muse-glimmer-1.5` as a hosted selector.
