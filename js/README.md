@@ -4,14 +4,16 @@ A normalized catalog of AI models, creators, and inference providers. The packag
 includes model capabilities, context windows, aliases, provider availability,
 and provider-specific ID translation. It works in Node.js, browsers, and Deno.
 
+[Search aimodels.dev](https://aimodels.dev) · [Compare models](https://aimodels.dev/compare) · [Models with image input](https://aimodels.dev/models?capabilities=img-in)
+
+The website tracks the latest validated catalog. This package contains a
+snapshot from the time of release.
+
 ## Use cases
 
-aimodels is useful when you need to programmatically access info about AI models and their capabilities. It's ideal for frameworks or applications that interact with different models, need to run inference across various providers or show info about models in the UI.
-
-aimodels powers: 
-- [aimodels.dev](https://aimodels.dev) - a website about AI models
-- [aiwrapper](https://github.com/mitkury/aiwrapper) - an AI wrapper for running AI models
-- [Sila](https://github.com/silaorg/sila) - an open alternative to ChatGPT
+Build a model picker, enable image uploads for compatible models or translate a
+canonical ID into the ID expected by a provider. [AIWrapper](https://github.com/mitkury/aiwrapper)
+and [Sila](https://github.com/silaorg/sila) use this catalog.
 
 ## Installation
 

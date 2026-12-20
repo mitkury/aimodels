@@ -1,7 +1,7 @@
 {
   "name": "aimodels",
   "version": "0.7.1",
-  "description": "A collection of AI model specifications across different providers",
+  "description": "AI model catalog with capabilities, context windows and model IDs for each inference provider",
   "type": "module",
   "main": "dist/index.js",
   "module": "dist/index.js",
@@ -44,6 +44,9 @@
     "models",
     "ai models",
     "llm",
+    "model-catalog",
+    "multimodal",
+    "inference-providers",
     "machine-learning",
     "specifications",
     "openai",
@@ -60,7 +63,7 @@
   "bugs": {
     "url": "https://github.com/mitkury/aimodels/issues"
   },
-  "homepage": "https://github.com/mitkury/aimodels#readme",
+  "homepage": "https://aimodels.dev",
   "engines": {
     "deno": ">=1.40.0"
   },

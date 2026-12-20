@@ -1,12 +1,18 @@
 # AIModels
 
-AIModels is a normalized catalog of AI models, creators, and inference providers. One shared data set is shipped through three packages:
+AIModels is a catalog of AI models, their creators and inference providers. Use it to find models by capability, compare context windows and look up the exact model ID an API expects.
+
+[Search the catalog](https://aimodels.dev) · [Compare models](https://aimodels.dev/compare) · [Models with image input](https://aimodels.dev/models?capabilities=img-in) · [Release feed (RSS)](https://aimodels.dev/releases.xml)
+
+Automated checks help us find new releases. We verify model IDs against [first-party sources](./docs/dev/data/README.md). The website updates when changes to this repository pass validation. Each package contains a snapshot of the catalog at release time.
+
+## Packages
 
 - JavaScript/TypeScript: [`aimodels`](https://www.npmjs.com/package/aimodels)
 - Python: [`aimodels.dev`](https://pypi.org/project/aimodels.dev/)
 - Rust: [`aimodels`](https://crates.io/crates/aimodels)
 
-The catalog is also the source of truth for [aimodels.dev](https://aimodels.dev), [AIWrapper](https://github.com/mitkury/aiwrapper), and [Sila](https://github.com/silaorg/sila).
+[AIWrapper](https://github.com/mitkury/aiwrapper) and [Sila](https://github.com/silaorg/sila) also use this catalog.
 
 ## Design
 

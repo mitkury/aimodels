@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "aimodels.dev"
 version = "0.7.1"
-description = "A collection of AI model specifications across different providers"
+description = "AI model catalog with capabilities, context windows and model IDs for each inference provider"
 readme = "README.md"
 requires-python = ">=3.8"
 license = "MIT"
@@ -17,6 +17,9 @@ keywords = [
     "models",
     "ai models",
     "llm",
+    "model-catalog",
+    "multimodal",
+    "inference-providers",
     "machine-learning",
     "specifications",
     "openai",
@@ -36,7 +39,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/mitkury/aimodels#readme"
+Homepage = "https://aimodels.dev"
+"Compare models" = "https://aimodels.dev/compare"
+"Model providers" = "https://aimodels.dev/providers"
 Repository = "https://github.com/mitkury/aimodels.git"
 Issues = "https://github.com/mitkury/aimodels/issues"
 

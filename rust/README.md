@@ -4,6 +4,11 @@ A normalized catalog of AI models, creators, and inference providers for Rust.
 The crate includes model capabilities, context windows, aliases, provider
 availability, and provider-specific ID translation.
 
+[Search aimodels.dev](https://aimodels.dev) · [Compare models](https://aimodels.dev/compare) · [Models with image input](https://aimodels.dev/models?capabilities=img-in)
+
+The website tracks the latest validated catalog. This crate contains a
+snapshot from the time of release.
+
 The catalog is embedded at compile time from the same data as the
 [`aimodels`](https://www.npmjs.com/package/aimodels) npm package and the
 [`aimodels.dev`](https://pypi.org/project/aimodels.dev/) Python package. It
