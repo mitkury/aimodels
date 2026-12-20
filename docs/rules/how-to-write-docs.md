@@ -1,10 +1,5 @@
 # How to write docs
 
-Keep documentation plain, direct, and lightly formatted. Avoid deep heading
-trees, repeated instructions, and prose that merely restates the code.
-
-Use explicit names. Link to the authoritative document instead of copying it.
-
 Put information where it belongs:
 
 - root `README.md`: product purpose, public shape, and basic development

@@ -24,13 +24,13 @@ Omit an uncertain field and record the missing evidence instead.
 - Do not publish packages, tag releases, or modify downstream repositories unless
   the user explicitly asks.
 
-Use the explicit actions in `docs/actions-for-agents/` when the user invokes
-them. Use the working rules in `docs/rules/` for commits, reviews, architecture,
-and documentation.
-
 ## Verification
 
 There is no package manager at the repository root.
+
+For catalog relationships, test the invariant in the validator or across the
+catalog. Avoid tests that depend on file order. For public behavior, follow
+the [package parity requirements](architecture.md#package-parity).
 
 For catalog or JavaScript changes:
 

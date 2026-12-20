@@ -14,22 +14,15 @@ put detailed guidance in the folders below.
 - [Creator sources](./dev/data/README.md): official sources used to maintain
   model data.
 
-## Actions for AI agents
-
-These are short, explicit modes of work that a user can invoke by filename or
-intent:
-
-- [Commit](./actions-for-agents/commit.md)
-- [Less retarded](./actions-for-agents/less-retarded.md)
-- [Red/green TDD](./actions-for-agents/red-green-tdd.md)
-- [Tidy](./actions-for-agents/tidy.md)
-
 ## Working rules
 
-- [How to architect](./rules/how-to-architect.md)
-- [How to commit](./rules/how-to-commit.md)
-- [How to review](./rules/how-to-review.md)
-- [How to write docs](./rules/how-to-write-docs.md)
+Use [AIRul rules](../vendor/airul/README.md#rules) and
+[actions](../vendor/airul/README.md#actions) with the
+[catalog and package checks](dev/rules-for-ai.md#verification).
+
+- [Commit scopes](rules/how-to-commit.md)
+- [Catalog and package review](rules/how-to-review.md)
+- [Documentation layout and model examples](rules/how-to-write-docs.md)
 
 ## Proposals
 

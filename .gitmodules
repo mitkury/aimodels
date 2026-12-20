@@ -1,0 +1,3 @@
+[submodule "vendor/airul"]
+	path = vendor/airul
+	url = https://github.com/mitkury/airul.git

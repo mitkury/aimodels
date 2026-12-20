@@ -1,21 +1,6 @@
 # Git commits
 
-Review the actual diff before staging. Preserve unrelated dirty work and stage
-only files that belong to the requested change.
-
-Use imperative mood with a short scope prefix:
-
-```text
-data: add Grok voice models
-docs: add catalog maintenance guide
-fix(python): preserve variant release dates
-tests: cover alias resolution
-ci: update package verification
-deps: update schema tooling
-dev: add local catalog audit command
-```
-
-Use these scopes:
+Use a short prefix such as `data: add Grok voice models`.
 
 - `data` for models, providers, organizations, and catalog source updates
 - `docs` for documentation-only changes
@@ -26,6 +11,4 @@ Use these scopes:
 - `deps` for dependency updates
 - `dev` for maintainer tooling
 
-Before committing, run the checks relevant to the files changed. For changes
-that affect shared behavior, verify every package. Push only when the user asks
-for it or the active action explicitly includes pushing.
+For changes that affect shared behavior, [verify every package](../dev/rules-for-ai.md#verification).
