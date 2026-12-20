@@ -9,6 +9,30 @@ fn loads_the_embedded_catalog() {
 }
 
 #[test]
+fn resolves_gemini_live_on_google_and_vercel() {
+    for id in ["gemini-live-1", "gemini-live-duplex-1"] {
+        let model = models().id(id).unwrap();
+        assert!(model.can(&[
+            Capability::AudioIn,
+            Capability::AudioOut,
+            Capability::VideoIn,
+            Capability::FnOut
+        ]));
+        assert_eq!(model.can(&[Capability::TxtIn]), id == "gemini-live-1");
+        assert_eq!(model.id_for("google"), Some(id));
+        let gateway_id = format!("google/{id}");
+        assert_eq!(model.id_for("vercel-ai-gateway"), Some(gateway_id.as_str()));
+        assert_eq!(
+            models()
+                .from_provider_id("vercel-ai-gateway", &gateway_id)
+                .unwrap()
+                .id(),
+            id
+        );
+    }
+}
+
+#[test]
 fn resolves_canonical_ids_for_each_provider() {
     let model = models().id("gpt-5.1").expect("gpt-5.1");
 

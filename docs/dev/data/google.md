@@ -308,6 +308,10 @@ uses the v1beta Live Interactions endpoint only. It streams audio and video in
 and audio and transcripts out. Its session context is compacted automatically,
 with no fixed token ceiling published.
 
+[Vercel AI Gateway](https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway)
+offers both models through its realtime API as `google/gemini-live-1` and
+`google/gemini-live-duplex-1`.
+
 ## December 18, 2026 audit
 
 [Google's release](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)

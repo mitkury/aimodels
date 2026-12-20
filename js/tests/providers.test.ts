@@ -29,6 +29,15 @@ describe('AI Providers Specific Tests', () => {
   });
 
   describe('Provider Model Offerings', () => {
+    it.each(['gemini-live-1', 'gemini-live-duplex-1'])('resolves %s on Google and Vercel', id => {
+      const model = models.id(id);
+      expect(model?.can('audio-in', 'audio-out', 'video-in', 'fn-out')).toBe(true);
+      expect(model?.can('txt-in')).toBe(id === 'gemini-live-1');
+      expect(model?.idFor('google')).toBe(id);
+      expect(model?.idFor('vercel-ai-gateway')).toBe(`google/${id}`);
+      expect(models.fromProviderId('vercel-ai-gateway', `google/${id}`)).toBe(model);
+    });
+
     it('tests the number of models per provider', () => {
       // Create a map of provider -> number of models
       const providerModelCounts = providers.map(provider => {

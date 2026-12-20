@@ -389,6 +389,17 @@ def test_gemini_38_live_capability_boundaries():
     assert models.id("gemini-3.8-flash").context.total == 1048576
 
 
+def test_gemini_live_on_google_and_vercel():
+    for model_id in ("gemini-live-1", "gemini-live-duplex-1"):
+        model = models.id(model_id)
+        assert model.can("audio-in", "audio-out", "video-in", "fn-out")
+        assert model.can("txt-in") == (model_id == "gemini-live-1")
+        assert model.id_for("google") == model_id
+        gateway_id = f"google/{model_id}"
+        assert model.id_for("vercel-ai-gateway") == gateway_id
+        assert models.from_provider_id("vercel-ai-gateway", gateway_id) is model
+
+
 def test_gpt_live_does_not_inherit_backend_metadata():
     model = models.id("gpt-live-1")
     assert model.can("chat", "audio-in", "audio-out", "fn-out")
