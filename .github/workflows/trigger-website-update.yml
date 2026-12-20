@@ -1,50 +1,31 @@
-name: Trigger Website Update
+name: Notify website of catalog pushes
 
 on:
-  # Trigger on new releases
-  release:
-    types: [published]
-  # Trigger on package publish
+  push:
+    branches: [main]
   workflow_dispatch:
-    inputs:
-      version:
-        description: 'Version to notify website about (e.g., 0.4.1)'
-        required: true
-        default: ''
+
+permissions: {}
 
 jobs:
-  notify-website:
+  notify:
+    if: github.repository == 'mitkury/aimodels' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 3
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-      
-      - name: Get package version
-        id: package-version
+      - name: Request a sync of AIModels main
+        env:
+          GH_TOKEN: ${{ secrets.REPO_ACCESS_TOKEN }}
         run: |
-          if [ "${{ github.event_name }}" == "release" ]; then
-            # Extract version from the release tag
-            VERSION=${GITHUB_REF#refs/tags/v}
-            VERSION=${VERSION#refs/tags/}
-            # Remove 'v' prefix if present
-            VERSION=${VERSION#v}
-          else
-            # Use the manually provided version
-            VERSION="${{ github.event.inputs.version }}"
-            if [ -z "$VERSION" ]; then
-              # If no version provided, get it from package.json
-              VERSION=$(node -p "require('./js/package.json').version")
-            fi
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::REPO_ACCESS_TOKEN is unavailable. The website's scheduled sync remains active."
+            exit 1
           fi
-          echo "version=$VERSION" >> $GITHUB_OUTPUT
-      
-      - name: Trigger website update workflow
-        uses: peter-evans/repository-dispatch@v2
-        with:
-          token: ${{ secrets.REPO_ACCESS_TOKEN }}
-          repository: mitkury/aimodels-website
-          event-type: aimodels-package-updated
-          client-payload: |
-            {
-              "version": "${{ steps.package-version.outputs.version }}"
-            } 
+          for delay in 0 5 20; do
+            sleep "$delay"
+            if gh api --method POST repos/mitkury/aimodels-website/dispatches \
+              -f event_type=aimodels-main-updated; then
+              exit 0
+            fi
+          done
+          exit 1
