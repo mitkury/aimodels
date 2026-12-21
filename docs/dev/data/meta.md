@@ -149,3 +149,11 @@ also documents the native `inworld/models/muse-glimmer-1.5` serving ID.
 The [Vercel AI Gateway release](https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway)
 and [model-list API](https://ai-gateway.vercel.sh/v1/models) document
 `meta/muse-glimmer-1.5` as a hosted selector.
+
+## December 21, 2026 audit
+
+[Microsoft's December 18 announcement](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry/4582214)
+and [Foundry partner model catalog](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners#meta-superintelligence-labs)
+establish the public-preview catalog selectors `muse-wonder-1.0`,
+`muse-spark-1.3`, and `muse-ember-1.1`. The Foundry deployments take
+text and image input and use the name of the deployment at runtime.

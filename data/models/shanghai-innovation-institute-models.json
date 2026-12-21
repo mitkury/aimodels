@@ -2,6 +2,20 @@
   "creator": "shanghai-innovation-institute",
   "models": [
     {
+      "id": "nex-agi/Nex-IC",
+      "name": "Nex-IC",
+      "license": "mit",
+      "capabilities": ["chat", "txt-in", "img-in", "txt-out", "reason", "fn-out"],
+      "context": {"type": "token", "total": 262144, "maxOutput": null}
+    },
+    {
+      "id": "nex-agi/Nex-IC-Flash",
+      "name": "Nex-IC Flash",
+      "license": "qwen-community-1.0",
+      "capabilities": ["chat", "txt-in", "img-in", "txt-out", "reason", "fn-out"],
+      "context": {"type": "token", "total": 262144, "maxOutput": null}
+    },
+    {
       "id": "OpenMOSS-Team/ETA0-27B",
       "name": "ETA0 27B",
       "license": "apache-2.0",

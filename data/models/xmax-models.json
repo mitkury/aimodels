@@ -1,0 +1,21 @@
+{
+  "creator": "xmax",
+  "models": [
+    {
+      "id": "x2.2",
+      "name": "Xmax X2.2",
+      "license": "proprietary",
+      "capabilities": ["txt-in", "img-in", "video-in", "video-out"],
+      "context": {"type": "token", "total": null, "maxOutput": null},
+      "releasedAt": "2026-12-10"
+    },
+    {
+      "id": "x2.2-flash",
+      "extends": "x2.2",
+      "overrides": {
+        "name": "Xmax X2.2 Flash"
+      },
+      "releasedAt": "2026-12-10"
+    }
+  ]
+}

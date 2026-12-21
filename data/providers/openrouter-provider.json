@@ -6,6 +6,13 @@
   "pricing": {},
   "models": [
     {
+      "creator": "shanghai-innovation-institute",
+      "include": ["nex-agi/Nex-IC"],
+      "idOverrides": {
+        "nex-agi/Nex-IC": "nex-agi/nex-ic"
+      }
+    },
+    {
       "creator": "prime-intellect",
       "include": [
         "PrimeIntellect/INTELLECT-4",

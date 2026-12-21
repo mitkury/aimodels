@@ -1,4 +1,16 @@
 {
+  "apus": {
+    "name": "APUS AI",
+    "websiteUrl": "https://www.apusai.com",
+    "country": "CHN",
+    "founded": 2014
+  },
+  "xmax": {
+    "name": "Xmax AI",
+    "websiteUrl": "https://xmax.ai",
+    "country": "CHN",
+    "founded": 2024
+  },
   "prime-intellect": {
     "name": "Prime Intellect",
     "websiteUrl": "https://www.primeintellect.ai",

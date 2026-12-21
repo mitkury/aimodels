@@ -190,3 +190,9 @@ token ceiling. [OpenRouter's realtime alpha](https://openrouter.ai/openai/gpt-li
 lists `openai/gpt-live-1.2` with a narrower text-and-audio route. The
 [endpoint list](https://openrouter.ai/api/v1/models/openai/gpt-live-1.2/endpoints)
 shows an active OpenAI endpoint.
+
+## December 21, 2026 audit
+
+Microsoft's [December 18 Foundry launch](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real-time-voice/4583700)
+documents `gpt-live-1.2` through Azure OpenAI Realtime. Live video uses
+WebRTC. Applications use the name of their Foundry deployment at runtime.

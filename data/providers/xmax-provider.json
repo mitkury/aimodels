@@ -1,0 +1,6 @@
+{
+  "id": "xmax",
+  "name": "Xmax AI",
+  "apiUrl": "https://api.xmax.ai/open/api/v1",
+  "apiDocsUrl": "https://platform.xmax.ai/docs/capabilities/realtime-video"
+}

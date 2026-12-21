@@ -1,0 +1,12 @@
+{
+  "creator": "apus",
+  "models": [
+    {
+      "id": "apus-ailab/APUS-Reflex4-10M",
+      "name": "APUS Reflex4-10M",
+      "license": "apache-2.0",
+      "capabilities": ["txt-in", "img-in", "video-in", "txt-out", "reason"],
+      "context": {"type": "token", "total": 1048576, "maxOutput": null}
+    }
+  ]
+}
