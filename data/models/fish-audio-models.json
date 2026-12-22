@@ -2,6 +2,21 @@
   "creator": "fish-audio",
   "models": [
     {
+      "id": "realtime-1-mini",
+      "name": "Fish Audio Realtime1-Mini",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "audio-out",
+        "fn-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
       "id": "drama-3",
       "name": "Fish Audio Drama 3",
       "license": "proprietary",

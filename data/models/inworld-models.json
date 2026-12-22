@@ -1,0 +1,41 @@
+{
+  "creator": "inworld",
+  "models": [
+    {
+      "id": "inworld/inworld-stt-1.5",
+      "name": "Inworld Realtime STT 1.5",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-17"
+    },
+    {
+      "id": "inworld-tts-2",
+      "name": "Inworld Realtime TTS 2",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "inworld-tts-2-flash",
+      "extends": "inworld-tts-2",
+      "overrides": {
+        "name": "Inworld Realtime TTS 2 Flash"
+      }
+    }
+  ]
+}

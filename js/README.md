@@ -36,7 +36,7 @@ console.log(visionModelsFromOpenAI.map(model => model.name));
 // Example output: ["GPT-6.3 Astra", ...]
 
 // 3. Check if a specific model can process images
-const model = models.id('gpt-6.3-astra');
+const model = models.id('claude-opus-5-6');
 if (model?.canSee()) {
   console.log(`${model.name} can process images`);
   // Enable image upload in your UI
@@ -84,12 +84,12 @@ models.fromCreator('meta')     // Find models by creator
 models.withMinContext(32768)   // Find models with at least this context size
 
 // Model lookup
-models.id('gpt-6.3-astra')     // Find a specific model by ID
+models.id('claude-opus-5-6')     // Find a specific model by ID
 
 // Resolve canonical IDs at the provider boundary
-models.id('gpt-6.3-astra')?.idFor('openrouter')
-models.resolveModelIdForProvider('gpt-6.3-astra', 'openrouter')
-models.fromProviderId('openrouter', 'openai/gpt-6.3-astra')
+models.id('claude-opus-5-6')?.idFor('openrouter')
+models.resolveModelIdForProvider('claude-opus-5-6', 'openrouter')
+models.fromProviderId('openrouter', 'anthropic/claude-opus-5.6')
 ```
 
 ## Features

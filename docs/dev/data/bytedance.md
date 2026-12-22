@@ -84,3 +84,8 @@ establish the December 19 launch of `seedance-2.6` and `seedance-2.6-flash`
 on BeatAPI. The [BytePlus usage guide](https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seedance-2-5-and-2-6)
 and [Volcano Ark usage guide](https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh)
 still describe Flash access as forthcoming, so Flash is mapped to BeatAPI.
+
+## December 22, 2026 audit
+
+[OpenRouter's all-modality model list](https://openrouter.ai/api/v1/models?output_modalities=all)
+adds `bytedance/seedance-2.6-flash` for the existing Flash model.

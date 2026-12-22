@@ -8,7 +8,12 @@
     {
       "creator": "mistral",
       "include": "all",
-      "exclude": ["mistral-ocr-4-0", "mistralai/Mistral-Multimodal-Embed-1B"]
+      "exclude": [
+        "voxtral-mini-transcribe-3-1:batch",
+        "voxtral-small-transcribe-3-1:batch",
+        "mistral-ocr-4-0",
+        "mistralai/Mistral-Multimodal-Embed-1B"
+      ]
     },
     {
       "creator": "deepseek",

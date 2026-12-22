@@ -1,0 +1,19 @@
+{
+  "id": "deepgram",
+  "name": "Deepgram",
+  "apiUrl": "https://api.deepgram.com",
+  "apiDocsUrl": "https://developers.deepgram.com/docs/models-languages-overview",
+  "models": [
+    {
+      "creator": "deepgram",
+      "include": [
+        "nova-3",
+        "nova-3-medical",
+        "flux-general-en-v1.0",
+        "flux-general-multi-v1.0",
+        "flux-general-en-v1.5",
+        "flux-general-multi-v1.5"
+      ]
+    }
+  ]
+}

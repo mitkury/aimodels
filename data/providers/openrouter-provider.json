@@ -6,6 +6,32 @@
   "pricing": {},
   "models": [
     {
+      "creator": "tbc",
+      "include": [
+        "tbc/mischief-2"
+      ]
+    },
+    {
+      "creator": "inworld",
+      "include": [
+        "inworld/inworld-stt-1.5",
+        "inworld-tts-2",
+        "inworld-tts-2-flash"
+      ],
+      "idOverrides": {
+        "inworld-tts-2": "inworld/inworld-tts-2",
+        "inworld-tts-2-flash": "inworld/inworld-tts-2-flash"
+      }
+    },
+    {
+      "creator": "subq",
+      "include": [
+        "subq-savant-1.5",
+        "subq-snap-1.3"
+      ],
+      "idPrefix": "subquadratic/"
+    },
+    {
       "creator": "shanghai-innovation-institute",
       "include": ["nex-agi/Nex-IC"],
       "idOverrides": {
@@ -136,6 +162,8 @@
     {
       "creator": "anthropic",
       "include": [
+        "claude-opus-5-6",
+        "claude-sonnet-5-6",
         "claude-fable-5-2",
         "claude-haiku-5-5",
         "claude-sonnet-5-5",
@@ -155,6 +183,8 @@
       ],
       "idPrefix": "anthropic/",
       "idOverrides": {
+        "claude-opus-5-6": "anthropic/claude-opus-5.6",
+        "claude-sonnet-5-6": "anthropic/claude-sonnet-5.6",
         "claude-fable-5-2": "anthropic/claude-fable-5.2",
         "claude-fable-5-1": "anthropic/claude-fable-5.1",
         "claude-opus-4-8": "anthropic/claude-opus-4.8",
@@ -439,6 +469,11 @@
     {
       "creator": "mistral",
       "include": [
+        "voxtral-mini-transcribe-3-1",
+        "voxtral-small-transcribe-3-1",
+        "voxtral-mini-tts-3-1",
+        "voxtral-mini-transcribe-3-1:batch",
+        "voxtral-small-transcribe-3-1:batch",
         "mistral-5-nano",
         "mistral-5-flash",
         "mistral-large-4",
@@ -450,6 +485,11 @@
         "ministral-3b-2512"
       ],
       "idOverrides": {
+        "voxtral-mini-transcribe-3-1": "mistralai/voxtral-mini-transcribe-3-1",
+        "voxtral-small-transcribe-3-1": "mistralai/voxtral-small-transcribe-3-1",
+        "voxtral-mini-tts-3-1": "mistralai/voxtral-mini-tts-3-1",
+        "voxtral-mini-transcribe-3-1:batch": "mistralai/voxtral-mini-transcribe-3-1:batch",
+        "voxtral-small-transcribe-3-1:batch": "mistralai/voxtral-small-transcribe-3-1:batch",
         "mistral-5-nano": "mistralai/mistral-5-nano",
         "mistral-5-flash": "mistralai/mistral-5-flash",
         "mistral-large-4": "mistralai/mistral-large-4-0",
@@ -557,6 +597,7 @@
     {
       "creator": "bytedance",
       "include": [
+        "dreamina-seedance-2-6-flash-261215",
         "doubao-seedance-2-6-261215",
         "doubao-seed-audio-1-5-261128",
         "doubao-seed-tts-3.0",
@@ -564,6 +605,7 @@
         "doubao-seedream-5-5-261028"
       ],
       "idOverrides": {
+        "dreamina-seedance-2-6-flash-261215": "bytedance/seedance-2.6-flash",
         "doubao-seedance-2-6-261215": "bytedance/seedance-2.6",
         "doubao-seed-audio-1-5-261128": "bytedance-seed/seed-audio-1-5",
         "doubao-seed-tts-3.0": "bytedance-seed/seed-tts-3-0",

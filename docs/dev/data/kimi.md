@@ -72,3 +72,12 @@ Moonshot records.
 The [Model Studio release log](https://www.alibabacloud.com/help/en/model-studio/newly-released-models)
 documents `kimi-k3.1-pro` for Singapore global deployment on December 8.
 Map the selector to the existing Kimi K3.1 Pro record.
+
+## December 22, 2026 audit
+
+[Kimi Code's model table](https://www.kimi.com/code/docs/en/kimi-code/models.html)
+and [third-party setup guide](https://www.kimi.com/code/docs/en/third-party-tools/claude-code.html)
+document the subscription API selector `k3.2-flash`, with image and video
+input, 1,048,576 context tokens, and configurable reasoning. The
+[launch announcement](https://www.kimi.com/en/blog/kimi-k3-2-flash)
+schedules general Moonshot API access and the weight release separately.

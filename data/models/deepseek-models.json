@@ -2,6 +2,20 @@
   "creator": "deepseek",
   "models": [
     {
+      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
+      "extends": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "overrides": {
+        "name": "DeepSeek V4.1 Flash 1214 Spot on Fireworks"
+      }
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-ultrafast",
+      "extends": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "overrides": {
+        "name": "DeepSeek V4.1 Flash 1214 Ultrafast"
+      }
+    },
+    {
       "id": "deepseek-v4-1-flash-economy-261214",
       "extends": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "overrides": {

@@ -105,3 +105,16 @@ Ollama's local catalog lists [`mistral-5-nano`](https://ollama.com/library/mistr
 and [`mistral-5-flash`](https://ollama.com/library/mistral-5-flash/tags).
 Both selectors resolve to downloadable default model manifests in the Ollama
 registry.
+
+## December 22, 2026 audit
+
+The [December 21 release](https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family)
+establishes four Voxtral 3.1 preview selectors. The [Mini](https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1)
+and [Small](https://docs.mistral.ai/models/voxtral-small-transcribe-3-1)
+offline transcription cards list 64K context. Realtime and TTS limits are
+left unspecified. The [Vercel model list](https://ai-gateway.vercel.sh/v1/models)
+uses `mistral/` and a `-3.1` suffix for all four. OpenRouter's
+[transcription](https://openrouter.ai/api/v1/models?output_modalities=transcription)
+and [speech](https://openrouter.ai/api/v1/models?output_modalities=speech)
+lists verify the two offline transcription models, their separate `:batch`
+selectors, and Mini TTS.

@@ -5,8 +5,19 @@
   "apiDocsUrl": "https://fireworks.ai/models/deepseek-ai/deepseek-v4p1-flash-1214",
   "models": [
     {
+      "creator": "minimax",
+      "include": [
+        "MiniMax-M3.1-Flash",
+        "accounts/fireworks/routers/minimax-m3p1-flash-spot"
+      ],
+      "idOverrides": {
+        "MiniMax-M3.1-Flash": "accounts/fireworks/models/minimax-m3p1-flash"
+      }
+    },
+    {
       "creator": "deepseek",
       "include": [
+        "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
         "deepseek-ai/DeepSeek-V4.1-Flash-1214"
       ],
       "idOverrides": {

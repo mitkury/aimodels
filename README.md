@@ -19,9 +19,9 @@ Automated checks help us find new releases. We verify model IDs against [first-p
 Canonical model identity is independent from the provider that serves it:
 
 ```text
-canonical model: gpt-6.3-astra
-OpenAI API:      gpt-6.3-astra
-OpenRouter API:  openai/gpt-6.3-astra
+canonical model: claude-opus-5-6
+Claude API:      claude-opus-5-6
+OpenRouter API:  anthropic/claude-opus-5.6
 ```
 
 Model files describe what a model is. Provider files describe where it is available and translate the canonical ID when an API expects a prefix, dated snapshot, or other provider-specific form.
@@ -29,28 +29,28 @@ Model files describe what a model is. Provider files describe where it is availa
 ```ts
 import { models } from 'aimodels';
 
-const model = models.id('gpt-6.3-astra');
-model?.idFor('openrouter'); // openai/gpt-6.3-astra
+const model = models.id('claude-opus-5-6');
+model?.idFor('openrouter'); // anthropic/claude-opus-5.6
 
-models.fromProviderId('openrouter', 'openai/gpt-6.3-astra'); // canonical Model
+models.fromProviderId('openrouter', 'anthropic/claude-opus-5.6'); // canonical Model
 ```
 
 ```python
 from aimodels import models
 
-model = models.id("gpt-6.3-astra")
-model.id_for("openrouter")  # openai/gpt-6.3-astra
+model = models.id("claude-opus-5-6")
+model.id_for("openrouter")  # anthropic/claude-opus-5.6
 
-models.from_provider_id("openrouter", "openai/gpt-6.3-astra")
+models.from_provider_id("openrouter", "anthropic/claude-opus-5.6")
 ```
 
 ```rust
 use aimodels::models;
 
-let model = models().id("gpt-6.3-astra").unwrap();
-model.id_for("openrouter"); // Some("openai/gpt-6.3-astra")
+let model = models().id("claude-opus-5-6").unwrap();
+model.id_for("openrouter"); // Some("anthropic/claude-opus-5.6")
 
-models().from_provider_id("openrouter", "openai/gpt-6.3-astra"); // canonical Model
+models().from_provider_id("openrouter", "anthropic/claude-opus-5.6"); // canonical Model
 ```
 
 ## Repository structure

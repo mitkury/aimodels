@@ -1,0 +1,21 @@
+{
+  "creator": "tbc",
+  "models": [
+    {
+      "id": "tbc/mischief-2",
+      "name": "TBC Mischief 2",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "video-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": null,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-21"
+    }
+  ]
+}

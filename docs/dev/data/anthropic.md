@@ -79,3 +79,21 @@ still lists Amazon Bedrock. The [Bedrock model card](https://docs.aws.amazon.com
 documents `us.anthropic.claude-sonnet-4-5-20250929-v1:0` as the US
 inference profile and marks the model Legacy through April 8, 2027 in
 commercial regions.
+
+## December 22, 2026 audit
+
+The [December 21 release notes](https://platform.claude.com/docs/en/release-notes/overview#december-21-2026)
+and cards for [Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/overview)
+and [Sonnet 5.6](https://platform.claude.com/docs/en/models/sonnet-5-6/overview)
+establish `claude-opus-5-6` and `claude-sonnet-5-6`, each with text and image
+input, 1,000,000 context tokens, and 128,000 output tokens. The native
+selectors also apply to Foundry and [Google Cloud Model Garden](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes).
+The [Bedrock documentation](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html)
+and model cards establish Bedrock Runtime availability. The migration guides
+document the global profile selectors `global.anthropic.claude-opus-5-6`
+and `global.anthropic.claude-sonnet-5-6`.
+
+[OpenRouter's model list](https://openrouter.ai/api/v1/models) and
+[Vercel AI Gateway](https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway)
+use `anthropic/claude-opus-5.6` and `anthropic/claude-sonnet-5.6`.
+Vercel also serves a separate `-batch` selector for each.

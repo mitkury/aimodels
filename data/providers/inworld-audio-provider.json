@@ -1,0 +1,16 @@
+{
+  "id": "inworld-audio",
+  "name": "Inworld Speech",
+  "apiUrl": "https://api.inworld.ai",
+  "apiDocsUrl": "https://docs.inworld.ai/models",
+  "models": [
+    {
+      "creator": "inworld",
+      "include": [
+        "inworld/inworld-stt-1.5",
+        "inworld-tts-2",
+        "inworld-tts-2-flash"
+      ]
+    }
+  ]
+}

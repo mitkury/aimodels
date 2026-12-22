@@ -106,3 +106,9 @@ list the pay-as-you-go `MiniMax-M4-Highspeed` selector with the same
 The API reference separately lists `DeepSeek-Flash`, and the
 [model catalog](https://platform.minimax.io/docs/guides/models-intro)
 identifies the checkpoint as DeepSeek V4.1 Flash 1214.
+
+## December 22, 2026 audit
+
+[Fireworks' serverless tier table](https://docs.fireworks.ai/guides/spot-serverless)
+documents `accounts/fireworks/models/minimax-m3p1-flash` and
+`accounts/fireworks/routers/minimax-m3p1-flash-spot` as separate selectors.

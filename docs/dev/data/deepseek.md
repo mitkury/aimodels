@@ -192,3 +192,13 @@ list `deepseek-v4-1-flash-261214` and
 [BytePlus release notes](https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-release-announcement)
 identify the two routes as using the same checkpoint with separate capacity
 and pricing. The economy selector extends the existing 1214 record.
+
+## December 22, 2026 audit
+
+[Vercel's Ultrafast model card](https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1214-ultrafast)
+lists `deepseek/deepseek-v4.1-flash-1214-ultrafast` as a separate
+accelerated serving route for the existing 1214 checkpoint.
+
+[Fireworks' serverless tier table](https://docs.fireworks.ai/guides/spot-serverless)
+also verifies its distinct `accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot`
+selector.

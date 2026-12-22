@@ -2,6 +2,26 @@
   "creator": "kimi",
   "models": [
     {
+      "id": "k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "license": "proprietary",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "img-in",
+        "video-in",
+        "txt-out",
+        "reason",
+        "fn-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-22"
+    },
+    {
       "id": "kimi-k3.1-pro",
       "extends": "kimi-k3",
       "overrides": {

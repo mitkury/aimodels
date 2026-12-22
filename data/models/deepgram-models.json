@@ -1,0 +1,111 @@
+{
+  "creator": "deepgram",
+  "models": [
+    {
+      "id": "nova-3",
+      "name": "Deepgram Nova-3",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "nova-3-medical",
+      "name": "Deepgram Nova-3 Medical",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "flux-general-en-v1.0",
+      "name": "Deepgram Flux STT 1.0 English",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": null
+      },
+      "aliases": [
+        "flux-general-en"
+      ]
+    },
+    {
+      "id": "flux-general-multi-v1.0",
+      "name": "Deepgram Flux STT 1.0 Multilingual",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": null
+      },
+      "aliases": [
+        "flux-general-multi"
+      ]
+    },
+    {
+      "id": "flux-tts",
+      "name": "Deepgram Flux TTS",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "aura-2",
+      "name": "Deepgram Aura-2",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "flux-general-en-v1.5",
+      "extends": "flux-general-en-v1.0",
+      "overrides": {
+        "name": "Deepgram Flux STT 1.5 English"
+      },
+      "releasedAt": "2026-12-17"
+    },
+    {
+      "id": "flux-general-multi-v1.5",
+      "extends": "flux-general-multi-v1.0",
+      "overrides": {
+        "name": "Deepgram Flux STT 1.5 Multilingual"
+      },
+      "releasedAt": "2026-12-17"
+    }
+  ]
+}

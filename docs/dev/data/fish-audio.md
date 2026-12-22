@@ -38,3 +38,11 @@ Fish Audio's [developer catalog](https://fish.audio/app/developers/) and
 TTS selectors `s2.1-pro` and `drama-3`. The December 17
 [Runway changelog](https://docs.dev.runwayml.com/changelog/) adds them as
 `fish_s2_1_pro` and `fish_drama_3`, with 5,000-character limits on Runway.
+
+## December 22, 2026 audit
+
+The [Fish Realtime API](https://docs.fish.audio/features/fish-realtime) uses
+`realtime-1-mini` on its full-duplex speech WebSocket. Its
+[realtime agent guide](https://docs.fish.audio/agents/build/realtime-mode)
+documents client-side execution of its tool calls. This hosted voice model
+includes speech output beyond the downloadable Thinker checkpoint.

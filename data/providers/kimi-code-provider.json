@@ -1,0 +1,12 @@
+{
+  "id": "kimi-code",
+  "name": "Kimi Code",
+  "apiUrl": "https://api.kimi.ai/coding/",
+  "apiDocsUrl": "https://www.kimi.com/code/docs/en/third-party-tools/claude-code.html",
+  "models": [
+    {
+      "creator": "kimi",
+      "include": ["k3.2-flash"]
+    }
+  ]
+}

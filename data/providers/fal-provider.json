@@ -1,0 +1,17 @@
+{
+  "id": "fal",
+  "name": "fal",
+  "apiUrl": "https://queue.fal.run",
+  "apiDocsUrl": "https://fal.ai/models/tbc/mischief/mischief-2/image-to-video/api",
+  "models": [
+    {
+      "creator": "tbc",
+      "include": [
+        "tbc/mischief-2"
+      ],
+      "idOverrides": {
+        "tbc/mischief-2": "tbc/mischief/mischief-2/image-to-video"
+      }
+    }
+  ]
+}

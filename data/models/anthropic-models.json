@@ -2,6 +2,36 @@
   "creator": "anthropic",
   "models": [
     {
+      "id": "claude-opus-5-6",
+      "extends": "claude-opus-5-5",
+      "overrides": {
+        "name": "Claude Opus 5.6"
+      },
+      "releasedAt": "2026-12-21"
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "extends": "claude-sonnet-5-5",
+      "overrides": {
+        "name": "Claude Sonnet 5.6"
+      },
+      "releasedAt": "2026-12-21"
+    },
+    {
+      "id": "claude-opus-5-6:batch",
+      "extends": "claude-opus-5-6",
+      "overrides": {
+        "name": "Claude Opus 5.6 Batch"
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6:batch",
+      "extends": "claude-sonnet-5-6",
+      "overrides": {
+        "name": "Claude Sonnet 5.6 Batch"
+      }
+    },
+    {
       "id": "claude-fable-5-2",
       "extends": "claude-fable-5-1",
       "overrides": {

@@ -1,4 +1,22 @@
 {
+  "tbc": {
+    "name": "The Biological Computing Co.",
+    "websiteUrl": "https://www.tbc.co",
+    "country": "USA",
+    "founded": 2022
+  },
+  "inworld": {
+    "name": "Inworld AI",
+    "websiteUrl": "https://inworld.ai",
+    "country": "USA",
+    "founded": 2021
+  },
+  "deepgram": {
+    "name": "Deepgram",
+    "websiteUrl": "https://deepgram.com",
+    "country": "USA",
+    "founded": 2015
+  },
   "apus": {
     "name": "APUS AI",
     "websiteUrl": "https://www.apusai.com",

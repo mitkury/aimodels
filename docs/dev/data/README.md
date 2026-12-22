@@ -22,6 +22,7 @@ metadata. Read the page that matches the model file being changed:
 - [Cohere](./cohere.md)
 - [Decagon](./decagon.md)
 - [DeepSeek](./deepseek.md)
+- [Deepgram](./deepgram.md)
 - [ElevenLabs](./elevenlabs.md)
 - [Fish Audio](./fish-audio.md)
 - [General Reasoning](./general-reasoning.md)
@@ -30,6 +31,7 @@ metadata. Read the page that matches the model file being changed:
 - [IBM](./ibm.md)
 - [Ideogram](./ideogram.md)
 - [ILLUIN Technology](./illuin.md)
+- [Inworld AI](./inworld.md)
 - [JetBrains](./jetbrains.md)
 - [Kakao](./kakao.md)
 - [Kanzhun (Nanbeige LLM Lab)](./kanzhun.md)
@@ -76,6 +78,7 @@ metadata. Read the page that matches the model file being changed:
 - [Subquadratic](./subq.md)
 - [Thinking Machines Lab](./thinkingmachines.md)
 - [Tencent](./tencent.md)
+- [The Biological Computing Co.](./tbc.md)
 - [Tether](./tether.md)
 - [TimeDomain (ACE Music)](./timedomain.md)
 - [T-Tech](./t-tech.md)
@@ -481,3 +484,17 @@ Checked the OpenAI, Claude Platform, Gemini, xAI, DeepSeek, Model Studio,
 Mistral, OpenRouter, Bedrock, Together, Groq, and Ollama catalogs. Direct
 requests to several hosting docs returned HTTP 403, so the audit used
 indexed first-party pages for those sources.
+
+## December 22, 2026 audit
+
+Rechecked from December 19 at 13:48 UTC. Added Claude 5.6, Voxtral 3.1,
+Kimi Code K3.2 Flash, SubQ Savant 1.5, hosted Fish Realtime, Inworld and
+Deepgram audio, TBC Mischief 2, and verified OpenRouter, AI Gateway, and
+Fireworks routes. The creator pages list the exact selectors and sources.
+
+The [GPT-Ada preview](https://deploymentsafety.openai.com/gpt-ada) is
+invitation-only and the public documentation gives no callable selector.
+Liquid's [DFlash2 checkpoint](https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2)
+requires a target model for speculative decoding. OpenRouter's retired
+`microsoft/mai-transcribe-1.5` endpoint returned HTTP 404 and had no mapping
+in the catalog.

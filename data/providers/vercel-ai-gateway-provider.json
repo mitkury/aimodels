@@ -5,6 +5,44 @@
   "apiDocsUrl": "https://vercel.com/docs/ai-gateway/sdks-and-apis/openai-chat-completions",
   "models": [
     {
+      "creator": "deepgram",
+      "include": [
+        "nova-3",
+        "nova-3-medical",
+        "flux-general-en-v1.0",
+        "flux-general-multi-v1.0",
+        "flux-tts",
+        "aura-2"
+      ],
+      "idPrefix": "deepgram/",
+      "idOverrides": {
+        "flux-general-en-v1.0": "deepgram/flux-general-en",
+        "flux-general-multi-v1.0": "deepgram/flux-general-multi"
+      }
+    },
+    {
+      "creator": "subq",
+      "include": [
+        "subq-savant-1.5"
+      ],
+      "idPrefix": "subquadratic/"
+    },
+    {
+      "creator": "anthropic",
+      "include": [
+        "claude-opus-5-6",
+        "claude-sonnet-5-6",
+        "claude-opus-5-6:batch",
+        "claude-sonnet-5-6:batch"
+      ],
+      "idOverrides": {
+        "claude-opus-5-6": "anthropic/claude-opus-5.6",
+        "claude-sonnet-5-6": "anthropic/claude-sonnet-5.6",
+        "claude-opus-5-6:batch": "anthropic/claude-opus-5.6-batch",
+        "claude-sonnet-5-6:batch": "anthropic/claude-sonnet-5.6-batch"
+      }
+    },
+    {
       "creator": "bytedance",
       "include": [
         "doubao-seedance-2-6-261215"
@@ -22,8 +60,21 @@
     },
     {
       "creator": "mistral",
-      "include": ["mistral-5-nano", "mistral-5-flash"],
-      "idPrefix": "mistral/"
+      "include": [
+        "mistral-5-nano",
+        "mistral-5-flash",
+        "voxtral-mini-transcribe-3-1",
+        "voxtral-small-transcribe-3-1",
+        "voxtral-mini-transcribe-realtime-3-1",
+        "voxtral-mini-tts-3-1"
+      ],
+      "idPrefix": "mistral/",
+      "idOverrides": {
+        "voxtral-mini-transcribe-3-1": "mistral/voxtral-mini-transcribe-3.1",
+        "voxtral-small-transcribe-3-1": "mistral/voxtral-small-transcribe-3.1",
+        "voxtral-mini-transcribe-realtime-3-1": "mistral/voxtral-mini-transcribe-realtime-3.1",
+        "voxtral-mini-tts-3-1": "mistral/voxtral-mini-tts-3.1"
+      }
     },
     {
       "creator": "typesafe",
@@ -35,9 +86,11 @@
     {
       "creator": "deepseek",
       "include": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214-ultrafast",
         "deepseek-ai/DeepSeek-V4.1-Flash-1214"
       ],
       "idOverrides": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214-ultrafast": "deepseek/deepseek-v4.1-flash-1214-ultrafast",
         "deepseek-ai/DeepSeek-V4.1-Flash-1214": "deepseek/deepseek-v4.1-flash-1214"
       }
     },
