@@ -124,6 +124,10 @@ def test_inkling_after_together_serverless_retirement():
 
 
 def test_recent_provider_specific_model_ids():
+    inkling = models.id("thinkingmachines/Inkling-Small")
+    assert inkling is not None
+    assert inkling.id_for("openrouter") is None
+
     expected = {
         ("meta-models/Muse-Glimmer-30B", "openrouter"): "meta/muse-glimmer-30b",
         (
@@ -132,9 +136,9 @@ def test_recent_provider_specific_model_ids():
         ): "nvidia/nemotron-3.5-lightning",
         ("Qwen/Qwen3.8-2.4T-A95B", "openrouter"): "qwen/qwen3.8-2.4t-a95b",
         (
-            "thinkingmachines/Inkling-Small",
+            "thinkingmachines/Inkling-Small:batch",
             "openrouter",
-        ): "thinkingmachines/inkling-small",
+        ): "thinkingmachines/inkling-small:batch",
         ("grok-4.6", "openrouter"): "x-ai/grok-4.6",
         ("muse-spark-1.2", "meta"): "muse-spark-1.2",
         ("claude-opus-5", "bedrock"): "anthropic.claude-opus-5",

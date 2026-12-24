@@ -5,6 +5,12 @@
   "apiDocsUrl": "https://deepinfra.com/inclusionAI/LingSante-3.1-air-VL/api",
   "models": [
     {
+      "creator": "tencent",
+      "include": [
+        "tencent/Hy4.1-flash"
+      ]
+    },
+    {
       "creator": "deepseek",
       "include": [
         "deepseek-ai/DeepSeek-V4.1-Flash-1214"

@@ -6,6 +6,12 @@
   "pricing": {},
   "models": [
     {
+      "creator": "microsoft",
+      "include": [
+        "Microsoft-Decision-1.1"
+      ]
+    },
+    {
       "creator": "anthropic",
       "include": [
         "claude-opus-5-6",

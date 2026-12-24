@@ -2,6 +2,27 @@
   "creator": "nvidia",
   "models": [
     {
+      "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "name": "NVIDIA Nemotron Labs Dory2.0 4B",
+      "license": "openmdw-1.1",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      },
+      "aliases": [
+        "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+        "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+      ]
+    },
+    {
       "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "name": "Nemotron-Labs Cascade-3 30B A3B",
       "license": "openmdw-1.1",

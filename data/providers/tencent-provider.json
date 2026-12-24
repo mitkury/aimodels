@@ -21,7 +21,8 @@
         "tencent/WeMM-Ecom-0.8B",
         "tencent/Hy-MT3-30B-A3B",
         "tencent/Hy-MT3-7B",
-        "tencent/Hy-MT3-1.8B"
+        "tencent/Hy-MT3-1.8B",
+        "tencent/Hy4.1-flash"
       ]
     },
     {

@@ -1,4 +1,28 @@
 {
+  "pulse": {
+    "name": "Pulse",
+    "websiteUrl": "https://www.runpulse.com",
+    "country": "USA",
+    "founded": 2024
+  },
+  "sourceful": {
+    "name": "Sourceful",
+    "websiteUrl": "https://www.sourceful.com",
+    "country": "GBR",
+    "founded": 2020
+  },
+  "resemble-ai": {
+    "name": "Resemble AI",
+    "websiteUrl": "https://www.resemble.ai",
+    "country": "CAN",
+    "founded": 2019
+  },
+  "neuphonic": {
+    "name": "Neuphonic",
+    "websiteUrl": "https://www.neuphonic.com",
+    "country": "GBR",
+    "founded": 2024
+  },
   "tbc": {
     "name": "The Biological Computing Co.",
     "websiteUrl": "https://www.tbc.co",

@@ -89,3 +89,7 @@ still describe Flash access as forthcoming, so Flash is mapped to BeatAPI.
 
 [OpenRouter's all-modality model list](https://openrouter.ai/api/v1/models?output_modalities=all)
 adds `bytedance/seedance-2.6-flash` for the existing Flash model.
+
+## December 24, 2026 audit
+
+[Vercel AI Gateway](https://vercel.com/ai-gateway/models/bytedance/seedance-2.6-flash) also serves `bytedance/seedance-2.6-flash`.

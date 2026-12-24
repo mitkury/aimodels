@@ -196,3 +196,10 @@ shows an active OpenAI endpoint.
 Microsoft's [December 18 Foundry launch](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real-time-voice/4583700)
 documents `gpt-live-1.2` through Azure OpenAI Realtime. Live video uses
 WebRTC. Applications use the name of their Foundry deployment at runtime.
+
+## December 24, 2026 audit
+
+The [OpenAI Decisions API guide](https://developers.openai.com/api/docs/guides/decisions)
+uses `gpt-6-luna` with `POST /v1/decisions`.
+[LiveKit Inference](https://docs.livekit.io/agents/models/decision/)
+uses `openai/gpt-6-luna-decisions` for calls to that mode.

@@ -1,0 +1,17 @@
+{
+  "id": "zyphra",
+  "name": "Zyphra Inference Cloud",
+  "apiUrl": "https://api.zyphracloud.com/api/v1",
+  "apiDocsUrl": "https://www.zyphra.com/models/zonos3-small#api-usage",
+  "models": [
+    {
+      "creator": "zyphra",
+      "include": [
+        "zyphra/zonos3-small"
+      ],
+      "idOverrides": {
+        "zyphra/zonos3-small": "zyphra/ZONOS3-Small"
+      }
+    }
+  ]
+}

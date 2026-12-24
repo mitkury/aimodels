@@ -1,0 +1,14 @@
+{
+  "id": "bedrock-eu",
+  "name": "Amazon Bedrock EU",
+  "apiDocsUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-2.html",
+  "models": [
+    {
+      "creator": "anthropic",
+      "include": ["claude-fable-5-2"],
+      "idOverrides": {
+        "claude-fable-5-2": "eu.anthropic.claude-fable-5-2"
+      }
+    }
+  ]
+}

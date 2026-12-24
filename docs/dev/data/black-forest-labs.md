@@ -26,3 +26,12 @@ It supports 5 to 20 seconds and the `hd`, `fhd`, `qhd`, and `uhd` resolution
 presets. Fast and quality are modes of the same model. [OpenRouter](https://openrouter.ai/api/v1/models/black-forest-labs/flux-3-1-video/endpoints)
 serves `black-forest-labs/flux-3-1-video`, and [Vercel AI Gateway](https://vercel.com/ai-gateway/models/bfl/flux-3.1-video)
 serves `bfl/flux-3.1-video`.
+
+## December 24, 2026 audit
+
+The [FLUX Video Upscale API guide](https://bfl.mintlify.app/flux_tools/flux_video_upscale)
+identifies `POST /v1/flux-tools/video-upscale-v2` and confirms that the
+existing `video-upscale-v1` endpoint now serves V2 with the same request
+schema. The model accepts video and optional text and supports 1080p, 2K
+and 4K output. The [OpenRouter video model list](https://openrouter.ai/api/v1/models?output_modalities=video)
+uses `black-forest-labs/flux-video-upscale`.

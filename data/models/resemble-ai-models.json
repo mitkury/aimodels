@@ -1,0 +1,33 @@
+{
+  "creator": "resemble-ai",
+  "models": [
+    {
+      "id": "ResembleAI/chatterbox-turbo",
+      "name": "Chatterbox Turbo",
+      "license": "mit",
+      "capabilities": [
+        "txt-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "ResembleAI/chatterbox",
+      "name": "Chatterbox Multilingual",
+      "license": "mit",
+      "capabilities": [
+        "txt-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      }
+    }
+  ]
+}

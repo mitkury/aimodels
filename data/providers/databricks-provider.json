@@ -4,6 +4,41 @@
   "apiDocsUrl": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#amazon-ergo-10-is-now-available-on-unity-gateway",
   "models": [
     {
+      "creator": "google",
+      "include": [
+        "gemini-helium"
+      ],
+      "idOverrides": {
+        "gemini-helium": "system.ai.gemini-helium"
+      }
+    },
+    {
+      "creator": "deepseek",
+      "include": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast"
+      ],
+      "idOverrides": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214": "system.ai.deepseek-v4-1-flash-1214",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast": "system.ai.deepseek-v4-1-flash-1214-fast",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017": "system.ai.deepseek-v4-1-flash-1017",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast": "system.ai.deepseek-v4-1-flash-1017-fast"
+      }
+    },
+    {
+      "creator": "anthropic",
+      "include": [
+        "claude-opus-5-6",
+        "claude-sonnet-5-6"
+      ],
+      "idOverrides": {
+        "claude-opus-5-6": "system.ai.claude-opus-5-6",
+        "claude-sonnet-5-6": "system.ai.claude-sonnet-5-6"
+      }
+    },
+    {
       "creator": "aws",
       "include": ["amazon.ergo-1.0"],
       "idOverrides": {"amazon.ergo-1.0": "system.ai.amazon-ergo-1-0"}

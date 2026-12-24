@@ -1,0 +1,34 @@
+{
+  "id": "livekit",
+  "name": "LiveKit Inference",
+  "apiDocsUrl": "https://docs.livekit.io/agents/models/decision/",
+  "models": [
+    {
+      "creator": "google",
+      "include": [
+        "gemini-decision-2"
+      ],
+      "idOverrides": {
+        "gemini-decision-2": "google/gemini-decision-2"
+      }
+    },
+    {
+      "creator": "microsoft",
+      "include": [
+        "Microsoft-Decision-1.1"
+      ],
+      "idOverrides": {
+        "Microsoft-Decision-1.1": "microsoft/decision-1"
+      }
+    },
+    {
+      "creator": "openai",
+      "include": [
+        "gpt-6-luna"
+      ],
+      "idOverrides": {
+        "gpt-6-luna": "openai/gpt-6-luna-decisions"
+      }
+    }
+  ]
+}

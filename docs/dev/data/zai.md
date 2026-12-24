@@ -89,3 +89,14 @@ The [Alibaba Model Studio release log](https://www.alibabacloud.com/help/en/mode
 and [model card](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/glm-5-4)
 verify the previously missing `glm-5.4` selector. Model Studio documents
 text and image input and a 128K maximum output for its route.
+
+## December 24, 2026 audit
+
+Z.ai published the [MXFP8](https://huggingface.co/zai-org/GLM-5.4/tree/main)
+and [BF16](https://huggingface.co/zai-org/GLM-5.4-BF16/tree/main) weights
+on December 23. The [MXFP8 history](https://huggingface.co/zai-org/GLM-5.4/commits/main)
+records the weight upload and a same-day update to the
+[GLM-5.4 License](https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE).
+The checkpoints back the existing `glm-5.4` record.
+
+The [Hugging Face inference mapping](https://huggingface.co/api/models/zai-org/GLM-5.4?expand=inferenceProviderMapping) lists live conversational backends for `zai-org/GLM-5.4`.

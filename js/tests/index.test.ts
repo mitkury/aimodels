@@ -45,8 +45,9 @@ describe('aimodels package', () => {
     expect(models.id('Qwen/Qwen3.8-2.4T-A95B')?.idFor('openrouter')).toBe(
       'qwen/qwen3.8-2.4t-a95b'
     );
-    expect(models.id('thinkingmachines/Inkling-Small')?.idFor('openrouter')).toBe(
-      'thinkingmachines/inkling-small'
+    expect(models.id('thinkingmachines/Inkling-Small')?.idFor('openrouter')).toBeUndefined();
+    expect(models.id('thinkingmachines/Inkling-Small:batch')?.idFor('openrouter')).toBe(
+      'thinkingmachines/inkling-small:batch'
     );
     expect(models.id('grok-4.6')?.idFor('openrouter')).toBe('x-ai/grok-4.6');
     expect(models.id('muse-spark-1.2')?.idFor('meta')).toBe('muse-spark-1.2');

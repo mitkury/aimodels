@@ -97,3 +97,17 @@ and `global.anthropic.claude-sonnet-5-6`.
 [Vercel AI Gateway](https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway)
 use `anthropic/claude-opus-5.6` and `anthropic/claude-sonnet-5.6`.
 Vercel also serves a separate `-batch` selector for each.
+
+## December 24, 2026 audit
+
+The [OpenRouter model list](https://openrouter.ai/api/v1/models) lists
+`anthropic/claude-opus-5.6:batch` and `anthropic/claude-sonnet-5.6:batch`.
+The [Databricks Unity Gateway model list](https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models)
+documents `system.ai.claude-opus-5-6` and `system.ai.claude-sonnet-5-6`
+as the model service names.
+
+[Amazon Bedrock's December 23 update](https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-ug-doc-history.html)
+adds the EU geographic cross-Region profile
+`eu.anthropic.claude-fable-5-2`. The
+[model card](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-2.html#model-card-anthropic-claude-fable-5-2-regional-availability)
+lists the supported source and destination regions.

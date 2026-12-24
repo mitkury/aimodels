@@ -152,3 +152,17 @@ and [TokenHub API guide](https://indonesia.tencentcloud.com/ind/document/product
 verify `hy-image-v3.5`, with text and reference images as inputs and output up
 to 2,048 by 2,048. Its multi-image mode documents a hard cap of 60 images per
 task including auxiliary images, so the quantity of final images can be lower.
+
+## December 24, 2026 audit
+
+The [Hunyuan update log](https://hunyuan.tencent.com/model/hy-model/update-log)
+and [Hy4.1 Flash tree](https://huggingface.co/tencent/Hy4.1-flash/tree/main)
+document the December 24 release with text and image inputs, thinking and
+tool calling. Tencent also published the
+[INT4 checkpoint](https://huggingface.co/tencent/Hy4.1-flash-INT4/tree/main).
+Both use the [Tencent Hy License](https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE).
+[OpenRouter](https://openrouter.ai/tencent/hy4.1-flash) and
+[Vercel AI Gateway](https://vercel.com/ai-gateway/models/tencent/hy4.1-flash)
+use `tencent/hy4.1-flash`.
+
+[DeepInfra’s model card](https://deepinfra.com/tencent/Hy4.1-flash) documents the direct API selector `tencent/Hy4.1-flash`.

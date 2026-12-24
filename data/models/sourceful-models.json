@@ -1,0 +1,19 @@
+{
+  "creator": "sourceful",
+  "models": [
+    {
+      "id": "sourceful/riverflow-v2.7-pro",
+      "name": "Riverflow V2.7 Pro",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "img-out"
+      ],
+      "context": {
+        "maxOutput": 1,
+        "sizes": []
+      }
+    }
+  ]
+}

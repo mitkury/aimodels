@@ -2,6 +2,29 @@
   "creator": "zyphra",
   "models": [
     {
+      "id": "zyphra/zonos3-small",
+      "name": "ZONOS3-Small",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "audio-in",
+        "audio-out",
+        "json-out",
+        "fn-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 16384,
+        "maxOutput": null
+      },
+      "aliases": [
+        "Zyphra/ZONOS3-Small"
+      ],
+      "releasedAt": "2026-12-22"
+    },
+    {
       "id": "Zyphra/ZAYA1.5-8B-Diffusion",
       "name": "ZAYA1.5 8B Diffusion",
       "license": "apache-2.0",

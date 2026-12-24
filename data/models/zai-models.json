@@ -4,7 +4,8 @@
     {
       "id": "glm-5.4",
       "name": "GLM-5.4",
-      "license": "proprietary",
+      "license": "glm-5.4",
+      "aliases": ["zai-org/GLM-5.4", "zai-org/GLM-5.4-BF16"],
       "capabilities": [
         "chat",
         "txt-in",

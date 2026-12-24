@@ -38,3 +38,11 @@ and text instructions and generates reasoning, a summary, and an XML-tagged
 UI action as text. The [9B revision history](https://huggingface.co/microsoft/Sico-GUI-9B/commits/main)
 records the December 4 weight upload. No hosted route or dedicated function
 calling API was verified.
+
+## December 24, 2026 audit
+
+[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-microsoft-decision)
+documents the `Microsoft-Decision-1.1` model and Decision API.
+[LiveKit Inference](https://docs.livekit.io/agents/models/decision/)
+documents its hosted route as `microsoft/decision-1` and identifies it as
+Microsoft Decision 1.1.

@@ -1,0 +1,17 @@
+{
+  "id": "assemblyai",
+  "name": "AssemblyAI",
+  "apiUrl": "https://api.assemblyai.com",
+  "apiDocsUrl": "https://www.assemblyai.com/docs/getting-started/models",
+  "models": [
+    {
+      "creator": "assemblyai",
+      "include": [
+        "assemblyai-stt-3-7",
+        "assemblyai-stt-3-7-realtime",
+        "assemblyai-stt-3-7-realtime-agent",
+        "universal-3-6-pro"
+      ]
+    }
+  ]
+}

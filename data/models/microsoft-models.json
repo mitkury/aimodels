@@ -2,6 +2,20 @@
   "creator": "microsoft",
   "models": [
     {
+      "id": "Microsoft-Decision-1.1",
+      "name": "Microsoft Decision 1.1",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in"
+      ],
+      "context": {
+        "type": "token",
+        "total": 32768,
+        "maxOutput": 0
+      }
+    },
+    {
       "id": "microsoft/Sico-GUI-9B",
       "name": "Sico-GUI 9B",
       "license": "mit",

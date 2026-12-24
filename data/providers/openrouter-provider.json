@@ -6,6 +6,23 @@
   "pricing": {},
   "models": [
     {
+      "creator": "sourceful",
+      "include": [
+        "sourceful/riverflow-v2.7-pro"
+      ]
+    },
+    {
+      "creator": "resemble-ai",
+      "include": [
+        "ResembleAI/chatterbox",
+        "ResembleAI/chatterbox-turbo"
+      ],
+      "idOverrides": {
+        "ResembleAI/chatterbox": "resembleai/chatterbox-multilingual",
+        "ResembleAI/chatterbox-turbo": "resembleai/chatterbox-turbo"
+      }
+    },
+    {
       "creator": "tbc",
       "include": [
         "tbc/mischief-2"
@@ -109,11 +126,13 @@
       "creator": "black-forest-labs",
       "include": [
         "flux-3.1-image",
-        "flux-3.1-video"
+        "flux-3.1-video",
+        "flux-tools/video-upscale-v2"
       ],
       "idOverrides": {
         "flux-3.1-image": "black-forest-labs/flux-3-1-image",
-        "flux-3.1-video": "black-forest-labs/flux-3-1-video"
+        "flux-3.1-video": "black-forest-labs/flux-3-1-video",
+        "flux-tools/video-upscale-v2": "black-forest-labs/flux-video-upscale"
       }
     },
     {
@@ -179,7 +198,9 @@
         "claude-opus-4-5-20251101",
         "claude-opus-4-6",
         "claude-opus-4-1-20250805",
-        "claude-sonnet-4-6"
+        "claude-sonnet-4-6",
+        "claude-opus-5-6:batch",
+        "claude-sonnet-5-6:batch"
       ],
       "idPrefix": "anthropic/",
       "idOverrides": {
@@ -197,7 +218,9 @@
         "claude-sonnet-4-6": "anthropic/claude-sonnet-4.6",
         "claude-opus-5-5": "anthropic/claude-opus-5.5",
         "claude-sonnet-5-5": "anthropic/claude-sonnet-5.5",
-        "claude-haiku-5-5": "anthropic/claude-haiku-5.5"
+        "claude-haiku-5-5": "anthropic/claude-haiku-5.5",
+        "claude-opus-5-6:batch": "anthropic/claude-opus-5.6:batch",
+        "claude-sonnet-5-6:batch": "anthropic/claude-sonnet-5.6:batch"
       }
     },
     {
@@ -403,11 +426,13 @@
       "include": [
         "hy-world2-panorama",
         "hy4-flash",
-        "hy4"
+        "hy4",
+        "tencent/Hy4.1-flash"
       ],
       "idPrefix": "tencent/",
       "idOverrides": {
-        "hy-world2-panorama": "tencent/hy-world-2.1-panorama"
+        "hy-world2-panorama": "tencent/hy-world-2.1-panorama",
+        "tencent/Hy4.1-flash": "tencent/hy4.1-flash"
       }
     },
     {
@@ -415,12 +440,12 @@
       "include": [
         "thinkingmachines/Inkling-2-Mini",
         "thinkingmachines/Inkling-2-Small",
-        "thinkingmachines/Inkling-Small"
+        "thinkingmachines/Inkling-Small:batch"
       ],
       "idOverrides": {
         "thinkingmachines/Inkling-2-Mini": "thinkingmachines/inkling-2-mini",
         "thinkingmachines/Inkling-2-Small": "thinkingmachines/inkling-2-small",
-        "thinkingmachines/Inkling-Small": "thinkingmachines/inkling-small"
+        "thinkingmachines/Inkling-Small:batch": "thinkingmachines/inkling-small:batch"
       }
     },
     {

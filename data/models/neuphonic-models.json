@@ -1,0 +1,19 @@
+{
+  "creator": "neuphonic",
+  "models": [
+    {
+      "id": "neuphonic/neutts-mini-1",
+      "name": "NeuTTS Mini 1",
+      "license": "neutts-open-1.1",
+      "capabilities": [
+        "txt-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      }
+    }
+  ]
+}

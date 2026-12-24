@@ -86,3 +86,11 @@ Both selectors support 512K sampling.
 documents `inkling-2-small` as a limited preview through Shared and Dedicated
 Inference. The [launch note](https://www.cerebras.ai/blog/inkling-2) lists
 January 13 as the preview end date.
+
+## December 24, 2026 audit
+
+OpenRouter's [standard Inkling Small endpoint list](https://openrouter.ai/api/v1/models/thinkingmachines/inkling-small/endpoints)
+now returns 404, and the standard selector is absent from the public model
+list. The [batch endpoint list](https://openrouter.ai/api/v1/models/thinkingmachines/inkling-small:batch/endpoints)
+still advertises `thinkingmachines/inkling-small:batch`. Other providers'
+mappings continue to use their own verified selectors.

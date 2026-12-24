@@ -2,6 +2,62 @@
   "creator": "assemblyai",
   "models": [
     {
+      "id": "universal-3-6-pro",
+      "name": "AssemblyAI Universal 3.6 Pro Realtime",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "assemblyai-stt-3-7-realtime-agent",
+      "name": "AssemblyAI STT 3.7 Realtime Agent",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "assemblyai-stt-3-7-realtime",
+      "name": "AssemblyAI STT 3.7 Realtime",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "assemblyai-stt-3-7",
+      "name": "AssemblyAI STT 3.7",
+      "license": "proprietary",
+      "capabilities": [
+        "audio-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
       "id": "assemblyai/assemblyai-tts-1-1",
       "name": "AssemblyAI TTS 1.1",
       "license": "proprietary",

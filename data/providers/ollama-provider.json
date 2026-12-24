@@ -17,9 +17,13 @@
     },
     {
       "creator": "nvidia",
-      "include": ["nvidia/nemotron-3.5-decision-8b"],
+      "include": [
+        "nvidia/nemotron-3.5-decision-8b",
+        "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      ],
       "idOverrides": {
-        "nvidia/nemotron-3.5-decision-8b": "nemotron-3.5-decision:8b"
+        "nvidia/nemotron-3.5-decision-8b": "nemotron-3.5-decision:8b",
+        "nvidia/nemotron-3.5-super-vl-120b-a12b": "nemotron-3.5-super"
       }
     },
     {

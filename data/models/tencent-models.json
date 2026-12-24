@@ -2,6 +2,28 @@
   "creator": "tencent",
   "models": [
     {
+      "id": "tencent/Hy4.1-flash",
+      "name": "Tencent Hy4.1 Flash",
+      "license": "tencent-hy-license",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "img-in",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": null
+      },
+      "aliases": [
+        "tencent/Hy4.1-flash-INT4"
+      ],
+      "releasedAt": "2026-12-24"
+    },
+    {
       "id": "hy-image-v3.5",
       "name": "Hy Image 3.5",
       "license": "proprietary",

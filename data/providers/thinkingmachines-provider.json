@@ -2,5 +2,12 @@
   "id": "thinkingmachines",
   "name": "Tinker",
   "apiDocsUrl": "https://tinker-docs.thinkingmachines.ai/tinker/",
-  "pricing": {}
+  "pricing": {},
+  "models": [
+    {
+      "creator": "thinkingmachines",
+      "include": "all",
+      "exclude": ["thinkingmachines/Inkling-Small:batch"]
+    }
+  ]
 }

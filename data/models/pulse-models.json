@@ -1,0 +1,19 @@
+{
+  "creator": "pulse",
+  "models": [
+    {
+      "id": "pulse-ai/Caspian-OCR-Mini",
+      "name": "Caspian OCR Mini",
+      "license": "pulse-open-weights-1.2",
+      "capabilities": [
+        "img-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": null,
+        "maxOutput": null
+      }
+    }
+  ]
+}

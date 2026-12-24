@@ -202,3 +202,12 @@ accelerated serving route for the existing 1214 checkpoint.
 [Fireworks' serverless tier table](https://docs.fireworks.ai/guides/spot-serverless)
 also verifies its distinct `accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot`
 selector.
+
+## December 24, 2026 audit
+
+[Databricks Unity Gateway](https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models)
+lists the 1214 snapshot and fast route under `system.ai.deepseek-v4-1-flash-1214`
+and `system.ai.deepseek-v4-1-flash-1214-fast`. Its
+[December 22 notice](https://docs.databricks.com/aws/en/release-notes/product/2026/december)
+schedules retirement for the 1017 fast route on January 22 and the 1017
+standard route on February 19, 2027.

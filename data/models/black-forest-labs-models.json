@@ -2,6 +2,27 @@
   "creator": "black-forest-labs",
   "models": [
     {
+      "id": "flux-tools/video-upscale-v2",
+      "name": "FLUX Video Upscale V2",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "video-in",
+        "video-out"
+      ],
+      "context": {
+        "maxOutput": 1,
+        "sizes": [
+          "1080p",
+          "2k",
+          "4k"
+        ]
+      },
+      "aliases": [
+        "flux-tools/video-upscale-v1"
+      ]
+    },
+    {
       "id": "flux-3.1-video",
       "name": "FLUX 3.1 Video",
       "license": "proprietary",

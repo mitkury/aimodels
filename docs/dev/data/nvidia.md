@@ -121,3 +121,18 @@ verify `nvidia/Nemotron-Labs-Cascade-3-30B-A3B` under OpenMDW 1.1.
 The [model card](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)
 documents a 1,048,576-token configuration limit, text, tool calling, and
 thinking and instruct modes. No NVIDIA NIM selector was verified.
+
+## December 24, 2026 audit
+
+NVIDIA's [Dory2.0 release](https://research.nvidia.com/labs/nemotron/dory2.0/)
+and [BF16 model card](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16)
+document the December 22 open-weight release, 256K context and local tool
+calling. The official [NVFP4](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4)
+and [GGUF](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF)
+repositories contain alternate formats of the same checkpoint.
+
+The [Ollama model page](https://ollama.com/library/nemotron-3.5-super) links
+to NVIDIA's existing Nemotron 3.5 Super VL checkpoint. The
+[tag list](https://ollama.com/library/nemotron-3.5-super/tags) shows the
+December 21 cloud route `nemotron-3.5-super:cloud` and the local default
+`nemotron-3.5-super`. Ollama lists 256K for the cloud tag.

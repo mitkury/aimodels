@@ -344,3 +344,9 @@ use `google/gemini-helium` and `google/gemini-helium:batch`. The batch
 endpoint advertises 65,536 output tokens. Native Batch uses the same
 canonical model ID. [Vercel AI Gateway](https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway)
 uses `google/gemini-helium`.
+
+## December 24, 2026 audit
+
+[Databricks Unity Gateway](https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models#google-gemini-helium) documents `system.ai.gemini-helium`.
+
+[LiveKit Inference](https://docs.livekit.io/agents/models/decision/) serves `google/gemini-decision-2`.

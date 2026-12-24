@@ -5,6 +5,15 @@
   "apiDocsUrl": "https://huggingface.co/docs/inference-providers/routing",
   "models": [
     {
+      "creator": "zai",
+      "include": [
+        "glm-5.4"
+      ],
+      "idOverrides": {
+        "glm-5.4": "zai-org/GLM-5.4"
+      }
+    },
+    {
       "creator": "deepseek",
       "include": [
         "deepseek-ai/DeepSeek-V4.1-Flash-1214"

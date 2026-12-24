@@ -5,6 +5,15 @@
   "apiDocsUrl": "https://docs.ollama.com/cloud",
   "models": [
     {
+      "creator": "nvidia",
+      "include": [
+        "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      ],
+      "idOverrides": {
+        "nvidia/nemotron-3.5-super-vl-120b-a12b": "nemotron-3.5-super:cloud"
+      }
+    },
+    {
       "creator": "deepseek",
       "include": ["deepseek-ai/DeepSeek-V4.1-Flash-1017", "deepseek-ai/DeepSeek-V4.1-Flash-1214"],
       "idOverrides": {
