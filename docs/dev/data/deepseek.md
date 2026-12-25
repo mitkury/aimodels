@@ -211,3 +211,11 @@ and `system.ai.deepseek-v4-1-flash-1214-fast`. Its
 [December 22 notice](https://docs.databricks.com/aws/en/release-notes/product/2026/december)
 schedules retirement for the 1017 fast route on January 22 and the 1017
 standard route on February 19, 2027.
+
+## December 25, 2026 audit
+
+[Baseten's December 23 shutdown notice](https://www.baseten.co/resources/changelog/model-api-deprecations-for-december-23-2026/)
+confirms that its original DeepSeek V4.1 Flash, V4.1 Flash Fast, and V4
+Flash 0731 selectors are retired. The [1017](https://www.baseten.co/library/deepseek-v41-flash-1017/)
+and [1017 Fast](https://www.baseten.co/library/deepseek-v41-flash-1017-fast)
+cards document their active replacements.

@@ -9,6 +9,7 @@
       "creator": "antgroup",
       "include": "all",
       "exclude": [
+        "inclusionAI/Ling-3.3-flash",
         "inclusionAI/LemonDecider-4B-preview",
         "inclusionAI/Skill-Venus-Embedding-0.6B",
         "inclusionAI/SingVL_S1_27B",

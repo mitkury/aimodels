@@ -166,3 +166,11 @@ Both use the [Tencent Hy License](https://huggingface.co/tencent/Hy4.1-flash/blo
 use `tencent/hy4.1-flash`.
 
 [DeepInfra’s model card](https://deepinfra.com/tencent/Hy4.1-flash) documents the direct API selector `tencent/Hy4.1-flash`.
+
+## December 25, 2026 audit
+
+The December 24 [TokenHub changelog](https://cloud.tencent.com.cn/document/product/1823/130675)
+confirms an in-place upgrade from Hy4 Flash to Hy4.1 Flash under the same
+selector. Map the new checkpoint to the existing `hy4-flash` ID on
+TokenHub. [OpenRouter](https://openrouter.ai/tencent/) still lists
+separate Hy4 Flash and Hy4.1 Flash models.

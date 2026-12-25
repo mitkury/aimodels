@@ -2,6 +2,20 @@
   "creator": "zai",
   "models": [
     {
+      "id": "zai-org/GLM-5.3-Fast",
+      "extends": "glm-5.3",
+      "overrides": {
+        "name": "GLM-5.3 Fast (Baseten)"
+      }
+    },
+    {
+      "id": "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+      "extends": "glm-5.3-flash",
+      "overrides": {
+        "name": "GLM-5.3 Flash Ultra-fast (Fireworks)"
+      }
+    },
+    {
       "id": "glm-5.4",
       "name": "GLM-5.4",
       "license": "glm-5.4",

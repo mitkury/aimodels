@@ -2,6 +2,40 @@
   "creator": "alibaba-cloud",
   "models": [
     {
+      "id": "happyoyster-1.5-adventure",
+      "name": "HappyOyster 1.5 Adventure",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "video-out"
+      ],
+      "context": {
+        "maxOutput": 1,
+        "sizes": [
+          "480p",
+          "720p"
+        ]
+      },
+      "releasedAt": "2026-12-22"
+    },
+    {
+      "id": "happyshrimp-2.0",
+      "name": "HappyShrimp 2.0",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "audio-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": 600
+      },
+      "releasedAt": "2026-12-25"
+    },
+    {
       "id": "happywan",
       "name": "HappyWan",
       "license": "proprietary",

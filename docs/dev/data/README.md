@@ -73,6 +73,7 @@ metadata. Read the page that matches the model file being changed:
 - [Sarvam AI](./sarvam.md)
 - [ScaleDown](./scaledown.md)
 - [Sber](./sber.md)
+- [Semantic Router Labs](./vllm-sr.md)
 - [SenseTime](./sensetime.md)
 - [Shanghai Artificial Intelligence Laboratory](./internlm.md)
 - [Shanghai Innovation Institute (OpenMOSS)](./shanghai-innovation-institute.md)

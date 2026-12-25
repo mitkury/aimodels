@@ -110,3 +110,13 @@ ID as an alias and keep the earlier native API release date. [DeepInfra](https:/
 documents `inclusionAI/Ling-3.2-flash` with a provider-specific 262,144-token
 limit. The [OpenRouter paid route](https://openrouter.ai/api/v1/models/inclusionai/ling-3.2-flash/endpoints)
 is active again through DeepInfra. The free route has no active endpoint.
+
+## December 25, 2026 audit
+
+The [Ling 3.3 Flash model card](https://huggingface.co/inclusionAI/Ling-3.3-flash),
+[weight history](https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main),
+and [configuration](https://huggingface.co/inclusionAI/Ling-3.3-flash/blob/main/config.json)
+verify MIT weights, text, image and video input, and 1,048,576 tokens. The
+December 25 serving guide documents reasoning and tool-call parsers. No
+direct Ant Ling API selector was verified. The separate DSpark checkpoint
+requires this target model.

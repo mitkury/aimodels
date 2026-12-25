@@ -2,6 +2,25 @@
   "creator": "sensetime",
   "models": [
     {
+      "id": "sensenova/SenseNova-Decision-4B",
+      "name": "SenseNova Decision 4B",
+      "license": "apache-2.0",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "video-in"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": 0
+      },
+      "aliases": [
+        "sensenova/SenseNova-Decision-4B-GGUF-Q8",
+        "sensenova/SenseNova-Decision-4B-GGUF-Q4"
+      ]
+    },
+    {
       "id": "sensenova-6.9-flash",
       "name": "SenseNova 6.9 Flash",
       "license": "proprietary",

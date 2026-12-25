@@ -5,6 +5,12 @@
   "apiDocsUrl": "https://fireworks.ai/models/deepseek-ai/deepseek-v4p1-flash-1214",
   "models": [
     {
+      "creator": "zai",
+      "include": [
+        "accounts/fireworks/routers/glm-5p3-flash-ultrafast"
+      ]
+    },
+    {
       "creator": "minimax",
       "include": [
         "MiniMax-M3.1-Flash",

@@ -22,8 +22,11 @@
         "tencent/Hy-MT3-30B-A3B",
         "tencent/Hy-MT3-7B",
         "tencent/Hy-MT3-1.8B",
-        "tencent/Hy4.1-flash"
-      ]
+        "hy4-flash"
+      ],
+      "idOverrides": {
+        "tencent/Hy4.1-flash": "hy4-flash"
+      }
     },
     {
       "creator": "deepseek",

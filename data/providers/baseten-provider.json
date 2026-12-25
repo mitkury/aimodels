@@ -6,6 +6,15 @@
   "pricing": {},
   "models": [
     {
+      "creator": "nvidia",
+      "include": [
+        "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      ],
+      "idOverrides": {
+        "nvidia/nemotron-3.5-super-vl-120b-a12b": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B"
+      }
+    },
+    {
       "creator": "baseten",
       "include": [
         "decision-models/baseten-bison-latest",
@@ -14,11 +23,18 @@
     },
     {
       "creator": "deepseek",
-      "include": ["deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+      "include": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast"
+      ],
+      "idOverrides": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast"
+      }
     },
     {
       "creator": "zai",
-      "include": ["glm-5.4"],
+      "include": ["glm-5.4", "zai-org/GLM-5.3-Fast"],
       "idOverrides": {
         "glm-5.4": "zai-org/GLM-5.4"
       }

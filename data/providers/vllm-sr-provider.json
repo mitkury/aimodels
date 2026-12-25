@@ -1,0 +1,14 @@
+{
+  "id": "vllm-sr",
+  "name": "Semantic Router Labs System One",
+  "apiUrl": "https://app.vllm-sr.ai/v1",
+  "apiDocsUrl": "https://app.vllm-sr.ai/docs",
+  "models": [
+    {
+      "creator": "vllm-sr",
+      "include": [
+        "vllm-sr/mobius-1"
+      ]
+    }
+  ]
+}

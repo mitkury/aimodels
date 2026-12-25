@@ -36,3 +36,16 @@ pages verify `alibaba/happywan` and `alibaba/happywan-prime`.
 and [model catalog](https://docs.dev.runwayml.com/guides/models/)
 verify `happywan_prime`, now with 4K SDR and HDR on its video endpoints.
 The model is mapped to the existing `happywan-prime` record.
+
+## December 25, 2026 audit
+
+The [Model Studio release log](https://help.aliyun.com/en/model-studio/newly-released-models)
+and [HappyOyster 1.5 Adventure API reference](https://help.aliyun.com/en/model-studio/happyoyster-adventure-instruct-travel-api-reference)
+verify `happyoyster-1.5-adventure`, a separately selectable interactive
+world model. The [overview](https://help.aliyun.com/en/model-studio/happyoyster-overview)
+describes text and first-frame image input and one live video stream.
+The 1.5 release supports 480p and 720p and sessions up to 10 minutes.
+
+The December 25 [HappyShrimp 2.0 model card](https://help.aliyun.com/zh/model-studio/happyshrimp-2-0)
+lists `happyshrimp-2.0` in Beijing, text and audio input, and 10-second to
+10-minute audio outputs.

@@ -1,0 +1,25 @@
+{
+  "creator": "vllm-sr",
+  "models": [
+    {
+      "id": "vllm-sr/mobius-1",
+      "name": "MOBIUS-1",
+      "license": "apache-2.0",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "video-in"
+      ],
+      "context": {
+        "type": "token",
+        "total": 65536,
+        "maxOutput": 0
+      },
+      "aliases": [
+        "vllm-sr/mobius-1-fp8",
+        "vllm-sr/mobius-1-int4"
+      ],
+      "releasedAt": "2026-12-24"
+    }
+  ]
+}

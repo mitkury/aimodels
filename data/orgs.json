@@ -1,4 +1,10 @@
 {
+  "vllm-sr": {
+    "name": "Semantic Router Labs",
+    "websiteUrl": "https://vllm-sr.ai",
+    "country": "USA",
+    "founded": 2026
+  },
   "pulse": {
     "name": "Pulse",
     "websiteUrl": "https://www.runpulse.com",

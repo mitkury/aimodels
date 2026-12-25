@@ -111,3 +111,9 @@ adds the EU geographic cross-Region profile
 `eu.anthropic.claude-fable-5-2`. The
 [model card](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-2.html#model-card-anthropic-claude-fable-5-2-regional-availability)
 lists the supported source and destination regions.
+
+## December 25, 2026 audit
+
+The [Bedrock model card](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-6.html)
+lists `in.anthropic.claude-sonnet-5-6` as the India geographic
+cross-Region profile.

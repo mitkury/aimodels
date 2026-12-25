@@ -3,5 +3,15 @@
   "name": "Z.ai",
   "apiUrl": "https://api.z.ai/api/paas/v4",
   "apiDocsUrl": "https://docs.z.ai/guides/overview/overview",
-  "pricing": {}
+  "pricing": {},
+  "models": [
+    {
+      "creator": "zai",
+      "include": "all",
+      "exclude": [
+        "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+        "zai-org/GLM-5.3-Fast"
+      ]
+    }
+  ]
 }

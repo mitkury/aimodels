@@ -44,3 +44,16 @@ verify `sensenova/sensenova-6.9-flash` at its OpenAI-compatible API with
 text/image input, text output, 1,000,000 context tokens, 393,216 output tokens,
 tool calling, reasoning, and structured outputs. The recorded limits come
 from Qiniu's documentation.
+
+## December 25, 2026 audit
+
+The [SenseTime announcement](https://www.sensetime.com/en/news/sensenova-decision-4b-open-source-20261224-1515)
+and [BF16 model card](https://huggingface.co/sensenova/SenseNova-Decision-4B)
+confirm Apache 2.0 weights for a multimodal model that returns structured
+decisions, spatial grounding and temporal grounding. The
+[December 23 weight commit](https://huggingface.co/sensenova/SenseNova-Decision-4B/commit/efc962e6e6)
+contains the checkpoint. The December 24
+[Q8](https://huggingface.co/sensenova/SenseNova-Decision-4B-GGUF-Q8/commits/main)
+and [Q4](https://huggingface.co/sensenova/SenseNova-Decision-4B-GGUF-Q4/commits/main)
+releases package it for local inference. SenseTime offers enterprise API
+access, but its announcement gives no exact hosted selector.

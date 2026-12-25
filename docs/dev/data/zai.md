@@ -100,3 +100,11 @@ records the weight upload and a same-day update to the
 The checkpoints back the existing `glm-5.4` record.
 
 The [Hugging Face inference mapping](https://huggingface.co/api/models/zai-org/GLM-5.4?expand=inferenceProviderMapping) lists live conversational backends for `zai-org/GLM-5.4`.
+
+## December 25, 2026 audit
+
+The [Fireworks December 22 changelog](https://docs.fireworks.ai/updates/changelog#2026-12-22)
+verifies the preview selector `accounts/fireworks/routers/glm-5p3-flash-ultrafast`
+for a faster serving tier of GLM-5.3 Flash. The
+[Baseten December 23 shutdown notice](https://www.baseten.co/resources/changelog/model-api-deprecations-for-december-23-2026/)
+retires GLM-5.2 Fast and directs callers to `zai-org/GLM-5.3-Fast`.

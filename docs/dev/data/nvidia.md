@@ -136,3 +136,10 @@ to NVIDIA's existing Nemotron 3.5 Super VL checkpoint. The
 [tag list](https://ollama.com/library/nemotron-3.5-super/tags) shows the
 December 21 cloud route `nemotron-3.5-super:cloud` and the local default
 `nemotron-3.5-super`. Ollama lists 256K for the cloud tag.
+
+## December 25, 2026 audit
+
+[Baseten's December 23 notice](https://www.baseten.co/resources/changelog/model-api-deprecations-for-december-23-2026/)
+retires Nemotron 3 Ultra on Model APIs. The
+[Nemotron 3.5 Super VL card](https://www.baseten.co/library/nemotron-35-super-vl/)
+confirms the replacement `nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B`.
