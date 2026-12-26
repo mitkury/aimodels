@@ -174,3 +174,11 @@ confirms an in-place upgrade from Hy4 Flash to Hy4.1 Flash under the same
 selector. Map the new checkpoint to the existing `hy4-flash` ID on
 TokenHub. [OpenRouter](https://openrouter.ai/tencent/) still lists
 separate Hy4 Flash and Hy4.1 Flash models.
+
+## December 26, 2026 audit
+
+[OpenRouter's endpoint list](https://openrouter.ai/api/v1/models/tencent/hy4.1-flash:tee/endpoints)
+lists an active Chutes route as `tencent/hy4.1-flash:tee`.
+The [Chutes live catalog](https://llm.chutes.ai/v1/models) gives the direct
+selector `tencent/Hy4.1-Flash-TEE` and identifies the underlying checkpoint
+as `tencent/Hy4.1-flash-INT4`.

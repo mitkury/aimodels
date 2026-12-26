@@ -22,7 +22,8 @@
         "tencent/Hy-MT3-30B-A3B",
         "tencent/Hy-MT3-7B",
         "tencent/Hy-MT3-1.8B",
-        "hy4-flash"
+        "hy4-flash",
+        "tencent/Hy4.1-flash:tee"
       ],
       "idOverrides": {
         "tencent/Hy4.1-flash": "hy4-flash"

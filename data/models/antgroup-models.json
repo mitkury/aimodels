@@ -2,6 +2,42 @@
   "creator": "antgroup",
   "models": [
     {
+      "id": "inclusionAI/Agent-Venus-35BA3B",
+      "name": "Agent-Venus 35B A3B",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "reason",
+        "img-in",
+        "fn-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "inclusionAI/Agent-Venus-125BA6B",
+      "name": "Agent-Venus 125B A6B",
+      "license": "qwen-community-1.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "reason",
+        "img-in",
+        "fn-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      }
+    },
+    {
       "id": "inclusionAI/Ling-3.3-flash",
       "name": "Ling 3.3 Flash",
       "license": "mit",

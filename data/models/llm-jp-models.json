@@ -1,0 +1,47 @@
+{
+  "creator": "llm-jp",
+  "models": [
+    {
+      "id": "llm-jp/llm-jp-4.2-8b-thinking",
+      "name": "LLM-jp 4.2 8B Thinking",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 65536,
+        "maxOutput": null
+      },
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "aliases": [
+        "llm-jp/llm-jp-4.2-8b-thinking-FP8",
+        "llm-jp/llm-jp-4.2-8b-thinking-GGUF"
+      ]
+    },
+    {
+      "id": "llm-jp/llm-jp-live-v1",
+      "name": "LLM-jp-Live-v1",
+      "license": "apache-2.0",
+      "capabilities": [
+        "audio-in",
+        "audio-out",
+        "txt-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      },
+      "languages": [
+        "ja"
+      ]
+    }
+  ]
+}

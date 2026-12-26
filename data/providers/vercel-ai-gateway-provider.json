@@ -227,6 +227,11 @@
       }
     },
     {
+      "creator": "kimi",
+      "include": ["k3.2-flash"],
+      "idOverrides": {"k3.2-flash": "moonshotai/kimi-k3.2-flash"}
+    },
+    {
       "creator": "tencent",
       "include": [
         "hy4-flash",

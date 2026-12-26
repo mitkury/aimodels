@@ -2,6 +2,13 @@
   "creator": "tencent",
   "models": [
     {
+      "id": "tencent/Hy4.1-flash:tee",
+      "extends": "tencent/Hy4.1-flash",
+      "overrides": {
+        "name": "Tencent Hy4.1 Flash (TEE)"
+      }
+    },
+    {
       "id": "tencent/Hy4.1-flash",
       "name": "Tencent Hy4.1 Flash",
       "license": "tencent-hy-license",

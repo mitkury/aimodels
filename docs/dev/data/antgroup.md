@@ -120,3 +120,26 @@ verify MIT weights, text, image and video input, and 1,048,576 tokens. The
 December 25 serving guide documents reasoning and tool-call parsers. No
 direct Ant Ling API selector was verified. The separate DSpark checkpoint
 requires this target model.
+
+## December 26, 2026 audit
+
+Ant's [pricing](https://developer.ant-ling.com/en/docs/models/price/) and
+[Claude Code guide](https://developer.ant-ling.com/en/docs/integrations/claude-code/)
+document the exact native selector `Ling-3.3-flash`.
+[DeepInfra](https://deepinfra.com/inclusionAI/Ling-3.3-flash) serves it as
+`inclusionAI/Ling-3.3-flash` with a provider-specific 262,144-token context.
+
+The [Ant API overview](https://developer.ant-ling.com/en/docs/api-reference)
+also documents `Ling-3.2-air`. The
+[OpenRouter live endpoint](https://openrouter.ai/api/v1/models/inclusionai/ling-3.2-air/endpoints)
+and the [ZenMux model list](https://zenmux.ai/api/v1/models) both confirm
+`inclusionai/ling-3.2-air`. Ant's December pricing page names Flash 3.3 on both
+aggregators, but their live listings do not yet expose that selector.
+
+The [Agent-Venus upstream release](https://github.com/inclusionAI/Agent-Venus)
+links downloadable BF16 [35B A3B](https://huggingface.co/inclusionAI/Agent-Venus-35BA3B)
+and [125B A6B](https://huggingface.co/inclusionAI/Agent-Venus-125BA6B) weights.
+Their cards document text and image input, reasoning and tool parsers, and a
+262,144-token serving configuration. The smaller checkpoint uses Apache-2.0
+and the larger uses the Qwen Community License. A hosted Ant API selector
+for either checkpoint remains unverified.

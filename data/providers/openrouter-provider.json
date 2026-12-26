@@ -367,12 +367,14 @@
     {
       "creator": "antgroup",
       "include": [
+        "inclusionAI/Ling-3.2-air",
         "Ling-3.2-flash",
         "lingdt-decision-fast-1.0",
         "inclusionAI/LingSante-3.1-air-VL",
         "Ling-3.1-flash"
       ],
       "idOverrides": {
+        "inclusionAI/Ling-3.2-air": "inclusionai/ling-3.2-air",
         "Ling-3.2-flash": "inclusionai/ling-3.2-flash",
         "lingdt-decision-fast-1.0": "antdigital/lingdt-decision-fast-1.0:free",
         "inclusionAI/LingSante-3.1-air-VL": "inclusionai/lingsante-3.1-air-vl",
@@ -427,12 +429,14 @@
         "hy-world2-panorama",
         "hy4-flash",
         "hy4",
-        "tencent/Hy4.1-flash"
+        "tencent/Hy4.1-flash",
+        "tencent/Hy4.1-flash:tee"
       ],
       "idPrefix": "tencent/",
       "idOverrides": {
         "hy-world2-panorama": "tencent/hy-world-2.1-panorama",
-        "tencent/Hy4.1-flash": "tencent/hy4.1-flash"
+        "tencent/Hy4.1-flash": "tencent/hy4.1-flash",
+        "tencent/Hy4.1-flash:tee": "tencent/hy4.1-flash:tee"
       }
     },
     {
@@ -562,9 +566,13 @@
     {
       "creator": "kimi",
       "include": [
-        "kimi-k3.1-pro"
+        "kimi-k3.1-pro",
+        "k3.2-flash"
       ],
-      "idPrefix": "moonshotai/"
+      "idPrefix": "moonshotai/",
+      "idOverrides": {
+        "k3.2-flash": "moonshotai/kimi-k3.2-flash"
+      }
     },
     {
       "creator": "aws",

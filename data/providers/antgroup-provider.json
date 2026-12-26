@@ -9,7 +9,8 @@
       "creator": "antgroup",
       "include": "all",
       "exclude": [
-        "inclusionAI/Ling-3.3-flash",
+        "inclusionAI/Agent-Venus-35BA3B",
+        "inclusionAI/Agent-Venus-125BA6B",
         "inclusionAI/LemonDecider-4B-preview",
         "inclusionAI/Skill-Venus-Embedding-0.6B",
         "inclusionAI/SingVL_S1_27B",
@@ -18,9 +19,12 @@
         "lingsante-medguard-4b",
         "inclusionAI/Ming-Image-0.2-Design",
         "inclusionAI/LingSante-3.1-air-VL",
-        "inclusionAI/LingSante-3.1-flash",
-        "inclusionAI/Ling-3.2-air"
-      ]
+        "inclusionAI/LingSante-3.1-flash"
+      ],
+      "idOverrides": {
+        "inclusionAI/Ling-3.3-flash": "Ling-3.3-flash",
+        "inclusionAI/Ling-3.2-air": "Ling-3.2-air"
+      }
     }
   ]
 }

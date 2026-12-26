@@ -1,0 +1,17 @@
+{
+  "id": "chutes",
+  "name": "Chutes",
+  "apiUrl": "https://llm.chutes.ai/v1",
+  "apiDocsUrl": "https://llm.chutes.ai/v1/models",
+  "models": [
+    {
+      "creator": "tencent",
+      "include": [
+        "tencent/Hy4.1-flash:tee"
+      ],
+      "idOverrides": {
+        "tencent/Hy4.1-flash:tee": "tencent/Hy4.1-Flash-TEE"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "creator": "fortytwo",
+  "models": [
+    {
+      "id": "fortytwo/laser-blue",
+      "name": "Laser Blue",
+      "license": "proprietary",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "reason",
+        "img-in",
+        "fn-out",
+        "json-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": 393216
+      }
+    }
+  ]
+}

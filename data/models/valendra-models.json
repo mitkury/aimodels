@@ -1,0 +1,46 @@
+{
+  "creator": "valendra",
+  "models": [
+    {
+      "id": "valendra/sherryomni-1.0",
+      "name": "SherryOmni 1.0",
+      "license": "mit-and-apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "reason",
+        "audio-in",
+        "audio-out",
+        "fn-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 32768,
+        "maxOutput": null
+      },
+      "languages": [
+        "es",
+        "en",
+        "pt",
+        "fr",
+        "it",
+        "de"
+      ]
+    },
+    {
+      "id": "valendra/sherryomni-1.0-fp8",
+      "extends": "valendra/sherryomni-1.0",
+      "overrides": {
+        "name": "SherryOmni 1.0 FP8"
+      }
+    },
+    {
+      "id": "valendra/sherryomni-1.0-nvfp4",
+      "extends": "valendra/sherryomni-1.0",
+      "overrides": {
+        "name": "SherryOmni 1.0 NVFP4"
+      }
+    }
+  ]
+}

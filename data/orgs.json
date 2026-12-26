@@ -1,4 +1,28 @@
 {
+  "everworld": {
+    "name": "EverWorld",
+    "websiteUrl": "https://everworld.games/en/",
+    "country": "CHN",
+    "founded": 2026
+  },
+  "fortytwo": {
+    "name": "Fortytwo",
+    "websiteUrl": "https://fortytwo.network",
+    "country": "ARE",
+    "founded": 2024
+  },
+  "llm-jp": {
+    "name": "LLM-jp",
+    "websiteUrl": "https://llm-jp.nii.ac.jp/en/",
+    "country": "JPN",
+    "founded": 2023
+  },
+  "valendra": {
+    "name": "Valendra Tech",
+    "websiteUrl": "https://valendra.tech/en",
+    "country": "ESP",
+    "founded": 2025
+  },
   "vllm-sr": {
     "name": "Semantic Router Labs",
     "websiteUrl": "https://vllm-sr.ai",

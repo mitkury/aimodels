@@ -81,3 +81,11 @@ document the subscription API selector `k3.2-flash`, with image and video
 input, 1,048,576 context tokens, and configurable reasoning. The
 [launch announcement](https://www.kimi.com/en/blog/kimi-k3-2-flash)
 schedules general Moonshot API access and the weight release separately.
+
+## December 26, 2026 audit
+
+[OpenRouter's live endpoint list](https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.2-flash/endpoints)
+and the [Vercel AI Gateway catalog](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway)
+verify `moonshotai/kimi-k3.2-flash` for the existing `k3.2-flash` record.
+The [Moonshot model list](https://platform.kimi.ai/docs/models) still limits
+the model to Kimi Code on the creator's platform.

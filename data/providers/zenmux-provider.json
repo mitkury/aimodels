@@ -5,6 +5,13 @@
   "apiDocsUrl": "https://zenmux.ai/docs/guide/quickstart",
   "models": [
     {
+      "creator": "antgroup",
+      "include": ["inclusionAI/Ling-3.2-air"],
+      "idOverrides": {
+        "inclusionAI/Ling-3.2-air": "inclusionai/ling-3.2-air"
+      }
+    },
+    {
       "creator": "tencent",
       "include": [
         "hy4-flash"

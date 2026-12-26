@@ -1,0 +1,29 @@
+{
+  "creator": "everworld",
+  "models": [
+    {
+      "id": "EverWorld/EverWorld-Omni-1.0",
+      "name": "EverWorld Omni 1.0",
+      "license": "minimax-h3-community-license-agreement",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "video-in",
+        "audio-in",
+        "video-out",
+        "audio-out"
+      ],
+      "context": {
+        "maxOutput": 1,
+        "sizes": []
+      }
+    },
+    {
+      "id": "EverWorld/EverWorld-Omni-1.0-Turbo",
+      "extends": "EverWorld/EverWorld-Omni-1.0",
+      "overrides": {
+        "name": "EverWorld Omni 1.0 Turbo"
+      }
+    }
+  ]
+}
