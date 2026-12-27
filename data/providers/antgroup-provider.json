@@ -9,6 +9,9 @@
       "creator": "antgroup",
       "include": "all",
       "exclude": [
+        "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+        "inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1",
+        "inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1",
         "inclusionAI/Agent-Venus-35BA3B",
         "inclusionAI/Agent-Venus-125BA6B",
         "inclusionAI/LemonDecider-4B-preview",

@@ -2,6 +2,18 @@
   "creator": "nace-ai",
   "models": [
     {
+      "id": "drex-max-v2.5",
+      "extends": "drex-max-v2",
+      "overrides": {
+        "name": "Drex Max v2.5"
+      },
+      "releasedAt": "2026-12-24",
+      "aliases": [
+        "drex-latest",
+        "nacedm-latest"
+      ]
+    },
+    {
       "id": "drex-max-v2",
       "name": "Drex Max v2",
       "license": "proprietary",
@@ -14,10 +26,7 @@
         "total": 262144,
         "maxOutput": 0
       },
-      "releasedAt": "2026-12-11",
-      "aliases": [
-        "drex-latest"
-      ]
+      "releasedAt": "2026-12-11"
     }
   ]
 }

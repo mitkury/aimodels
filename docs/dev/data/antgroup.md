@@ -143,3 +143,18 @@ Their cards document text and image input, reasoning and tool parsers, and a
 262,144-token serving configuration. The smaller checkpoint uses Apache-2.0
 and the larger uses the Qwen Community License. A hosted Ant API selector
 for either checkpoint remains unverified.
+
+## December 27, 2026 audit
+
+The [Uni-Merge project](https://www.inclusion-ai.org/Uni-merge/) and the
+December 24 Apache-2.0 weight uploads for
+[0.8B DomainMix](https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1/commit/84cb468ffbc4b56b883f104847d26b6cfde0b67f)
+and [0.8B General](https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1/commit/7808daeecea84b29954022cecc53350d0453b38b)
+document standalone text and image reasoning models. On December 27 the
+creator added Q8_0, Q4_K_M and F16 vision projector files to those
+[DomainMix](https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1/tree/main/gguf)
+and [General](https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1/tree/main/gguf)
+repositories and to the
+[4B DomainMix checkpoint](https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1/commit/67684961d2ed3e977af9ec9b3ff0a914e90ccb3d).
+Their configurations specify 262,144 positions. Verified availability is
+for local use.

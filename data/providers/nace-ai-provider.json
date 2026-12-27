@@ -7,6 +7,7 @@
     {
       "creator": "nace-ai",
       "include": [
+        "drex-max-v2.5",
         "drex-max-v2"
       ]
     }

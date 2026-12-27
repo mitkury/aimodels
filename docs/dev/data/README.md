@@ -47,6 +47,7 @@ metadata. Read the page that matches the model file being changed:
 - [LG AI Research](./lgai.md)
 - [Liquid AI](./liquid.md)
 - [LLM-jp](./llm-jp.md)
+- [Loyal AI](./loyal.md)
 - [Meta](./meta.md)
 - [MagicPath](./magicpath.md)
 - [Meituan](./meituan.md)

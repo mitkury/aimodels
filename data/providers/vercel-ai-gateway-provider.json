@@ -227,6 +227,14 @@
       }
     },
     {
+      "creator": "nace-ai",
+      "include": [
+        "drex-max-v2.5",
+        "drex-max-v2"
+      ],
+      "idPrefix": "nace-ai/"
+    },
+    {
       "creator": "kimi",
       "include": ["k3.2-flash"],
       "idOverrides": {"k3.2-flash": "moonshotai/kimi-k3.2-flash"}

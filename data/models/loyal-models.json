@@ -1,0 +1,25 @@
+{
+  "creator": "loyal",
+  "models": [
+    {
+      "id": "LoyalAI/Loyal-Puli-1.5-30B",
+      "name": "Loyal Puli 1.5 30B",
+      "license": "no-anthropic-license-v1.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "reason",
+        "fn-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 131072,
+        "maxOutput": null
+      },
+      "aliases": [
+        "LoyalAI/Loyal-Puli-1.5-30B-GGUF"
+      ]
+    }
+  ]
+}

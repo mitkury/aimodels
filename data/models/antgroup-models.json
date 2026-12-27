@@ -2,6 +2,57 @@
   "creator": "antgroup",
   "models": [
     {
+      "id": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+      "name": "Uni-Merge Qwen3.5 0.8B DomainMix 16-in-1",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "img-in",
+        "txt-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1",
+      "name": "Uni-Merge Qwen3.5 0.8B General 10-in-1",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "img-in",
+        "txt-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1",
+      "name": "Uni-Merge Qwen3.5 4B DomainMix 16-in-1",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "img-in",
+        "txt-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      }
+    },
+    {
       "id": "inclusionAI/Agent-Venus-35BA3B",
       "name": "Agent-Venus 35B A3B",
       "license": "apache-2.0",
