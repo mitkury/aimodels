@@ -89,3 +89,13 @@ and the [Vercel AI Gateway catalog](https://vercel.com/changelog/kimi-k3-2-flash
 verify `moonshotai/kimi-k3.2-flash` for the existing `k3.2-flash` record.
 The [Moonshot model list](https://platform.kimi.ai/docs/models) still limits
 the model to Kimi Code on the creator's platform.
+
+## December 28, 2026 audit
+
+The [current Moonshot model list](https://platform.kimi.ai/docs/models)
+and [K3.2 Flash quickstart](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
+document the pay-as-you-go selector `kimi-k3.2-flash` at
+`api.moonshot.ai/v1`, with the usual funded-account requirement.
+The guide links strict JSON Schema support and states that
+`max_completion_tokens` defaults to 131,072 and can be set to 1,048,576.
+The shared context is 1,048,576 tokens. Kimi Code uses `k3.2-flash`.

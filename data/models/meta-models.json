@@ -2,6 +2,13 @@
   "creator": "meta",
   "models": [
     {
+      "id": "meta-models/Muse-Glimmer-1.5-30B:tee",
+      "extends": "meta-models/Muse-Glimmer-1.5-30B",
+      "overrides": {
+        "name": "Muse Glimmer 1.5 30B (TEE)"
+      }
+    },
+    {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "name": "Muse Glimmer 1.5 30B",
       "license": "apache-2.0",

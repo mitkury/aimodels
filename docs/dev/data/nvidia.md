@@ -143,3 +143,12 @@ December 21 cloud route `nemotron-3.5-super:cloud` and the local default
 retires Nemotron 3 Ultra on Model APIs. The
 [Nemotron 3.5 Super VL card](https://www.baseten.co/library/nemotron-35-super-vl/)
 confirms the replacement `nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B`.
+
+## December 28, 2026 audit
+
+OpenRouter's [Nano 30B card](https://openrouter.ai/nvidia/nemotron-3-nano-30b-a3b)
+says no provider has served `nvidia/nemotron-3-nano-30b-a3b` since December 22.
+Its [live decisions list](https://openrouter.ai/api/v1/models?output_modalities=decisions)
+includes paid `nvidia/nemotron-3.5-decision-8b`. Its
+[free-tier endpoint lookup](https://openrouter.ai/api/v1/models/nvidia/nemotron-3.5-decision-8b:free/endpoints)
+returns HTTP 404.

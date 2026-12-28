@@ -104,10 +104,8 @@ def test_provider_specific_model_ids():
         models.id("claude-sonnet-4-5-20250929").id_for("openrouter")
         == "anthropic/claude-sonnet-4.5"
     )
-    assert (
-        models.id("gemini-2.5-pro-preview-06-05").id_for("openrouter")
-        == "google/gemini-2.5-pro-preview"
-    )
+    assert models.id("gemini-2.5-pro-preview-06-05").id_for("openrouter") is None
+    assert models.id("k3.2-flash").id_for("kimi") == "kimi-k3.2-flash"
     assert (
         models.id("lyria-3-pro-preview").id_for("openrouter")
         == "google/lyria-3-pro-preview"

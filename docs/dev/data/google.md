@@ -350,3 +350,16 @@ uses `google/gemini-helium`.
 [Databricks Unity Gateway](https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models#google-gemini-helium) documents `system.ai.gemini-helium`.
 
 [LiveKit Inference](https://docs.livekit.io/agents/models/decision/) serves `google/gemini-decision-2`.
+
+## December 28, 2026 audit
+
+OpenRouter's December 28 retirement listings cover
+[`google/gemini-3-pro-image-preview`](https://openrouter.ai/google/gemini-3-pro-image-preview),
+[`google/gemini-3.1-flash-image-preview`](https://openrouter.ai/google/gemini-3.1-flash-image-preview),
+[`google/gemini-3.1-flash-lite-preview`](https://openrouter.ai/google/gemini-3.1-flash-lite-preview),
+and [Gemini 2.5 Pro Preview 06-05](https://openrouter.ai/models?fmt=table&supported_parameters=temperature)
+(`google/gemini-2.5-pro-preview`). The
+[live model list](https://openrouter.ai/api/v1/models?output_modalities=all)
+omits all four, and their endpoint lookups return HTTP 404.
+The stable 3 Pro Image, 3.1 Flash Image, and 3.1 Flash Lite routes
+remain available.

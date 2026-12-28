@@ -56,11 +56,7 @@ fn resolves_canonical_ids_for_each_provider() {
             "openrouter",
             "anthropic/claude-sonnet-4.5",
         ),
-        (
-            "gemini-2.5-pro-preview-06-05",
-            "openrouter",
-            "google/gemini-2.5-pro-preview",
-        ),
+        ("k3.2-flash", "kimi", "kimi-k3.2-flash"),
         (
             "Qwen/Qwen3.8-2.4T-A95B",
             "openrouter",
@@ -85,6 +81,13 @@ fn resolves_canonical_ids_for_each_provider() {
             "{expected} on {provider}"
         );
     }
+    assert_eq!(
+        models()
+            .id("gemini-2.5-pro-preview-06-05")
+            .unwrap()
+            .id_for("openrouter"),
+        None
+    );
     assert_eq!(
         models()
             .id("gpt-realtime-2.1")

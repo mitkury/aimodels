@@ -30,9 +30,8 @@ describe('aimodels package', () => {
     expect(models.id('claude-sonnet-4-5-20250929')?.idFor('openrouter')).toBe(
       'anthropic/claude-sonnet-4.5'
     );
-    expect(models.id('gemini-2.5-pro-preview-06-05')?.idFor('openrouter')).toBe(
-      'google/gemini-2.5-pro-preview'
-    );
+    expect(models.id('gemini-2.5-pro-preview-06-05')?.idFor('openrouter')).toBeUndefined();
+    expect(models.id('k3.2-flash')?.idFor('kimi')).toBe('kimi-k3.2-flash');
     expect(models.id('lyria-3-pro-preview')?.idFor('openrouter')).toBe(
       'google/lyria-3-pro-preview'
     );

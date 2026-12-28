@@ -157,3 +157,12 @@ and [Foundry partner model catalog](https://learn.microsoft.com/en-us/azure/foun
 establish the public-preview catalog selectors `muse-wonder-1.0`,
 `muse-spark-1.3`, and `muse-ember-1.1`. The Foundry deployments take
 text and image input and use the name of the deployment at runtime.
+
+## December 28, 2026 audit
+
+[OpenRouter's TEE model page](https://openrouter.ai/meta/muse-glimmer-1.5:tee)
+and [endpoint list](https://openrouter.ai/api/v1/models/meta/muse-glimmer-1.5:tee/endpoints)
+identify Chutes for `meta/muse-glimmer-1.5:tee`.
+The [Chutes live model list](https://llm.chutes.ai/v1/models) serves
+the NVFP4 checkpoint as `meta/Muse-Glimmer-1.5-30B-TEE` and advertises
+text and image input and a 65,536-token output limit on that route.

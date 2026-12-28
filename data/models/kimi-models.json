@@ -12,12 +12,13 @@
         "video-in",
         "txt-out",
         "reason",
-        "fn-out"
+        "fn-out",
+        "json-out"
       ],
       "context": {
         "type": "token",
         "total": 1048576,
-        "maxOutput": null
+        "maxOutput": 1048576
       },
       "releasedAt": "2026-12-22"
     },

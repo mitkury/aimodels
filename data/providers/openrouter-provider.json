@@ -248,18 +248,14 @@
         "gemini-3.1-flash-lite",
         "gemini-3-flash-preview",
         "gemini-3.1-pro-preview",
-        "gemini-3-pro-image-preview",
-        "gemini-3.1-flash-image-preview",
         "gemini-3.1-flash-image",
         "gemini-3.1-flash-lite-image",
         "gemini-3-pro-image",
         "lyria-3-clip-preview",
         "lyria-3-pro-preview",
-        "gemini-2.5-pro-preview-06-05",
         "gemini-2.5-flash-lite",
         "gemini-2.5-flash-preview-tts",
         "gemini-2.5-pro-preview-tts",
-        "gemini-3.1-flash-lite-preview",
         "gemma-3-4b-it",
         "gemma-3-12b-it",
         "gemma-3-27b-it",
@@ -267,7 +263,6 @@
       ],
       "idPrefix": "google/",
       "idOverrides": {
-        "gemini-2.5-pro-preview-06-05": "google/gemini-2.5-pro-preview",
         "gemini-2.5-flash-preview-tts": "google/gemini-2.5-flash-tts",
         "gemini-2.5-pro-preview-tts": "google/gemini-2.5-pro-tts"
       }
@@ -285,12 +280,14 @@
         "muse-spark-1.2",
         "muse-spark-1.3",
         "meta-models/Muse-Glimmer-1.5-30B",
+        "meta-models/Muse-Glimmer-1.5-30B:tee",
         "meta-models/Muse-Glimmer-30B",
         "meta-llama/llama-guard-4-12b"
       ],
       "idPrefix": "meta/",
       "idOverrides": {
         "meta-models/Muse-Glimmer-1.5-30B": "meta/muse-glimmer-1.5",
+        "meta-models/Muse-Glimmer-1.5-30B:tee": "meta/muse-glimmer-1.5:tee",
         "meta-models/Muse-Glimmer-30B": "meta/muse-glimmer-30b",
         "muse-image-2.0": "meta/muse-image-2",
         "muse-video-2.0": "meta/muse-video-2",
@@ -304,12 +301,10 @@
       "creator": "nvidia",
       "include": [
         "nvidia/nemotron-3.5-decision-8b",
-        "nvidia/nemotron-3.5-decision-8b:free",
         "nvidia/nemotron-3.5-super-vl-120b-a12b",
         "nvidia/nemotron-3.5-lightning-30b-a3b",
         "nvidia/nemotron-3-ultra-550b-a55b",
         "nvidia/nemotron-3-super-120b-a12b",
-        "nvidia/nemotron-3-nano-30b-a3b",
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
       ],
       "idOverrides": {
@@ -420,7 +415,7 @@
       "include": ["toolcall", "toolcall-fast"],
       "idOverrides": {
         "toolcall": "scaledown/toolcall:free",
-        "toolcall-fast": "scaledown/toolcall-fast:free"
+        "toolcall-fast": "scaledown/toolcall-fast"
       }
     },
     {

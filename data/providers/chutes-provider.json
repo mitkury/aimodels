@@ -5,6 +5,15 @@
   "apiDocsUrl": "https://llm.chutes.ai/v1/models",
   "models": [
     {
+      "creator": "meta",
+      "include": [
+        "meta-models/Muse-Glimmer-1.5-30B:tee"
+      ],
+      "idOverrides": {
+        "meta-models/Muse-Glimmer-1.5-30B:tee": "meta/Muse-Glimmer-1.5-30B-TEE"
+      }
+    },
+    {
       "creator": "tencent",
       "include": [
         "tencent/Hy4.1-flash:tee"
