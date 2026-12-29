@@ -1,0 +1,14 @@
+{
+  "id": "sand-ai",
+  "name": "Sand AI",
+  "apiUrl": "https://api.sand.ai",
+  "apiDocsUrl": "https://platform.sand.ai/docs/api-reference",
+  "models": [
+    {
+      "creator": "sand-ai",
+      "include": [
+        "magi-2"
+      ]
+    }
+  ]
+}

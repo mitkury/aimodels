@@ -2,6 +2,34 @@
   "creator": "meta",
   "models": [
     {
+      "id": "facebook/stem-fission",
+      "name": "Stem Fission v1 Large",
+      "license": "mit",
+      "capabilities": [
+        "audio-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "facebook/stem-fission:v1-Small",
+      "extends": "facebook/stem-fission",
+      "overrides": {
+        "name": "Stem Fission v1 Small"
+      }
+    },
+    {
+      "id": "facebook/stem-fission:dereverb-v1-Large",
+      "extends": "facebook/stem-fission",
+      "overrides": {
+        "name": "Stem Fission Dereverb v1 Large"
+      }
+    },
+    {
       "id": "meta-models/Muse-Glimmer-1.5-30B:tee",
       "extends": "meta-models/Muse-Glimmer-1.5-30B",
       "overrides": {

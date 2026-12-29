@@ -2,6 +2,13 @@
   "creator": "zai",
   "models": [
     {
+      "id": "accounts/fireworks/routers/glm-5p4-spot",
+      "extends": "glm-5.4",
+      "overrides": {
+        "name": "GLM-5.4 Spot (Fireworks)"
+      }
+    },
+    {
       "id": "zai-org/GLM-5.3-Fast",
       "extends": "glm-5.3",
       "overrides": {

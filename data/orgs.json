@@ -1,4 +1,16 @@
 {
+  "laion": {
+    "name": "LAION",
+    "websiteUrl": "https://laion.ai/",
+    "country": "DEU",
+    "founded": 2021
+  },
+  "sand-ai": {
+    "name": "Sand.ai",
+    "websiteUrl": "https://sand.ai/",
+    "country": "CHN",
+    "founded": 2024
+  },
   "loyal": {
     "name": "Loyal AI",
     "websiteUrl": "https://loyal.ai/",

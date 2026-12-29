@@ -1,0 +1,43 @@
+{
+  "creator": "sand-ai",
+  "models": [
+    {
+      "id": "magi-2-5",
+      "extends": "magi-2",
+      "overrides": {
+        "name": "MAGI-2.5",
+        "license": "proprietary",
+        "context": {
+          "maxOutput": 1,
+          "sizes": [
+            "1080p"
+          ]
+        }
+      }
+    },
+    {
+      "id": "magi-2",
+      "name": "MAGI-2",
+      "license": "magi-model-community-license",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "video-in",
+        "audio-in",
+        "video-out",
+        "audio-out"
+      ],
+      "context": {
+        "maxOutput": 1,
+        "sizes": [
+          "540p",
+          "720p",
+          "1080p"
+        ]
+      },
+      "aliases": [
+        "sand-ai/MAGI-2"
+      ]
+    }
+  ]
+}

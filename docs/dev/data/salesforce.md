@@ -14,3 +14,9 @@ The [model card](https://huggingface.co/salesforce-sovereign-intelligence/SOV-Om
 specifies audio and text input, text and tool-call output, optional reasoning,
 and a supported 32K-token context. The base language configuration advertises
 a larger position count. Use the model card's supported limit.
+
+## December 29, 2026 audit
+
+[DeepInfra's serving card](https://deepinfra.com/salesforce-sovereign-intelligence/SOV-Omni-1-Mini)
+documents the exact `salesforce-sovereign-intelligence/SOV-Omni-1-Mini`
+selector at `api.deepinfra.com/v1/openai` for the existing checkpoint.

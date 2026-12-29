@@ -7,6 +7,7 @@
     {
       "creator": "vllm-sr",
       "include": [
+        "vllm-sr/mobius-1-flash",
         "vllm-sr/mobius-1"
       ]
     }

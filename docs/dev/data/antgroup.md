@@ -158,3 +158,21 @@ repositories and to the
 [4B DomainMix checkpoint](https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1/commit/67684961d2ed3e977af9ec9b3ff0a914e90ccb3d).
 Their configurations specify 262,144 positions. Verified availability is
 for local use.
+
+## December 29, 2026 audit
+
+The [Duo inference repository](https://github.com/inclusionAI/Duo) and
+[Causal Base bundle](https://huggingface.co/inclusionAI/Duo-1.2-causal-base)
+document full-duplex audio and video inputs and outputs.
+The [four-step Distill](https://huggingface.co/inclusionAI/Duo-1.2-distill)
+and [FP8 Distill](https://huggingface.co/inclusionAI/Duo-1.2-distill-quant)
+weights are overlays that load alongside Causal Base. All use the
+[MiniMax H3 Community License](https://huggingface.co/inclusionAI/Duo-1.2-causal-base/blob/main/LICENSE),
+which limits the territories where it grants rights.
+
+Ant Digital's [DT-OCR release](https://github.com/ant-research/DT-OCR)
+and [December 28 weight upload](https://huggingface.co/inclusionAI/DT-OCR-1.0/commit/cee6d9c16fba1ee81d8701832f0c7605fcf469ef)
+verify the Apache-2.0 model `inclusionAI/DT-OCR-1.0`. It reads document
+images and produces text, OTSL tables, or LaTeX formulas. Its text
+configuration has 262,144 positions. The 16,384-token generation setting
+in the example is a request budget.

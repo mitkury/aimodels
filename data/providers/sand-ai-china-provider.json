@@ -1,0 +1,15 @@
+{
+  "id": "sand-ai-china",
+  "name": "Sand AI China",
+  "apiUrl": "https://api.sandai.cn",
+  "apiDocsUrl": "https://platform.sandai.cn/docs/api-reference/",
+  "models": [
+    {
+      "creator": "sand-ai",
+      "include": [
+        "magi-2",
+        "magi-2-5"
+      ]
+    }
+  ]
+}

@@ -9,6 +9,7 @@
       "creator": "zai",
       "include": "all",
       "exclude": [
+        "accounts/fireworks/routers/glm-5p4-spot",
         "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
         "zai-org/GLM-5.3-Fast"
       ]

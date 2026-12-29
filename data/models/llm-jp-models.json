@@ -2,6 +2,27 @@
   "creator": "llm-jp",
   "models": [
     {
+      "id": "llm-jp/sci-llm-jp-4-8b-thinking",
+      "name": "Sci-LLM-jp-4 8B Thinking",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "reason",
+        "fn-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 65536,
+        "maxOutput": null
+      },
+      "languages": [
+        "en",
+        "ja"
+      ]
+    },
+    {
       "id": "llm-jp/llm-jp-4.2-8b-thinking",
       "name": "LLM-jp 4.2 8B Thinking",
       "license": "apache-2.0",

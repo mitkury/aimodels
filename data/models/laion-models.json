@@ -1,0 +1,32 @@
+{
+  "creator": "laion",
+  "models": [
+    {
+      "id": "laion/Humaneness-Jukebox-1.0",
+      "name": "Humaneness Jukebox 1.0",
+      "license": "mitnc-1.1",
+      "capabilities": [
+        "txt-in",
+        "audio-out"
+      ],
+      "context": {
+        "type": "audio-out",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "laion/humaneness-music-ears",
+      "name": "Humaneness Music EARS 1.0",
+      "license": "mitnc-1.1",
+      "capabilities": [
+        "audio-in"
+      ],
+      "context": {
+        "type": "audio-in",
+        "total": null,
+        "maxOutput": 0
+      }
+    }
+  ]
+}

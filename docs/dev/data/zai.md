@@ -108,3 +108,10 @@ verifies the preview selector `accounts/fireworks/routers/glm-5p3-flash-ultrafas
 for a faster serving tier of GLM-5.3 Flash. The
 [Baseten December 23 shutdown notice](https://www.baseten.co/resources/changelog/model-api-deprecations-for-december-23-2026/)
 retires GLM-5.2 Fast and directs callers to `zai-org/GLM-5.3-Fast`.
+
+## December 29, 2026 audit
+
+The [Fireworks December 28 changelog](https://docs.fireworks.ai/updates/changelog#2026-12-28)
+documents the Spot selector `accounts/fireworks/routers/glm-5p4-spot`.
+It also confirms the standard selector `accounts/fireworks/models/glm-5p4`,
+which accepts a separate `service_tier: "spot"` request option.

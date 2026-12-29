@@ -166,3 +166,12 @@ identify Chutes for `meta/muse-glimmer-1.5:tee`.
 The [Chutes live model list](https://llm.chutes.ai/v1/models) serves
 the NVFP4 checkpoint as `meta/Muse-Glimmer-1.5-30B-TEE` and advertises
 text and image input and a 65,536-token output limit on that route.
+
+## December 29, 2026 audit
+
+The [Stem Fission weight commit](https://huggingface.co/facebook/stem-fission/commit/ae009a93ae9a4eeecc05568b55ce9f13056ca335)
+and [reference implementation](https://github.com/facebookresearch/stem-fission)
+publish MIT audio-to-audio weights. The local CLI defaults to `v1-Large`
+and also accepts `v1-Small` and `dereverb-v1-Large`. The first two
+separate four musical stems. The dereverb checkpoint separates isolated
+vocals into vocals and reverb.

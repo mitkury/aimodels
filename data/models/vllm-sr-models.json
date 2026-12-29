@@ -2,6 +2,26 @@
   "creator": "vllm-sr",
   "models": [
     {
+      "id": "vllm-sr/mobius-1-flash",
+      "name": "MOBIUS-1 Flash",
+      "license": "apache-2.0",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "video-in"
+      ],
+      "context": {
+        "type": "token",
+        "total": 65536,
+        "maxOutput": 0
+      },
+      "releasedAt": "2026-12-28",
+      "aliases": [
+        "vllm-sr/mobius-1-flash-FP8",
+        "vllm-sr/mobius-1-flash-INT4"
+      ]
+    },
+    {
       "id": "vllm-sr/mobius-1",
       "name": "MOBIUS-1",
       "license": "apache-2.0",

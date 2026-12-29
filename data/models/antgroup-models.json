@@ -2,6 +2,44 @@
   "creator": "antgroup",
   "models": [
     {
+      "id": "inclusionAI/Duo-1.2-causal-base",
+      "name": "Duo 1.2 Causal Base",
+      "license": "minimax-h3-community-license-agreement",
+      "capabilities": [
+        "audio-in",
+        "video-in",
+        "audio-out",
+        "video-out"
+      ],
+      "context": {
+        "maxOutput": 1,
+        "sizes": []
+      }
+    },
+    {
+      "id": "inclusionAI/Duo-1.2-distill",
+      "extends": "inclusionAI/Duo-1.2-causal-base",
+      "overrides": {
+        "name": "Duo 1.2 Distill"
+      },
+      "aliases": ["inclusionAI/Duo-1.2-distill-quant"]
+    },
+    {
+      "id": "inclusionAI/DT-OCR-1.0",
+      "name": "DT-OCR 1.0",
+      "license": "apache-2.0",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      }
+    },
+    {
       "id": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
       "name": "Uni-Merge Qwen3.5 0.8B DomainMix 16-in-1",
       "license": "apache-2.0",

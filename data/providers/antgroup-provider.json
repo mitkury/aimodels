@@ -9,6 +9,9 @@
       "creator": "antgroup",
       "include": "all",
       "exclude": [
+        "inclusionAI/Duo-1.2-causal-base",
+        "inclusionAI/Duo-1.2-distill",
+        "inclusionAI/DT-OCR-1.0",
         "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
         "inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1",
         "inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1",

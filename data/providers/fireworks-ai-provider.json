@@ -7,8 +7,13 @@
     {
       "creator": "zai",
       "include": [
+        "accounts/fireworks/routers/glm-5p4-spot",
+        "glm-5.4",
         "accounts/fireworks/routers/glm-5p3-flash-ultrafast"
-      ]
+      ],
+      "idOverrides": {
+        "glm-5.4": "accounts/fireworks/models/glm-5p4"
+      }
     },
     {
       "creator": "minimax",
