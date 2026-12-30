@@ -9,6 +9,7 @@
       "creator": "antgroup",
       "include": "all",
       "exclude": [
+        "inclusionAI/LLaDA3.0-Live",
         "inclusionAI/Duo-1.2-causal-base",
         "inclusionAI/Duo-1.2-distill",
         "inclusionAI/DT-OCR-1.0",

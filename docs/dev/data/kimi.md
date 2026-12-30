@@ -99,3 +99,9 @@ document the pay-as-you-go selector `kimi-k3.2-flash` at
 The guide links strict JSON Schema support and states that
 `max_completion_tokens` defaults to 131,072 and can be set to 1,048,576.
 The shared context is 1,048,576 tokens. Kimi Code uses `k3.2-flash`.
+
+## December 30, 2026 audit
+
+[Fireworks' December 28 Ultra-fast launch notes](https://forum.fireworks.ai/t/new-models-on-the-fireworks-ai-ultra-fast-tier/175)
+document `accounts/fireworks/routers/kimi-k3p1-pro-ultrafast` on the
+Fireworks serverless API in preview.

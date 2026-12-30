@@ -8,6 +8,7 @@
     {
       "creator": "qwen",
       "include": [
+        "qwen-image-3.5",
         "qwen4-max"
       ]
     }

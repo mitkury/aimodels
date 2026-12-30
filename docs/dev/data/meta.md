@@ -175,3 +175,11 @@ publish MIT audio-to-audio weights. The local CLI defaults to `v1-Large`
 and also accepts `v1-Small` and `dereverb-v1-Large`. The first two
 separate four musical stems. The dereverb checkpoint separates isolated
 vocals into vocals and reverb.
+
+## December 30, 2026 audit
+
+[Fireworks' December 29 changelog](https://docs.fireworks.ai/updates/changelog)
+adds the preview `accounts/fireworks/routers/muse-spark-open-ultrafast`
+selector. Its [serverless model page](https://app.fireworks.ai/models/fireworks/muse-spark-open)
+also verifies the standard `accounts/fireworks/models/muse-spark-open`
+selector for the same checkpoint.

@@ -1,0 +1,50 @@
+{
+  "creator": "simeron",
+  "models": [
+    {
+      "id": "SimeronAI/Marlin-4B",
+      "name": "Marlin-4B",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "SimeronAI/Marlin-9B",
+      "name": "Marlin-9B",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "SimeronAI/Marlin-4B-Dory",
+      "name": "Marlin-4B-Dory",
+      "license": "openmdw-1.1",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      }
+    }
+  ]
+}

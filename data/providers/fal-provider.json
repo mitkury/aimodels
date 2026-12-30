@@ -5,6 +5,28 @@
   "apiDocsUrl": "https://fal.ai/models/tbc/mischief/mischief-2/image-to-video/api",
   "models": [
     {
+      "creator": "qwen",
+      "include": [
+        "qwen-image-3.5",
+        "alibaba/qwen-image-3.5/text-to-image"
+      ],
+      "idOverrides": {
+        "qwen-image-3.5": "alibaba/qwen-image-3.5/edit"
+      }
+    },
+    {
+      "creator": "krea",
+      "include": [
+        "image/krea/krea-2/medium",
+        "image/krea/krea-2/large",
+        "krea/v2/medium/turbo/image-to-image"
+      ],
+      "idOverrides": {
+        "image/krea/krea-2/medium": "krea/v2/medium/image-to-image",
+        "image/krea/krea-2/large": "krea/v2/large/image-to-image"
+      }
+    },
+    {
       "creator": "tbc",
       "include": [
         "tbc/mischief-2"

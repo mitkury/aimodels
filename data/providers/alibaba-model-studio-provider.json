@@ -28,6 +28,7 @@
     {
       "creator": "qwen",
       "include": [
+        "qwen-image-3.5",
         "qwen-image-3.0",
         "qwen-image-3.0-pro",
         "qwen4-max",

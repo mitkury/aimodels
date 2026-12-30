@@ -15,6 +15,8 @@
         "qwen-audio-3.1-asr-flash",
         "qwen-audio-3.1-asr-flash-filetrans",
         "qwen-audio-3.1-tts-next",
+        "qwen-image-3.5",
+        "alibaba/qwen-image-3.5/text-to-image",
         "qwen-image-3.0",
         "qwen-audio-3.1-tts-plus",
         "qwen-audio-3.1-tts-flash",

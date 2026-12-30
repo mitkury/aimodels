@@ -176,3 +176,12 @@ verify the Apache-2.0 model `inclusionAI/DT-OCR-1.0`. It reads document
 images and produces text, OTSL tables, or LaTeX formulas. Its text
 configuration has 262,144 positions. The 16,384-token generation setting
 in the example is a request budget.
+
+## December 30, 2026 audit
+
+The [LLaDA 3.0 Live model card](https://huggingface.co/inclusionAI/LLaDA3.0-Live)
+and [checkpoint upload](https://huggingface.co/inclusionAI/LLaDA3.0-Live/commit/3d3a73a77a570d88d3948000ee6bae9fc1849645)
+establish the downloadable Apache 2.0 speech model. The repository ships
+Thinker and Talker weights and their token router. It documents full-duplex
+English and Chinese audio, generated text and speech, and local agent
+delegation. The catalog leaves audio limits and hosted serving unspecified.

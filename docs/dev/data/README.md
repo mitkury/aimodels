@@ -83,6 +83,7 @@ metadata. Read the page that matches the model file being changed:
 - [SenseTime](./sensetime.md)
 - [Shanghai Artificial Intelligence Laboratory](./internlm.md)
 - [Shanghai Innovation Institute (OpenMOSS)](./shanghai-innovation-institute.md)
+- [Simeron Technologies](./simeron.md)
 - [Soket AI](./soket.md)
 - [Sourceful](./sourceful.md)
 - [StepFun](./stepfun.md)

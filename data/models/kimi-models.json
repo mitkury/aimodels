@@ -2,6 +2,11 @@
   "creator": "kimi",
   "models": [
     {
+      "id": "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
+      "extends": "kimi-k3.1-pro",
+      "overrides": {"name": "Kimi K3.1 Pro Ultra-fast on Fireworks"}
+    },
+    {
       "id": "k3.2-flash",
       "name": "Kimi K3.2 Flash",
       "license": "proprietary",

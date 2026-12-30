@@ -112,3 +112,13 @@ identifies the checkpoint as DeepSeek V4.1 Flash 1214.
 [Fireworks' serverless tier table](https://docs.fireworks.ai/guides/spot-serverless)
 documents `accounts/fireworks/models/minimax-m3p1-flash` and
 `accounts/fireworks/routers/minimax-m3p1-flash-spot` as separate selectors.
+
+## December 30, 2026 audit
+
+[Runware's December 29 changelog](https://runware.ai/docs/changelog/models/2026)
+adds [`minimax:m4@highspeed`](https://runware.ai/docs/models/minimax-m4-highspeed)
+on its Chat Completions and Messages APIs. It documents the same million-token
+context and text, image and video inputs as the existing
+[`minimax:m4@0`](https://runware.ai/docs/models/minimax-m4) route. Forced
+`tool_choice` is available on standard M4, while Highspeed chooses its own
+tool calls.

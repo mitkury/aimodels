@@ -7,7 +7,8 @@
     {
       "creator": "openbmb",
       "include": [
-        "MiniCPM5-15B-A2.5B"
+        "MiniCPM5-15B-A2.5B",
+        "MiniCPM-o-5.5"
       ]
     }
   ]

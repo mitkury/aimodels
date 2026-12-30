@@ -2,6 +2,14 @@
   "creator": "antgroup",
   "models": [
     {
+      "id": "inclusionAI/LLaDA3.0-Live",
+      "name": "LLaDA 3.0 Live",
+      "license": "apache-2.0",
+      "capabilities": ["audio-in", "audio-out", "txt-out"],
+      "context": {"type": "audio-in", "total": null, "maxOutput": null},
+      "languages": ["zh", "en"]
+    },
+    {
       "id": "inclusionAI/Duo-1.2-causal-base",
       "name": "Duo 1.2 Causal Base",
       "license": "minimax-h3-community-license-agreement",

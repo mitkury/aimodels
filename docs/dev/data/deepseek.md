@@ -219,3 +219,11 @@ confirms that its original DeepSeek V4.1 Flash, V4.1 Flash Fast, and V4
 Flash 0731 selectors are retired. The [1017](https://www.baseten.co/library/deepseek-v41-flash-1017/)
 and [1017 Fast](https://www.baseten.co/library/deepseek-v41-flash-1017-fast)
 cards document their active replacements.
+
+## December 30, 2026 audit
+
+[Fireworks' December 28 Ultra-fast launch notes](https://forum.fireworks.ai/t/new-models-on-the-fireworks-ai-ultra-fast-tier/175)
+document `accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast`
+as generally available and
+`accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast` as preview.
+Both are dedicated serving routes for the existing checkpoints.

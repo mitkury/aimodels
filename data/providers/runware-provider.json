@@ -1,0 +1,19 @@
+{
+  "id": "runware",
+  "name": "Runware",
+  "apiUrl": "https://api.runware.ai/v1",
+  "apiDocsUrl": "https://runware.ai/docs/tools/compatible-apis",
+  "models": [
+    {
+      "creator": "minimax",
+      "include": [
+        "MiniMax-M4",
+        "MiniMax-M4-Highspeed"
+      ],
+      "idOverrides": {
+        "MiniMax-M4": "minimax:m4@0",
+        "MiniMax-M4-Highspeed": "minimax:m4@highspeed"
+      }
+    }
+  ]
+}

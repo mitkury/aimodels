@@ -2,6 +2,28 @@
   "creator": "krea",
   "models": [
     {
+      "id": "image/krea/krea-2/medium",
+      "name": "Krea 2 Medium",
+      "license": "proprietary",
+      "capabilities": ["txt-in", "img-in", "img-out"],
+      "context": {"maxOutput": 1, "sizes": ["1K"]}
+    },
+    {
+      "id": "image/krea/krea-2/large",
+      "name": "Krea 2 Large",
+      "license": "proprietary",
+      "capabilities": ["txt-in", "img-in", "img-out"],
+      "context": {"maxOutput": 1, "sizes": ["1K"]}
+    },
+    {
+      "id": "krea/v2/medium/turbo/image-to-image",
+      "extends": "image/krea/krea-2/medium",
+      "overrides": {
+        "name": "Krea 2 Medium Turbo on fal",
+        "context": {"maxOutput": 1, "sizes": []}
+      }
+    },
+    {
       "id": "image/krea/krea-3",
       "name": "Krea 3",
       "license": "proprietary",

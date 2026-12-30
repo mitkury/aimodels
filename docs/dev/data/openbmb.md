@@ -19,3 +19,19 @@ tool calling, hybrid thinking and a 524,288-token context. It also specifies
 the hosted model ID `MiniCPM5-15B-A2.5B` at `https://api.modelbest.cn/v1`.
 The Base, Midtrain and SFT checkpoints are earlier training stages. DSpark
 is a draft model used with the final checkpoint.
+
+## December 30, 2026 audit
+
+[OpenBMB's release log](https://github.com/OpenBMB/MiniCPM-o/blob/main/README_zh.md)
+dates the MiniCPM-o 5.5 API to December 23 and the open-weight release to
+December 29. The [global API guide](https://platform.modelbest.ai/console/docs/api/o5_5)
+and [mainland China guide](https://platform.modelbest.cn/console/docs/api/o5_5)
+document the `MiniCPM-o-5.5` realtime WebSocket selector. The
+[Apache 2.0 weight card](https://huggingface.co/openbmb/MiniCPM-o-5_5),
+[weight upload](https://huggingface.co/openbmb/MiniCPM-o-5_5/commit/a8fb4fcb80a2ba19c85b46196a8f9a2c8e9ca79c)
+and [configuration](https://huggingface.co/openbmb/MiniCPM-o-5_5/blob/main/config.json)
+establish the downloadable checkpoint, its input and output modalities, and
+a 262,144-token local position limit. The hosted limit is unspecified. The
+[official collection](https://huggingface.co/collections/openbmb/minicpm-o-55)
+lists GGUF, AWQ and GPTQ builds of the same model. DSpark is a speculative
+decoding draft for the text/vision path.

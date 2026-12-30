@@ -238,3 +238,15 @@ The OpenRouter [endpoint list](https://openrouter.ai/api/v1/models/qwen/qwen3.8-
 returned no endpoints for `qwen/qwen3.8-flash-next`, and the selector was
 absent from the active model list. Removed the provider mapping and preserved
 the public Flash Next checkpoint.
+
+## December 30, 2026 audit
+
+[QwenCloud's December 30 release notes](https://docs.qwencloud.com/changelog/models)
+and [Model Studio's release notes](https://www.alibabacloud.com/help/en/model-studio/newly-released-models)
+list `qwen-image-3.5`. The [Model Studio API reference](https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference)
+documents text-to-image, image editing with up to ten references, RGBA support
+and up to six outputs. The [Token Plan notice](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/token-plan-product-updates)
+confirms the same selector. [fal's catalog](https://fal.ai/explore) documents
+separate `alibaba/qwen-image-3.5/edit` and
+`alibaba/qwen-image-3.5/text-to-image` endpoints. The editing route maps to
+the unified model and the text-only route has a narrower capability record.

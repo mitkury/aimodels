@@ -672,11 +672,9 @@
     {
       "creator": "recraft",
       "include": [
-        "recraftv2",
         "recraftv4_1_flash_v2"
       ],
       "idOverrides": {
-        "recraftv2": "recraft/recraft-v2",
         "recraftv4_1_flash_v2": "recraft/recraft-v4.1-flash-v2"
       }
     }

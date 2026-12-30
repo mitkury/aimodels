@@ -1,0 +1,14 @@
+{
+  "id": "openbmb-global",
+  "name": "MiniCPM Open Platform (Global)",
+  "apiUrl": "https://api.modelbest.ai/v1",
+  "apiDocsUrl": "https://platform.modelbest.ai/console/docs/api/o5_5",
+  "models": [
+    {
+      "creator": "openbmb",
+      "include": [
+        "MiniCPM-o-5.5"
+      ]
+    }
+  ]
+}

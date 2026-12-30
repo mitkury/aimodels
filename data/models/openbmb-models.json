@@ -2,6 +2,20 @@
   "creator": "openbmb",
   "models": [
     {
+      "id": "MiniCPM-o-5.5",
+      "name": "MiniCPM-o 5.5",
+      "license": "apache-2.0",
+      "aliases": [
+        "openbmb/MiniCPM-o-5_5",
+        "openbmb/MiniCPM-o-5_5-gguf",
+        "openbmb/MiniCPM-o-5_5-AWQ",
+        "openbmb/MiniCPM-o-5_5-GPTQ"
+      ],
+      "capabilities": ["chat", "txt-in", "img-in", "video-in", "audio-in", "txt-out", "audio-out", "reason", "fn-out"],
+      "context": {"type": "token", "total": 262144, "maxOutput": null},
+      "releasedAt": "2026-12-23"
+    },
+    {
       "id": "MiniCPM5-15B-A2.5B",
       "name": "MiniCPM5-15B-A2.5B",
       "license": "apache-2.0",

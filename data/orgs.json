@@ -1,4 +1,10 @@
 {
+  "simeron": {
+    "name": "Simeron Technologies",
+    "websiteUrl": "https://simeron.ai",
+    "country": "GRC",
+    "founded": 2020
+  },
   "laion": {
     "name": "LAION",
     "websiteUrl": "https://laion.ai/",

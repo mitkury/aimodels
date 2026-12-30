@@ -2,6 +2,22 @@
   "creator": "qwen",
   "models": [
     {
+      "id": "qwen-image-3.5",
+      "name": "Qwen-Image 3.5",
+      "license": "proprietary",
+      "capabilities": ["txt-in", "img-in", "img-out"],
+      "context": {"maxOutput": 6, "sizes": []},
+      "releasedAt": "2026-12-30"
+    },
+    {
+      "id": "alibaba/qwen-image-3.5/text-to-image",
+      "extends": "qwen-image-3.5",
+      "overrides": {
+        "name": "Qwen-Image 3.5 Text to Image on fal",
+        "capabilities": ["txt-in", "img-out"]
+      }
+    },
+    {
       "id": "qwen3.7-text-embedding",
       "name": "Qwen3.7 Text Embedding",
       "license": "proprietary",

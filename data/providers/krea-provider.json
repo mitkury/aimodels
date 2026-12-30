@@ -7,6 +7,8 @@
     {
       "creator": "krea",
       "include": [
+        "image/krea/krea-2/medium",
+        "image/krea/krea-2/large",
         "image/krea/krea-3"
       ]
     }

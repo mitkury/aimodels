@@ -2,6 +2,11 @@
   "creator": "meta",
   "models": [
     {
+      "id": "accounts/fireworks/routers/muse-spark-open-ultrafast",
+      "extends": "meta-models/Muse-Spark-Open-816B-A42B",
+      "overrides": {"name": "Muse Spark Open Ultra-fast on Fireworks"}
+    },
+    {
       "id": "facebook/stem-fission",
       "name": "Stem Fission v1 Large",
       "license": "mit",

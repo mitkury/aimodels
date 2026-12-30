@@ -26,12 +26,30 @@
       }
     },
     {
+      "creator": "meta",
+      "include": [
+        "meta-models/Muse-Spark-Open-816B-A42B",
+        "accounts/fireworks/routers/muse-spark-open-ultrafast"
+      ],
+      "idOverrides": {
+        "meta-models/Muse-Spark-Open-816B-A42B": "accounts/fireworks/models/muse-spark-open"
+      }
+    },
+    {
+      "creator": "kimi",
+      "include": ["accounts/fireworks/routers/kimi-k3p1-pro-ultrafast"]
+    },
+    {
       "creator": "deepseek",
       "include": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214-ultrafast",
         "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
         "deepseek-ai/DeepSeek-V4.1-Flash-1214"
       ],
       "idOverrides": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214-ultrafast": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
         "deepseek-ai/DeepSeek-V4.1-Flash-1214": "accounts/fireworks/models/deepseek-v4p1-flash-1214"
       }
     }
