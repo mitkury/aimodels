@@ -46,3 +46,8 @@ The [Fish Realtime API](https://docs.fish.audio/features/fish-realtime) uses
 [realtime agent guide](https://docs.fish.audio/agents/build/realtime-mode)
 documents client-side execution of its tool calls. This hosted voice model
 includes speech output beyond the downloadable Thinker checkpoint.
+
+## December 31, 2026 audit
+
+[Runware's December 30 changelog](https://runware.ai/docs/changelog/models/2026)
+lists `fishaudio:drama@3` with text-to-speech and reference audio.

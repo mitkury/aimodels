@@ -93,3 +93,10 @@ adds `bytedance/seedance-2.6-flash` for the existing Flash model.
 ## December 24, 2026 audit
 
 [Vercel AI Gateway](https://vercel.com/ai-gateway/models/bytedance/seedance-2.6-flash) also serves `bytedance/seedance-2.6-flash`.
+
+## December 31, 2026 audit
+
+The December 30 [DreamLite2 upload](https://huggingface.co/ByteDance/DreamLite2/commit/fbe01c45cebcceeae80ceaa59d6ef0a9251ffe83)
+publishes both Base and the four-step Mobile model as distinct subdirectories.
+The [model card](https://huggingface.co/ByteDance/DreamLite2) documents the
+local identifiers, generation and reference-image editing, and CC BY-NC 4.0.

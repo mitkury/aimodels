@@ -185,3 +185,16 @@ establish the downloadable Apache 2.0 speech model. The repository ships
 Thinker and Talker weights and their token router. It documents full-duplex
 English and Chinese audio, generated text and speech, and local agent
 delegation. The catalog leaves audio limits and hosted serving unspecified.
+
+## December 31, 2026 audit
+
+The December 30 [LLaDA 3.0 Air Preview upload](https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview/commit/04c7c7c0e05ca6d352e6e69b7ec72f3a5acca951)
+contains the downloadable MIT checkpoint. Its [model card](https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview)
+documents text and image inputs, reasoning, tool use and a native 262,144-token
+window. The one-million-token serving option uses YaRN.
+
+The [GroovaMusic release](https://huggingface.co/inclusionAI/GroovaMusic/commit/e8be8feaf4056f5411bed72fd510f0a5ba0390f0)
+contains Producer and waveform decoder weights. The
+[model card](https://huggingface.co/inclusionAI/GroovaMusic) documents
+style and lyric conditioning and 48 kHz stereo generation under a
+noncommercial academic research license.

@@ -1,0 +1,27 @@
+{
+  "creator": "china-telecom",
+  "models": [
+    {
+      "id": "XingChen-AGI/Xing4.1-Flash",
+      "name": "Xing4.1 Flash",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "reason",
+        "fn-out",
+        "json-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": null
+      },
+      "languages": [
+        "zh",
+        "en"
+      ]
+    }
+  ]
+}

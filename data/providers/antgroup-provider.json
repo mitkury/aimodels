@@ -9,6 +9,8 @@
       "creator": "antgroup",
       "include": "all",
       "exclude": [
+        "inclusionAI/LLaDA3.0-Air-Preview",
+        "inclusionAI/GroovaMusic",
         "inclusionAI/LLaDA3.0-Live",
         "inclusionAI/Duo-1.2-causal-base",
         "inclusionAI/Duo-1.2-distill",

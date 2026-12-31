@@ -9,6 +9,7 @@
       "creator": "tencent",
       "include": "all",
       "exclude": [
+        "tencent/Joi-C1-Avatar",
         "tencent/WeMM-Embedding-Omni-0.9B",
         "tencent/WeMM-Embedding-Omni-3B",
         "tencent/WeMM-Embedding-Omni-5B",

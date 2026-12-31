@@ -9,6 +9,10 @@
       "creator": "qwen",
       "include": "all",
       "exclude": [
+        "qwen-audio-4-live",
+        "qwen-audio-4-tts",
+        "qwen-audio-4-asr",
+        "qwen-audio-4-asr-streaming",
         "qwen3.7-text-embedding",
         "qwen-audio-3.1-understanding",
         "qwen-image-3.0-pro",

@@ -6,6 +6,10 @@
     {
       "creator": "qwen",
       "include": [
+        "qwen-audio-4-live",
+        "qwen-audio-4-tts",
+        "qwen-audio-4-asr",
+        "qwen-audio-4-asr-streaming",
         "qwen-audio-3.1-tts-plus",
         "qwen-audio-3.1-tts-flash",
         "qwen-audio-3.1-tts-next",

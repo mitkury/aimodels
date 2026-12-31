@@ -363,3 +363,9 @@ and [Gemini 2.5 Pro Preview 06-05](https://openrouter.ai/models?fmt=table&suppor
 omits all four, and their endpoint lookups return HTTP 404.
 The stable 3 Pro Image, 3.1 Flash Image, and 3.1 Flash Lite routes
 remain available.
+
+## December 31, 2026 audit
+
+[Runware's December 28–30 changelog](https://runware.ai/docs/changelog/models/2026)
+documents `google:gemini-transcribe@1`, `google:lyria@4` and
+`google:gemini@3.8-flash-lite-tts` in its serving API.

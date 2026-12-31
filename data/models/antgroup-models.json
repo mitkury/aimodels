@@ -2,6 +2,21 @@
   "creator": "antgroup",
   "models": [
     {
+      "id": "inclusionAI/LLaDA3.0-Air-Preview",
+      "name": "LLaDA 3.0 Air Preview",
+      "license": "mit",
+      "capabilities": ["chat", "txt-in", "img-in", "txt-out", "reason", "fn-out"],
+      "context": {"type": "token", "total": 262144, "maxOutput": null},
+      "languages": ["zh", "en"]
+    },
+    {
+      "id": "inclusionAI/GroovaMusic",
+      "name": "GroovaMusic Producer",
+      "license": "groovamusic-academic-research",
+      "capabilities": ["txt-in", "audio-out"],
+      "context": {"type": "audio-out", "total": null, "maxOutput": null}
+    },
+    {
       "id": "inclusionAI/LLaDA3.0-Live",
       "name": "LLaDA 3.0 Live",
       "license": "apache-2.0",

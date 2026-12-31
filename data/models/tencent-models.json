@@ -2,6 +2,13 @@
   "creator": "tencent",
   "models": [
     {
+      "id": "tencent/Joi-C1-Avatar",
+      "name": "Joi C1-Avatar Turbo",
+      "license": "minimax-h3-community",
+      "capabilities": ["txt-in", "img-in", "audio-in", "video-out"],
+      "context": {"maxOutput": 1, "sizes": ["540p", "720p"]}
+    },
+    {
       "id": "tencent/Hy4.1-flash:tee",
       "extends": "tencent/Hy4.1-flash",
       "overrides": {

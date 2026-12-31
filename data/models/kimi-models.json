@@ -2,6 +2,21 @@
   "creator": "kimi",
   "models": [
     {
+      "id": "accounts/fireworks/routers/kimi-k3p1-pro-flex",
+      "extends": "kimi-k3.1-pro",
+      "overrides": {"name": "Kimi K3.1 Pro Flex on Fireworks"}
+    },
+    {
+      "id": "accounts/fireworks/routers/kimi-k3p2-flash-flex",
+      "extends": "k3.2-flash",
+      "overrides": {"name": "Kimi K3.2 Flash Flex on Fireworks"}
+    },
+    {
+      "id": "accounts/fireworks/routers/kimi-k3p2-flash-spot",
+      "extends": "k3.2-flash",
+      "overrides": {"name": "Kimi K3.2 Flash Spot on Fireworks"}
+    },
+    {
       "id": "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
       "extends": "kimi-k3.1-pro",
       "overrides": {"name": "Kimi K3.1 Pro Ultra-fast on Fireworks"}

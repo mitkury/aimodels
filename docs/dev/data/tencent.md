@@ -182,3 +182,12 @@ lists an active Chutes route as `tencent/hy4.1-flash:tee`.
 The [Chutes live catalog](https://llm.chutes.ai/v1/models) gives the direct
 selector `tencent/Hy4.1-Flash-TEE` and identifies the underlying checkpoint
 as `tencent/Hy4.1-flash-INT4`.
+
+## December 31, 2026 audit
+
+The December 29 [Joi C1-Avatar upload](https://huggingface.co/tencent/Joi-C1-Avatar/commit/4e1a70f4fa86aa01a5e1ebd9bd5e0543d9d1f22d)
+publishes the Turbo backbone, lightweight decoder, and optional 720p
+super-resolution weights. The [model card](https://huggingface.co/tencent/Joi-C1-Avatar)
+documents portrait and speech inputs and the MiniMax H3 Community License
+for the backbone, including territorial restrictions. The repository lists
+the Standard edition and Joi-Refiner as future releases.

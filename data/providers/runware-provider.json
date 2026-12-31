@@ -14,6 +14,61 @@
         "MiniMax-M4": "minimax:m4@0",
         "MiniMax-M4-Highspeed": "minimax:m4@highspeed"
       }
+    },
+    {
+      "creator": "aws",
+      "include": [
+        "amazon.ergo-1.0"
+      ],
+      "idOverrides": {
+        "amazon.ergo-1.0": "amazon:ergo@0"
+      }
+    },
+    {
+      "creator": "fish-audio",
+      "include": [
+        "drama-3"
+      ],
+      "idOverrides": {
+        "drama-3": "fishaudio:drama@3"
+      }
+    },
+    {
+      "creator": "google",
+      "include": [
+        "gemini-3.8-flash-lite-tts",
+        "gemini-transcribe-1",
+        "lyria-4"
+      ],
+      "idOverrides": {
+        "gemini-3.8-flash-lite-tts": "google:gemini@3.8-flash-lite-tts",
+        "gemini-transcribe-1": "google:gemini-transcribe@1",
+        "lyria-4": "google:lyria@4"
+      }
+    },
+    {
+      "creator": "qwen",
+      "include": [
+        "qwen-image-3.5",
+        "qwen-audio-3.1-asr-flash-filetrans",
+        "qwen-audio-3.1-tts-flash",
+        "qwen-audio-3.1-tts-next"
+      ],
+      "idOverrides": {
+        "qwen-image-3.5": "alibaba:qwen-image@3.5",
+        "qwen-audio-3.1-asr-flash-filetrans": "alibaba:qwen-audio@3.1-asr-flash-filetrans",
+        "qwen-audio-3.1-tts-flash": "alibaba:qwen-audio@3.1-tts-flash",
+        "qwen-audio-3.1-tts-next": "alibaba:qwen-audio@3.1-tts-next"
+      }
+    },
+    {
+      "creator": "shengshu",
+      "include": [
+        "viduq4-preview"
+      ],
+      "idOverrides": {
+        "viduq4-preview": "vidu:q4@preview"
+      }
     }
   ]
 }

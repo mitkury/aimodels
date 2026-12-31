@@ -2,6 +2,18 @@
   "creator": "bytedance",
   "models": [
     {
+      "id": "ByteDance/DreamLite2/DreamLite2-base",
+      "name": "DreamLite2 Base",
+      "license": "cc-by-nc-4.0",
+      "capabilities": ["txt-in", "img-in", "img-out"],
+      "context": {"maxOutput": 1, "sizes": []}
+    },
+    {
+      "id": "ByteDance/DreamLite2/DreamLite2-mobile",
+      "extends": "ByteDance/DreamLite2/DreamLite2-base",
+      "overrides": {"name": "DreamLite2 Mobile"}
+    },
+    {
       "id": "doubao-seed-evolving",
       "name": "Doubao Seed Evolving",
       "license": "proprietary",

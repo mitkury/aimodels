@@ -37,7 +37,18 @@
     },
     {
       "creator": "kimi",
-      "include": ["accounts/fireworks/routers/kimi-k3p1-pro-ultrafast"]
+      "include": [
+        "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
+        "accounts/fireworks/routers/kimi-k3p1-pro-flex",
+        "accounts/fireworks/routers/kimi-k3p2-flash-flex",
+        "accounts/fireworks/routers/kimi-k3p2-flash-spot",
+        "kimi-k3.1-pro",
+        "k3.2-flash"
+      ],
+      "idOverrides": {
+        "kimi-k3.1-pro": "accounts/fireworks/models/kimi-k3p1-pro",
+        "k3.2-flash": "accounts/fireworks/models/kimi-k3p2-flash"
+      }
     },
     {
       "creator": "deepseek",

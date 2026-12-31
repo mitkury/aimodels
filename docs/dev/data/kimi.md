@@ -105,3 +105,14 @@ The shared context is 1,048,576 tokens. Kimi Code uses `k3.2-flash`.
 [Fireworks' December 28 Ultra-fast launch notes](https://forum.fireworks.ai/t/new-models-on-the-fireworks-ai-ultra-fast-tier/175)
 document `accounts/fireworks/routers/kimi-k3p1-pro-ultrafast` on the
 Fireworks serverless API in preview.
+
+## December 31, 2026 audit
+
+The [December 30 Fireworks launch](https://fireworks.ai/blog/kimi-k3-2-flash-fireworks)
+documents standard `accounts/fireworks/models/kimi-k3p2-flash`. The
+[December 31 changelog](https://docs.fireworks.ai/updates/changelog) lists
+`accounts/fireworks/routers/kimi-k3p2-flash-flex`,
+`accounts/fireworks/routers/kimi-k3p2-flash-spot` and
+`accounts/fireworks/routers/kimi-k3p1-pro-flex`. Fireworks also documents
+[standard K3.1 Pro](https://fireworks.ai/models/fireworks/kimi-k3p1-pro)
+as `accounts/fireworks/models/kimi-k3p1-pro`.

@@ -1,4 +1,22 @@
 {
+  "china-telecom": {
+    "name": "China Telecom TeleAI",
+    "websiteUrl": "https://www.teleai.com.cn/product/AboutTeleAI_en",
+    "country": "CHN",
+    "founded": 2024
+  },
+  "agnes-ai": {
+    "name": "Agnes AI",
+    "websiteUrl": "https://agnes-ai.com/",
+    "country": "SGP",
+    "founded": 2024
+  },
+  "shengshu": {
+    "name": "ShengShu Technology",
+    "websiteUrl": "https://www.vidu.com/",
+    "country": "CHN",
+    "founded": 2023
+  },
   "simeron": {
     "name": "Simeron Technologies",
     "websiteUrl": "https://simeron.ai",

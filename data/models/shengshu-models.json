@@ -1,0 +1,27 @@
+{
+  "creator": "shengshu",
+  "models": [
+    {
+      "id": "viduq4-preview",
+      "name": "Vidu Q4 Preview",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "audio-in",
+        "video-out",
+        "audio-out"
+      ],
+      "context": {
+        "maxOutput": 1,
+        "sizes": [
+          "540p",
+          "720p",
+          "1080p",
+          "2K",
+          "4K"
+        ]
+      }
+    }
+  ]
+}

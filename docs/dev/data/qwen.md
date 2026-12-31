@@ -250,3 +250,24 @@ confirms the same selector. [fal's catalog](https://fal.ai/explore) documents
 separate `alibaba/qwen-image-3.5/edit` and
 `alibaba/qwen-image-3.5/text-to-image` endpoints. The editing route maps to
 the unified model and the text-only route has a narrower capability record.
+
+## December 31, 2026 audit
+
+The December 30 [Model Studio release notes](https://www.alibabacloud.com/help/en/model-studio/newly-released-models)
+and [QwenCloud changelog](https://docs.qwencloud.com/changelog/models)
+list `qwen-audio-4-live`, `qwen-audio-4-tts`, `qwen-audio-4-asr` and
+`qwen-audio-4-asr-streaming`. The [Live guide](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-live)
+documents text and audio, native task delegation with tools, and the
+workspace-specific WebSocket path. The [TTS card](https://docs.qwencloud.com/models/qwen-audio-4-tts)
+specifies text input and speech output. Voice cloning is set up separately.
+The [HTTP ASR guide](https://docs.qwencloud.com/api-reference/speech-recognition/qwen-audio-asr/http-api)
+covers recordings up to five minutes, and the [real-time ASR guide](https://docs.qwencloud.com/developer-guides/speech/asr-realtime)
+covers the streaming selector. Use the protocol-specific service URLs rather
+than assuming these are chat completions models.
+
+[Runware's December 30 launch](https://runware.ai/docs/changelog/models/2026)
+documents `alibaba:qwen-image@3.5`,
+`alibaba:qwen-audio@3.1-asr-flash-filetrans`,
+`alibaba:qwen-audio@3.1-tts-flash` and `alibaba:qwen-audio@3.1-tts-next`.
+Its TTS Next documentation also establishes reference-video input for
+sound generation.

@@ -4,6 +4,7 @@ These pages record the first-party sources used to maintain creator-owned model
 metadata. Read the page that matches the model file being changed:
 
 - [0G Foundation](./0g.md)
+- [Agnes AI](./agnes-ai.md)
 - [Alibaba Cloud](./alibaba-cloud.md)
 - [Aleph Alpha](./aleph-alpha.md)
 - [Allen Institute for AI](./allenai.md)
@@ -18,6 +19,7 @@ metadata. Read the page that matches the model file being changed:
 - [BharatGen](./bharatgen.md)
 - [Black Forest Labs](./black-forest-labs.md)
 - [ByteDance Seed](./bytedance.md)
+- [China Telecom TeleAI](./china-telecom.md)
 - [Cloudflare](./cloudflare.md)
 - [Cohere](./cohere.md)
 - [Decagon](./decagon.md)
@@ -83,6 +85,7 @@ metadata. Read the page that matches the model file being changed:
 - [SenseTime](./sensetime.md)
 - [Shanghai Artificial Intelligence Laboratory](./internlm.md)
 - [Shanghai Innovation Institute (OpenMOSS)](./shanghai-innovation-institute.md)
+- [ShengShu Technology](./shengshu.md)
 - [Simeron Technologies](./simeron.md)
 - [Soket AI](./soket.md)
 - [Sourceful](./sourceful.md)

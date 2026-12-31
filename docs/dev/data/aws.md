@@ -85,3 +85,9 @@ verify the December 4 Unity Gateway route `system.ai.amazon-ergo-1-0` for
 the existing model. The gateway uses a workspace-specific endpoint. The
 [Databricks company page](https://www.databricks.com/company/about-us) dates
 its founding to 2013 in the US.
+
+## December 31, 2026 audit
+
+The [December 29 Runware launch](https://runware.ai/docs/changelog/models/2026)
+documents `amazon:ergo@0` on its Chat Completions API with a million-token
+context and text I/O.

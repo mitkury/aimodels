@@ -1,0 +1,14 @@
+{
+  "id": "vidu",
+  "name": "Vidu",
+  "apiUrl": "https://api.vidu.com/ent/v2",
+  "apiDocsUrl": "https://platform.vidu.com/docs/api-reference/video-models/vidu-q4-preview/text-to-video",
+  "models": [
+    {
+      "creator": "shengshu",
+      "include": [
+        "viduq4-preview"
+      ]
+    }
+  ]
+}
