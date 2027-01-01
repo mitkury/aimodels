@@ -12,3 +12,11 @@ verifies `langchain/raven-1:free` with a 5,000,000-token context. The
 also serves `langchain/raven-1` on its evaluation API, with free usage
 through December 31. The selector is present in the
 [Gateway model list](https://ai-gateway.vercel.sh/v1/models).
+
+## January 1, 2027 audit
+
+OpenRouter's [live decisions list](https://openrouter.ai/api/v1/models?output_modalities=decisions)
+and [endpoint list](https://openrouter.ai/api/v1/models/langchain/raven-1/endpoints)
+confirm an active paid endpoint for `langchain/raven-1`. The [former free endpoint
+lookup](https://openrouter.ai/api/v1/models/langchain/raven-1:free/endpoints)
+returned HTTP 404, and the free selector was absent from the decisions list.

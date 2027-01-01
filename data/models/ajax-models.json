@@ -1,0 +1,28 @@
+{
+  "creator": "ajax",
+  "models": [
+    {
+      "id": "pewdsiepie/Ajax-9B",
+      "name": "Ajax 9B",
+      "license": "apache-2.0",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "img-in",
+        "fn-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 262144,
+        "maxOutput": null
+      },
+      "aliases": [
+        "pewdsiepie/Ajax-9B-GPTQ-Int4",
+        "pewdsiepie/Ajax-9B-GGUF",
+        "pewdsiepie/Ajax-9B-MLX-4bit",
+        "pewdsiepie/Ajax-9B-MLX-8bit"
+      ]
+    }
+  ]
+}

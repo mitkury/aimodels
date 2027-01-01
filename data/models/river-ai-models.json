@@ -1,0 +1,19 @@
+{
+  "creator": "river-ai",
+  "models": [
+    {
+      "id": "riverai-org/River-1-Base",
+      "name": "River-1 Base",
+      "license": "river-open-model-license",
+      "capabilities": [
+        "txt-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": null
+      }
+    }
+  ]
+}

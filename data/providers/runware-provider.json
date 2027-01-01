@@ -5,6 +5,19 @@
   "apiDocsUrl": "https://runware.ai/docs/tools/compatible-apis",
   "models": [
     {
+      "creator": "lightricks",
+      "include": [
+        "video-alpha-gen",
+        "video-layout-to-render",
+        "video-to-video-hdr"
+      ],
+      "idOverrides": {
+        "video-alpha-gen": "lightricks:ltx@alpha-gen",
+        "video-layout-to-render": "lightricks:ltx@layout-to-render",
+        "video-to-video-hdr": "lightricks:ltx@sdr-to-hdr"
+      }
+    },
+    {
       "creator": "minimax",
       "include": [
         "MiniMax-M4",
@@ -52,13 +65,17 @@
         "qwen-image-3.5",
         "qwen-audio-3.1-asr-flash-filetrans",
         "qwen-audio-3.1-tts-flash",
-        "qwen-audio-3.1-tts-next"
+        "qwen-audio-3.1-tts-next",
+        "qwen-audio-4-tts",
+        "qwen-audio-4-asr"
       ],
       "idOverrides": {
         "qwen-image-3.5": "alibaba:qwen-image@3.5",
         "qwen-audio-3.1-asr-flash-filetrans": "alibaba:qwen-audio@3.1-asr-flash-filetrans",
         "qwen-audio-3.1-tts-flash": "alibaba:qwen-audio@3.1-tts-flash",
-        "qwen-audio-3.1-tts-next": "alibaba:qwen-audio@3.1-tts-next"
+        "qwen-audio-3.1-tts-next": "alibaba:qwen-audio@3.1-tts-next",
+        "qwen-audio-4-tts": "alibaba:qwen-audio@4-tts",
+        "qwen-audio-4-asr": "alibaba:qwen-audio@4-asr"
       }
     },
     {

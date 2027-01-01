@@ -85,7 +85,7 @@
         "raven-1"
       ],
       "idOverrides": {
-        "raven-1": "langchain/raven-1:free"
+        "raven-1": "langchain/raven-1"
       }
     },
     {

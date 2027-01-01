@@ -1,0 +1,19 @@
+{
+  "creator": "ecogpt",
+  "models": [
+    {
+      "id": "ecogpt/preemptive-prompter",
+      "name": "Preemptive Prompter",
+      "license": "preemptive-prompter-noncommercial-1.0",
+      "capabilities": [
+        "txt-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "character",
+        "total": null,
+        "maxOutput": 14
+      }
+    }
+  ]
+}

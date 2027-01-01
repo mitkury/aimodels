@@ -1,0 +1,16 @@
+{
+  "id": "ltx",
+  "name": "LTX API",
+  "apiUrl": "https://api.ltx.io/v2",
+  "apiDocsUrl": "https://docs.ltx.io/welcome/",
+  "models": [
+    {
+      "creator": "lightricks",
+      "include": [
+        "video-alpha-gen",
+        "video-layout-to-render",
+        "video-to-video-hdr"
+      ]
+    }
+  ]
+}

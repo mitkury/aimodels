@@ -1,0 +1,25 @@
+{
+  "creator": "nipux",
+  "models": [
+    {
+      "id": "blitz-1",
+      "name": "Nipux Blitz-1",
+      "license": "proprietary",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "img-in",
+        "fn-out",
+        "reason",
+        "json-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 1048576,
+        "maxOutput": null
+      },
+      "releasedAt": "2026-12-28"
+    }
+  ]
+}

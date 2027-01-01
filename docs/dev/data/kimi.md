@@ -116,3 +116,12 @@ documents standard `accounts/fireworks/models/kimi-k3p2-flash`. The
 `accounts/fireworks/routers/kimi-k3p1-pro-flex`. Fireworks also documents
 [standard K3.1 Pro](https://fireworks.ai/models/fireworks/kimi-k3p1-pro)
 as `accounts/fireworks/models/kimi-k3p1-pro`.
+
+## January 1, 2027 audit
+
+Amazon Bedrock added Kimi K3.2 Flash on December 30. Its [model card](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3-2-flash.html)
+documents the US profile `us.moonshotai.kimi-k3.2-flash` and the global
+profile `global.moonshotai.kimi-k3.2-flash`. Both work from `us-east-1`.
+The separate global provider entry lets callers explicitly select the global
+profile. AWS lists the unprefixed ID as the underlying model identifier and
+marks in-Region invocation as unsupported.

@@ -1,0 +1,17 @@
+{
+  "id": "bedrock-global",
+  "name": "Amazon Bedrock Global",
+  "apiUrl": "https://bedrock-runtime.us-east-1.amazonaws.com",
+  "apiDocsUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3-2-flash.html",
+  "models": [
+    {
+      "creator": "kimi",
+      "include": [
+        "k3.2-flash"
+      ],
+      "idOverrides": {
+        "k3.2-flash": "global.moonshotai.kimi-k3.2-flash"
+      }
+    }
+  ]
+}

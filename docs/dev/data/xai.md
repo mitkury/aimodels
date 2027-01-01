@@ -76,3 +76,12 @@ The [November 19 release note](https://docs.x.ai/developers/release-notes)
 states that `grok-build-0.1` reached end of life and is no longer served on the
 xAI API. Preserve the historical model record and exclude its native provider
 route.
+
+## January 1, 2027 audit
+
+The [Grok 5 Beta API documentation](https://docs.grok.com/developers/grok-5-beta) lists
+`grok-5-beta` on the global Grok Responses API at `https://api.grok.com/v1`
+for selected enterprise teams. The model accepts text and images, produces
+text, and supports function calling and adjustable reasoning. The combined
+context is 576,000 tokens. The 128,000-token output limit is documented as a
+default. The December 31 beta announcement did not establish public API access.

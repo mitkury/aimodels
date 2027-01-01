@@ -1,0 +1,14 @@
+{
+  "id": "nipux",
+  "name": "Nipux",
+  "apiUrl": "https://api.nipux.com/v1",
+  "apiDocsUrl": "https://app.nipux.com/docs",
+  "models": [
+    {
+      "creator": "nipux",
+      "include": [
+        "blitz-1"
+      ]
+    }
+  ]
+}

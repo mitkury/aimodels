@@ -1,0 +1,14 @@
+{
+  "id": "grok",
+  "name": "Grok API",
+  "apiUrl": "https://api.grok.com/v1",
+  "apiDocsUrl": "https://docs.grok.com/developers/grok-5-beta",
+  "models": [
+    {
+      "creator": "xai",
+      "include": [
+        "grok-5-beta"
+      ]
+    }
+  ]
+}

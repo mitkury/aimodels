@@ -1,4 +1,34 @@
 {
+  "river-ai": {
+    "name": "River AI",
+    "websiteUrl": "https://river.ai/",
+    "country": "USA",
+    "founded": 2026
+  },
+  "nipux": {
+    "name": "Nipux",
+    "websiteUrl": "https://www.nipux.com/",
+    "country": "CAN",
+    "founded": 2025
+  },
+  "ajax": {
+    "name": "Ajax (PewDiePie)",
+    "websiteUrl": "https://data.pewdiepie.com/",
+    "country": "SWE",
+    "founded": 2026
+  },
+  "lightricks": {
+    "name": "Lightricks",
+    "websiteUrl": "https://www.lightricks.com/",
+    "country": "ISR",
+    "founded": 2013
+  },
+  "ecogpt": {
+    "name": "EcoGPT",
+    "websiteUrl": "https://ecogpt.com/",
+    "country": "USA",
+    "founded": 2026
+  },
   "china-telecom": {
     "name": "China Telecom TeleAI",
     "websiteUrl": "https://www.teleai.com.cn/product/AboutTeleAI_en",

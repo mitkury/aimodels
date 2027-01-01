@@ -9,6 +9,7 @@
       "creator": "xai",
       "include": "all",
       "exclude": [
+        "grok-5-beta",
         "grok-imagine-image-quality",
         "grok-code-fast-1",
         "grok-build-0.1",

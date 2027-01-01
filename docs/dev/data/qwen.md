@@ -271,3 +271,11 @@ documents `alibaba:qwen-image@3.5`,
 `alibaba:qwen-audio@3.1-tts-flash` and `alibaba:qwen-audio@3.1-tts-next`.
 Its TTS Next documentation also establishes reference-video input for
 sound generation.
+
+## January 1, 2027 audit
+
+[Runware's December 31 launch](https://runware.ai/docs/changelog/models/2026)
+documents `alibaba:qwen-audio@4-tts` and `alibaba:qwen-audio@4-asr`. Map them
+to the existing Qwen-Audio 4 TTS and ASR models. Runware provides route-specific
+inputs for voice and style references and can extract an audio track from
+a video for transcription.

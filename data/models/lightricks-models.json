@@ -1,0 +1,47 @@
+{
+  "creator": "lightricks",
+  "models": [
+    {
+      "id": "video-alpha-gen",
+      "name": "LTX Alpha Gen",
+      "license": "proprietary",
+      "capabilities": [
+        "img-in",
+        "video-in",
+        "video-out"
+      ],
+      "context": {
+        "maxOutput": 2,
+        "sizes": []
+      }
+    },
+    {
+      "id": "video-layout-to-render",
+      "name": "LTX Layout to Render",
+      "license": "proprietary",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "video-in",
+        "video-out"
+      ],
+      "context": {
+        "maxOutput": 1,
+        "sizes": []
+      }
+    },
+    {
+      "id": "video-to-video-hdr",
+      "name": "LTX SDR to HDR",
+      "license": "proprietary",
+      "capabilities": [
+        "video-in",
+        "video-out"
+      ],
+      "context": {
+        "maxOutput": 1,
+        "sizes": []
+      }
+    }
+  ]
+}

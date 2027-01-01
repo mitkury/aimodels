@@ -2,6 +2,24 @@
   "creator": "xai",
   "models": [
     {
+      "id": "grok-5-beta",
+      "name": "Grok 5 Beta",
+      "license": "proprietary",
+      "capabilities": [
+        "chat",
+        "txt-in",
+        "txt-out",
+        "img-in",
+        "fn-out",
+        "reason"
+      ],
+      "context": {
+        "type": "token",
+        "total": 576000,
+        "maxOutput": null
+      }
+    },
+    {
       "id": "grok-4.7",
       "name": "Grok 4.7",
       "license": "proprietary",

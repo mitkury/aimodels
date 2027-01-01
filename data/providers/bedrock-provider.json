@@ -6,6 +6,15 @@
   "pricing": {},
   "models": [
     {
+      "creator": "kimi",
+      "include": [
+        "k3.2-flash"
+      ],
+      "idOverrides": {
+        "k3.2-flash": "us.moonshotai.kimi-k3.2-flash"
+      }
+    },
+    {
       "creator": "zai",
       "include": ["glm-5.4"],
       "idOverrides": {
