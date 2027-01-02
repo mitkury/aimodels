@@ -1,0 +1,14 @@
+{
+  "id": "apodex",
+  "name": "Apodex",
+  "apiUrl": "https://api.apodex.ai/v1",
+  "apiDocsUrl": "https://platform.apodex.ai/docs/models",
+  "models": [
+    {
+      "creator": "apodex",
+      "include": [
+        "apodex-flash-1.0"
+      ]
+    }
+  ]
+}

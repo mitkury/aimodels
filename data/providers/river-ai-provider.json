@@ -1,0 +1,70 @@
+{
+  "id": "river-ai",
+  "name": "River",
+  "apiUrl": "https://api.river.ai/v1",
+  "apiDocsUrl": "https://docs.river.ai/guides/inference-models/",
+  "models": [
+    {
+      "creator": "river-ai",
+      "include": [
+        "riverai-org/River-1-Base"
+      ],
+      "idOverrides": {
+        "riverai-org/River-1-Base": "river/River-1-Base"
+      }
+    },
+    {
+      "creator": "kimi",
+      "include": [
+        "kimi-k3.1-pro",
+        "kimi-k3"
+      ],
+      "idOverrides": {
+        "kimi-k3.1-pro": "moonshotai/Kimi-K3.1-Pro",
+        "kimi-k3": "moonshotai/Kimi-K3"
+      }
+    },
+    {
+      "creator": "deepseek",
+      "include": [
+        "deepseek-flash",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      ],
+      "idOverrides": {
+        "deepseek-flash": "deepseek-ai/DeepSeek-V4.1-Flash"
+      }
+    },
+    {
+      "creator": "nvidia",
+      "include": [
+        "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      ],
+      "idOverrides": {
+        "nvidia/nemotron-3.5-super-vl-120b-a12b": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4"
+      }
+    },
+    {
+      "creator": "qwen",
+      "include": [
+        "Qwen/Qwen3.8-27B"
+      ],
+      "idOverrides": {
+        "Qwen/Qwen3.8-27B": "Qwen/Qwen3.8-27B-FP8"
+      }
+    },
+    {
+      "creator": "zai",
+      "include": [
+        "glm-5.3",
+        "glm-5.3-flash",
+        "glm-5.4"
+      ],
+      "idOverrides": {
+        "glm-5.3": "GLM-5.3",
+        "glm-5.3-flash": "zai-org/GLM-5.3-Flash",
+        "glm-5.4": "zai-org/GLM-5.4"
+      }
+    }
+  ]
+}

@@ -49,3 +49,12 @@ The 1.5 release supports 480p and 720p and sessions up to 10 minutes.
 The December 25 [HappyShrimp 2.0 model card](https://help.aliyun.com/zh/model-studio/happyshrimp-2-0)
 lists `happyshrimp-2.0` in Beijing, text and audio input, and 10-second to
 10-minute audio outputs.
+
+## January 2, 2027 audit
+
+Alibaba's Accio team [announced SkyCUA-27B](https://github.com/Accio-org/SkyCUA)
+on December 31. The [weight upload](https://huggingface.co/Accio-Lab/SkyCUA-27B/commit/cde27c331df6be7c5580b0b238f8cfcdcf8c7caa)
+contains the vision-language backbone and the separate action policy under
+Apache 2.0. The local runtime accepts text and screenshots and produces a
+structured proposed action. It supports explicit reasoning for harder
+steps. The complete bundle's context and a hosted selector are unspecified.

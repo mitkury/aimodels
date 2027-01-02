@@ -1,0 +1,14 @@
+{
+  "id": "qwen-cloud-beijing",
+  "name": "QwenCloud Beijing",
+  "apiUrl": "https://cn-beijing.maas.qwencloudapi.com/compatible-mode/v1",
+  "apiDocsUrl": "https://docs.qwencloud.com/api-reference/text-embedding/openai-embedding",
+  "models": [
+    {
+      "creator": "qwen",
+      "include": [
+        "qwen3.7-text-embedding"
+      ]
+    }
+  ]
+}

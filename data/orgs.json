@@ -1,4 +1,16 @@
 {
+  "apodex": {
+    "name": "Apodex",
+    "websiteUrl": "https://www.apodex.com/",
+    "country": "USA",
+    "founded": 2026
+  },
+  "arcee-ai": {
+    "name": "Arcee AI",
+    "websiteUrl": "https://www.arcee.ai/",
+    "country": "USA",
+    "founded": 2023
+  },
   "river-ai": {
     "name": "River AI",
     "websiteUrl": "https://river.ai/",

@@ -1,0 +1,33 @@
+{
+  "creator": "arcee-ai",
+  "models": [
+    {
+      "id": "arcee-ai/Neo-Flash-Base",
+      "name": "Neo-Flash-Base",
+      "license": "openmdw-1.1",
+      "capabilities": [
+        "txt-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 524288,
+        "maxOutput": null
+      }
+    },
+    {
+      "id": "arcee-ai/Neo-Lite-Base",
+      "name": "Neo-Lite-Base",
+      "license": "openmdw-1.1",
+      "capabilities": [
+        "txt-in",
+        "txt-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": 524288,
+        "maxOutput": null
+      }
+    }
+  ]
+}

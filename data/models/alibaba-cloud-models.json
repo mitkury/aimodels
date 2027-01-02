@@ -2,6 +2,22 @@
   "creator": "alibaba-cloud",
   "models": [
     {
+      "id": "Accio-Lab/SkyCUA-27B",
+      "name": "SkyCUA 27B",
+      "license": "apache-2.0",
+      "capabilities": [
+        "txt-in",
+        "img-in",
+        "reason",
+        "json-out"
+      ],
+      "context": {
+        "type": "token",
+        "total": null,
+        "maxOutput": null
+      }
+    },
+    {
       "id": "happyoyster-1.5-adventure",
       "name": "HappyOyster 1.5 Adventure",
       "license": "proprietary",

@@ -118,3 +118,9 @@ uses `mistral/` and a `-3.1` suffix for all four. OpenRouter's
 and [speech](https://openrouter.ai/api/v1/models?output_modalities=speech)
 lists verify the two offline transcription models, their separate `:batch`
 selectors, and Mini TTS.
+
+## January 2, 2027 audit
+
+Mistral's [model lifecycle table](https://docs.mistral.ai/models) dates the
+retirement of `codestral-2508` and `codestral-latest` to December 31.
+Neither selector was mapped on GitHub main.

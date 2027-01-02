@@ -279,3 +279,14 @@ documents `alibaba:qwen-audio@4-tts` and `alibaba:qwen-audio@4-asr`. Map them
 to the existing Qwen-Audio 4 TTS and ASR models. Runware provides route-specific
 inputs for voice and style references and can extract an audio track from
 a video for transcription.
+
+## January 2, 2027 audit
+
+QwenCloud's [December 31 model updates](https://docs.qwencloud.com/changelog/models)
+and [OpenAI-compatible embedding reference](https://docs.qwencloud.com/api-reference/text-embedding/openai-embedding)
+establish `qwen3.7-text-embedding` in Beijing and in Global workspaces in
+Frankfurt, Hong Kong, Tokyo and Virginia. The
+[regions guide](https://docs.qwencloud.com/developer-guides/getting-started/regions)
+lists the separate hosts and region-specific keys. Singapore was already
+mapped. Global workspace availability does not establish availability in
+the local-only scopes.

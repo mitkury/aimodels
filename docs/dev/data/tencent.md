@@ -191,3 +191,11 @@ super-resolution weights. The [model card](https://huggingface.co/tencent/Joi-C1
 documents portrait and speech inputs and the MiniMax H3 Community License
 for the backbone, including territorial restrictions. The repository lists
 the Standard edition and Joi-Refiner as future releases.
+
+## January 2, 2027 audit
+
+[Runware's model changelog](https://runware.ai/docs/changelog/models)
+schedules removal of the 3D mesh-generation selector
+`tencent:hunyuan-3d@3.1-pro` for January 3 at 16:00 UTC and names
+`tencent:hunyuan-3d@3.6` as its replacement. The catalog currently has
+no 3D mesh output capability for these routes.

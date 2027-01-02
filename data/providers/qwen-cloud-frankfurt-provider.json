@@ -1,0 +1,14 @@
+{
+  "id": "qwen-cloud-frankfurt",
+  "name": "QwenCloud Frankfurt",
+  "apiUrl": "https://eu-central-1.maas.qwencloudapi.com/compatible-mode/v1",
+  "apiDocsUrl": "https://docs.qwencloud.com/api-reference/text-embedding/openai-embedding",
+  "models": [
+    {
+      "creator": "qwen",
+      "include": [
+        "qwen3.7-text-embedding"
+      ]
+    }
+  ]
+}

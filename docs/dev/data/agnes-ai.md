@@ -12,3 +12,12 @@ specifies 1,048,576 positions and the card states Apache 2.0. The
 specifies 1,000,000 positions with YaRN over a 262,144-token base window, and
 the [Pro weights](https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/blob/main/LICENSE)
 carry the Qwen Community License 1.0.
+
+## January 2, 2027 audit
+
+The [Flash API guide](https://wiki.agnes-ai.com/en/docs/agnes-31-flash) and
+[Pro API guide](https://wiki.agnes-ai.com/en/docs/agnes-31-pro) document the
+`agnes-3.1-flash` and `agnes-3.1-pro` selectors at
+`https://apihub.agnes-ai.com/v1` for eligible accounts. Both documents give a
+hosted maximum output of 65,536 tokens. The existing checkpoint IDs stay
+canonical and map to the two hosted IDs.

@@ -152,3 +152,11 @@ Its [live decisions list](https://openrouter.ai/api/v1/models?output_modalities=
 includes paid `nvidia/nemotron-3.5-decision-8b`. Its
 [free-tier endpoint lookup](https://openrouter.ai/api/v1/models/nvidia/nemotron-3.5-decision-8b:free/endpoints)
 returns HTTP 404.
+
+## January 2, 2027 audit
+
+NVIDIA's [GR00T 2 RoboDojo checkpoint](https://huggingface.co/nvidia/gr00t2-robodojo)
+has [five public BF16 shards](https://huggingface.co/nvidia/gr00t2-robodojo/commit/21b0f99380a22ea44eaab7c332621de6773f5787)
+under OpenMDW 1.1 for the ARX X5 embodiment. Its output is a robot action
+sequence. The catalog has no robot-action output capability, so the
+checkpoint is tracked here.

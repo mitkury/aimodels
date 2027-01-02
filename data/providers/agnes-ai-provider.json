@@ -1,0 +1,19 @@
+{
+  "id": "agnes-ai",
+  "name": "Agnes AI",
+  "apiUrl": "https://apihub.agnes-ai.com/v1",
+  "apiDocsUrl": "https://wiki.agnes-ai.com/en/docs/agnes-31-flash",
+  "models": [
+    {
+      "creator": "agnes-ai",
+      "include": [
+        "Agnes-AI/Agnes-3.1-Flash",
+        "Agnes-AI/Agnes-3.1-Pro"
+      ],
+      "idOverrides": {
+        "Agnes-AI/Agnes-3.1-Flash": "agnes-3.1-flash",
+        "Agnes-AI/Agnes-3.1-Pro": "agnes-3.1-pro"
+      }
+    }
+  ]
+}

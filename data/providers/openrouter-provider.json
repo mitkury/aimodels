@@ -6,6 +6,15 @@
   "pricing": {},
   "models": [
     {
+      "creator": "river-ai",
+      "include": [
+        "riverai-org/River-1-Base"
+      ],
+      "idOverrides": {
+        "riverai-org/River-1-Base": "river/river-1-base"
+      }
+    },
+    {
       "creator": "sourceful",
       "include": [
         "sourceful/riverflow-v2.7-pro"
